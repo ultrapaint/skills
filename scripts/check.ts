@@ -4,7 +4,9 @@
  *   at most 220 characters), `license: MIT` and `metadata.version`;
  * - that version is this package's, written 0.N.0 (a release) or 0.N.P (a hotfix of 0.N.0),
  *   with its section in CHANGELOG.md;
- * - every `references/….md` a skill's file names is a file of that skill.
+ * - every `references/….md` a skill's file names is a file of that skill;
+ * - the plugin manifests (`.claude-plugin/plugin.json` for Claude Code, the root `plugin.json`
+ *   for ChatGPT and Codex) carry that version, and every icon they name is a file here.
  *
  * `node scripts/check.ts --base <ref>` also checks a version change against `<ref>`: the next
  * release raises N and resets P (0.4.0 → 0.5.0); a hotfix keeps N and raises P (0.4.0 → 0.4.1).
@@ -22,6 +24,14 @@ const VERSION_RE = /^0\.(\d+)\.(\d+)$/;
 const FRONT_MATTER_RE = /^---\n([\s\S]*?)\n---\n/;
 const MENTION_RE = /references\/[A-Za-z0-9_./-]+?\.md/g;
 const MAX_DESCRIPTION = 220;
+const MANIFESTS = [".claude-plugin/plugin.json", "plugin.json"];
+const ICON_FIELDS = ["composerIcon", "logo"];
+
+/** The fields of a plugin manifest this check reads. */
+type Manifest = {
+  version?: string;
+  extensions?: { "com.openai"?: { interface?: Record<string, unknown> } };
+};
 
 /** The front matter's top-level fields and `metadata`'s, as strings, quotes removed. */
 const frontMatter = (text: string) => {
@@ -107,6 +117,32 @@ for (const skill of skills) {
       if (!existsSync(path.join(dir, mention))) {
         fail(`${path.relative(root, file)}: names ${mention}, which skills/${skill} lacks`);
       }
+    }
+  }
+}
+
+for (const manifest of MANIFESTS) {
+  const file = path.join(root, manifest);
+  if (!existsSync(file)) {
+    fail(`${manifest}: missing`);
+    continue;
+  }
+  let parsed: Manifest;
+  try {
+    parsed = JSON.parse(readFileSync(file, "utf8"));
+  } catch (error) {
+    fail(`${manifest}: not JSON (${(error as Error).message})`);
+    continue;
+  }
+  const { version, extensions } = parsed;
+  if (version !== packageVersion) {
+    fail(`${manifest}: version is "${version ?? ""}", not package.json's ${packageVersion}`);
+  }
+  const listing = extensions?.["com.openai"]?.interface ?? {};
+  for (const field of ICON_FIELDS) {
+    const icon = listing[field];
+    if (typeof icon === "string" && !existsSync(path.join(root, icon))) {
+      fail(`${manifest}: ${field} names ${icon}, which is not here`);
     }
   }
 }

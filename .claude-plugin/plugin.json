@@ -1,0 +1,14 @@
+{
+  "name": "ultrapaint",
+  "displayName": "Ultrapaint",
+  "version": "0.2.0",
+  "description": "Interface design rules: design, build, restyle or review a UI, write its words, or make its design system.",
+  "author": {
+    "name": "Ultrapaint",
+    "url": "https://github.com/ultrapaint"
+  },
+  "homepage": "https://github.com/ultrapaint/skills",
+  "repository": "https://github.com/ultrapaint/skills",
+  "license": "MIT",
+  "keywords": ["design", "ui", "interface", "design-system", "frontend", "accessibility"]
+}

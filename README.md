@@ -1,5 +1,7 @@
 # Ultrapaint design skill
 
+[![skills.sh](https://skills.sh/b/ultrapaint/skills)](https://skills.sh/ultrapaint/skills)
+
 Interface design rules for coding agents. With the skill installed, an agent designs, builds,
 restyles or reviews a web interface the way a designer would: a screen, a page or a component,
 its words, and the design system it is made with, created from scratch or extracted from code or
@@ -18,11 +20,13 @@ npx skills add ultrapaint/skills
 The [skills installer](https://github.com/vercel-labs/skills) asks which agents to install it for;
 add `-g` to install it for every repository instead of this one.
 
-- **A version of your choice:** `npx skills add ultrapaint/skills@v0.1.0`. The versions are the
+- **A version of your choice:** `npx skills add ultrapaint/skills@v<version>`, such as `@v0.2.0`. The versions are the
   [releases](https://github.com/ultrapaint/skills/releases).
 - **Update:** `npx skills update`.
 - **Claude Code plugin:** `/plugin marketplace add ultrapaint/skills`, then
   `/plugin install ultrapaint@ultrapaint`.
+- **Codex plugin:** `codex plugin marketplace add ultrapaint/skills`, then
+  `codex plugin add ultrapaint@ultrapaint`.
 
 Ultrapaint, the editor, has the skill built in: nothing to install there.
 

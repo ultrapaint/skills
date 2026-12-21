@@ -1,8 +1,8 @@
 # The design skill
 
 `skills/ultrapaint/` is the design skill, in the Agent Skills layout. It ships as the folder is,
-through `npx skills add`, the Claude Code plugin and the Ultrapaint editor, so everything inside
-it is for the agent that uses the skill, and everything about it is outside it.
+through `npx skills add`, the Claude Code and Codex plugin and the Ultrapaint editor, so
+everything inside it is for the agent that uses the skill, and everything about it is outside it.
 
 ## How it is written
 
@@ -44,9 +44,12 @@ So a change keeps a skill and an editor of different versions working together:
 ## Changing it
 
 - One pull request per change. `node scripts/check.ts` runs what CI checks: the front matter, the
-  version, and that every `references/….md` a file names is there.
-- A release is its own pull request: it raises `version` in `package.json` and
-  `metadata.version` in `SKILL.md` together (the next 0.N.0, or 0.N.P for a fix to a release
+  version (in the package, the skill and both plugin manifests), every icon a manifest names, and
+  that every `references/….md` a file names is there. `claude plugin validate .` checks the
+  Claude Code plugin; CI does not run it.
+- A release is its own pull request: it raises `version` in `package.json`, both plugin
+  manifests (`.claude-plugin/plugin.json`, `plugin.json`) and `metadata.version` in `SKILL.md`
+  together (the next 0.N.0, or 0.N.P for a fix to a release
   already out) and adds the version's section to `CHANGELOG.md`. Merging it tags the release.
 - Commit messages are `type: ` and the behaviour as it now is, in one sentence:
   `feat: the design skill puts a destructive action at rest in its quiet variant`.
