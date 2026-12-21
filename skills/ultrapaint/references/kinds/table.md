@@ -42,6 +42,9 @@ Open with it, before the first element: `references/components.md`, `references/
 - The first cell is the identity: an avatar or logo (initials when there is no photo, never an
   empty disc), the name in the label style over one muted line (an email, a domain). Other cells
   are one line: values in the foreground, metadata (dates, ids, owners) muted.
+- A row's second line is the record's own text (a message's opening as its author wrote it, an
+  email, a path), never one written for it: no summary of what a message asks, no reason a row
+  is flagged in a sentence when a status or a short fact says it.
 - People take avatars, records their logo or type icon; no other icons in cells.
 - The row ends in its main action in view (a "View" link) or a kebab opening an icon-and-label
   menu; edit and delete live in that menu.

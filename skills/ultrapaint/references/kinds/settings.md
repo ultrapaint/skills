@@ -26,11 +26,12 @@ Open with it, before the first element: `references/components.md`, `references/
   taking the text's style and position so nothing moves.
 - A row whose control is one action (Export, Transfer ownership, Delete): its label and line take
   the row's width up to the action, never the label column of the field rows around it.
-- A helper line carries a rule or live data ("Used on 3 invoices"), or a "Learn more" link where
-  the question comes; a row whose label says it all has none. A line stays when the user would
-  miss it (a consequence, a scope, a constraint, why the setting is unavailable), not because it
-  is true or because the rows beside it have one: most rows carry none. A section's note only
-  where its name and rows leave its purpose unclear.
+- A row has no helper line by default. One stays only when the user would otherwise act wrongly
+  (a consequence they cannot undo, a limit they will hit first, why the setting is unavailable) or
+  as the row's own live data as a value ("Used on 3 invoices"); never because it is true or because
+  the rows beside it have one. A field's format goes in its placeholder, its rule in its error.
+  At most one row in three carries a line. A section's note only where its name and rows leave
+  its purpose unclear, once under its header.
 - A setting with several options (permissions as checkboxes) is one row: its name, its line if it
   has one, and its reset in the label column, the options stacked in the control column; never a heading
   across the full width with the options under it.

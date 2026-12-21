@@ -65,7 +65,7 @@ each gap. A row that matches is a finding: report where it is, the row's id and 
 | W10 | A value the window already shows elsewhere (a file's size on its row and in a caption, a count on its group, a title its nav item names) | Once, where it is read or set |
 | W11 | Lorem ipsum, "Title", "Item 1" | Real copy |
 | W12 | A legend on a chart whose series are labelled on it, a title over a block its tabs already name | Delete it; shrinking is not enough |
-| W13 | "vs last year" after each change when the period is stated once above them, "Enabled" beside a switch, "17 rows" under a table, "5 of 5" over a stepper, a title over a toolbar | Remove it: the thing beside it already says so |
+| W13 | "vs last year" after each change when the period is stated once above them, "Enabled" beside a switch, "17 rows" under a table, "5 of 5" over a stepper, a line under each step of a stepper listing its fields, a title over a toolbar | Remove it: the thing beside it already says so |
 | W14 | A badge on every card, or one thing marked three ways (tab, fill, border) | One badge, only for a state nothing else shows |
 | W15 | "Thousands of happy customers" | The number |
 | W16 | Title Case On Buttons | Sentence case |
@@ -76,7 +76,13 @@ each gap. A row that matches is a finding: report where it is, the row's id and 
 | W21 | A line under an object's title holding a sentence of data, or a fact the page shows elsewhere (the total, the payment, the customer's name again) | One or two facts that tell the object apart, none repeated; or no line |
 | W22 | Facts a task needs only sometimes (an ID, the build machine, sizes, a job code, a passed check) in view at rest | One "Details" disclosure at the end of the side column, or another tab |
 | W23 | More than three actions in an object's header at rest | The primary and the two its state makes most frequent; the rest in its ⋯ menu |
-| W24 | A line under a label that a user who knows the label would not miss, or one there because its neighbours have one; most rows of a list with a line is the sign | Remove it; keep a consequence, a scope, a constraint, why it is unavailable, or the current value |
+| W24 | A line under a label that the user would not act wrongly without; most rows, fields or tiles with a line is the sign | Remove it; keep only a consequence they cannot undo, a limit they will hit first, or why it is unavailable |
+| W25 | A line that comments on the screen's own numbers: a verdict, a pace, a sum or a ratio written under a figure | Remove it; a target line, a marker or a colour; a needed derived figure, or a gap the user must act on, as a value in its own place |
+| W26 | A fact written as a sentence where a value or fragment holds it ("Payday is 28 Nov, in 8 days.") | The fragment: "Payday 28 Nov · in 8 days" |
+| W27 | An intro or subtitle under a page title, or a period, scope or count written there that a control shows | Remove it; the period and scope in their controls |
+| W28 | More lines under labels or sentences of the interface's own in the first viewport than its kind allows (`references/words/interface.md`, Lines under labels); data is not counted | Cut to the limits, the lines that fail the test first |
+| W29 | A reason given for a personal detail that is vague or not the product's own ("to personalise your experience"), or a reason under a phone or email that only says what the task already needs it for | The concrete reason; none where the task gives it, a line only for a use the person would not expect; no field where there is none |
+| W30 | A row's second line written for the record (a summary of a message, a reason as a sentence) | The record's own text or a short fact |
 
 ## Hierarchy
 

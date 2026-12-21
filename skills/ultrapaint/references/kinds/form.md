@@ -24,12 +24,19 @@ Open with it, before the first element: `references/components.md`, `references/
 
 - A field's width follows its expected length. Fields that share a row size by what they hold:
   town, region and postcode wide, narrow, narrow; expiry and CVC side by side.
-- Helper text carries a rule or live data (the password's rules, an available balance), never
-  how to use the field.
+- No helper text by default. It carries only a rule the user cannot guess before typing (a
+  password's) or live data (an available balance), as a fragment; never how to use the field,
+  what it is for, or a format the placeholder shows.
 - The placeholder shows an example of the format: `name@example.com`, never "Enter your email".
 - Repeated inputs of one kind (inviting several emails) share one label above the stack.
-- A detail whose use the task doesn't make plain (a date of birth on a booking, a phone number on
-  a checkout) says it in its hint: "We'll text you a reminder the day before".
+- A sensitive detail whose use the task doesn't make plain (a date of birth, an ID or tax number,
+  a health detail) says why it is asked in its hint, and the why is this product's own reason,
+  concrete enough to check: "To see if you get the half-price permit (65 and over)", not "We use
+  this to personalise your experience" or "We keep it safe". A phone number or an email, a name or
+  an address asked where the task needs it, carries none, unless the product does something with
+  it the person would not expect (a text when their evidence is refused, a reminder to renew):
+  then that, as a fragment. Neither does a detail whose reason the form's title or step already
+  gives. With no real reason to give, the field goes, not the hint.
 
 ## Actions
 
@@ -51,7 +58,9 @@ Open with it, before the first element: `references/components.md`, `references/
 
 A form of more than about twelve fields (registering a patient, a customer, an order by hand) is
 in steps, one or two sections each, wherever it is filled in and however fast: a vertical stepper
-beside the form names every step and what is left in each, so nothing missing is hidden; Back and
+beside the form names every step and marks each step with answers still missing (a count or an
+error mark), so nothing missing is hidden. A step still to come is its name alone, never a line
+listing its fields; a finished one shows its answer under the name as the way back to it. Back and
 Continue follow each step's last field, so Tab reaches Continue and Enter opens the next step with
 its first field focused; any step reopens from the stepper. The last step ends in the primary,
 which checks every step and opens the first with a problem. A form this long is never one page, even for someone who types fast.
@@ -104,7 +113,7 @@ shows it later.
 | You see | Fix |
 | --- | --- |
 | A field drawn as an underline only | The system's field, its label above |
-| A form of more than about twelve fields on one page | In steps, a stepper beside naming what's left in each |
+| A form of more than about twelve fields on one page | In steps, a stepper beside marking each step with answers still missing |
 | A long form's primary in a bar fixed to a desktop window, above the fields or in a panel beside the form | After the last field |
 | A selected card tinted, bordered, coloured and checked | The border and the check only |
 | Code digits or the active step in the accent | Digits in the foreground; the ring marks the active cell |
