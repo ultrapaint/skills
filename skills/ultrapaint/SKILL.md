@@ -3,7 +3,7 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Ultrapaint

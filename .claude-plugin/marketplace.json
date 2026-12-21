@@ -10,13 +10,7 @@
     {
       "name": "ultrapaint",
       "description": "Interface design rules: design, build, restyle or review a UI, write its words, or make its design system.",
-      "source": "./",
-      "strict": false,
-      "license": "MIT",
-      "homepage": "https://github.com/ultrapaint/skills",
-      "skills": [
-        "./skills/ultrapaint"
-      ]
+      "source": "./"
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ultrapaint",
+  "version": "0.2.0",
+  "description": "Interface design rules: design, build, restyle or review a UI, write its words, or make its design system.",
+  "author": {
+    "name": "Ultrapaint",
+    "url": "https://github.com/ultrapaint"
+  },
+  "homepage": "https://github.com/ultrapaint/skills",
+  "repository": "https://github.com/ultrapaint/skills",
+  "license": "MIT",
+  "keywords": ["design", "ui", "interface", "design-system", "frontend", "accessibility"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Ultrapaint",
+        "shortDescription": "Interface design rules",
+        "longDescription": "With the skill installed, an agent designs, builds, restyles or reviews a web interface the way a designer would: a screen, a page or a component, its words, and the design system it is made with, created from scratch or extracted from code or pictures.",
+        "developerName": "Ultrapaint",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "websiteURL": "https://github.com/ultrapaint/skills",
+        "supportURL": "https://github.com/ultrapaint/skills/issues",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}

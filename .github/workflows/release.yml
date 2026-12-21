@@ -1,6 +1,7 @@
 # Releases a version when main reaches one that has no tag yet: it checks the skill, tags the
 # commit v<version> and publishes the release with the version's CHANGELOG section. A release is
-# a pull request that raises the version in package.json and SKILL.md and adds that section.
+# a pull request that raises the version in package.json, the plugin manifests and SKILL.md and
+# adds that section.
 name: Release
 
 on:

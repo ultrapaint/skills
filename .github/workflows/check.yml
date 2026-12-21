@@ -1,5 +1,6 @@
 # Checks every pull request and every push to main: the skill's front matter, its version (the
-# next 0.N.0, or a 0.N.P hotfix, with its CHANGELOG section) and every reference it names.
+# next 0.N.0, or a 0.N.P hotfix, with its CHANGELOG section, the same in both plugin manifests),
+# the icons the manifests name and every reference the skill names.
 name: Check
 
 on:
