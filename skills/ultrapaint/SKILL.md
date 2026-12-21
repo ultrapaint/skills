@@ -50,7 +50,10 @@ says what each is called there.
    its words, icons, states, surfaces, colour, type, components, layout, usability,
    accessibility. Run every rule below against every screen, element by element, then the Check
    table of each file you opened, and fix what fails. Find each small uppercase label above a
-   heading and delete it unless it states a fact the heading cannot. Look at the page at the
+   heading and delete it unless it states a fact the heading cannot. Read the first viewport's
+   words that are the interface's own (titles, labels, lines under them, hints, intros, not the
+   data) and, for each line under a label and each sentence, name what the user would get wrong
+   without it; remove the ones you cannot. Look at the page at the
    phone's width and the desktop's, in a view at a width or else in a browser: every image loads,
    and a headline set in pieces keeps the spaces between its words. Look at it again with each of
    its lists at the most it can hold, then with each empty: swap its data for the look, fix what
@@ -131,11 +134,30 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - No description that restates its heading, no intro or subtitle on a screen whose purpose is
   plain, no heading over a group its content names, no "Click to upload" under an
   upload area, no label repeated on every row that a column header says once.
-- A line under a label stays only when the user would miss it: a consequence, a scope, a
-  constraint, why the setting is unavailable, or its current value. A line that is true and
-  adds nothing goes. One row's line never asks its neighbours for one; a section opens with a
-  note only when its name and rows leave its purpose unclear. Rewrite the label before adding a
-  line under it.
+- No line under a label: a title, a section header, a field, a setting, a tile or a row has
+  none by default. One is added only when the user would otherwise act wrongly: a consequence
+  they cannot undo, a limit they will hit before anything else tells them, why a control is
+  unavailable. True and useful is not enough; what a field is for, where its value shows or what
+  the screen shows does not pass. Rewrite the label before adding a line under it.
+- A row may carry its record's own second line (a date, a count, a status, a place, the opening
+  of a message as its author wrote it), as a value or a fragment; never a summary written for the
+  record ("Asks the price for 12 kettles", "Tracking has not moved since 9 Nov") or a verdict on it.
+- Never comment on the screen's own numbers: no verdict and no arithmetic under a figure ("Behind
+  pace by…", "about $202,000 a week", "1.6× what is left"). A target line, a marker or a colour
+  says good or bad; a derived figure the user needs is a value with its unit ("€67 / day") in its
+  own place, and a gap the user must act on ("$31,217 behind target") is a figure of its own, as
+  loud as it matters, never a line under another.
+- A value before a fragment, a fragment before a sentence: "in 7 d", "JSON, CSV", "Payday 28 Nov ·
+  in 8 days", not "Payday is 28 Nov, in 8 days." A sentence is for an alert, an error, an empty
+  state, a confirmation, or a consequence that needs its *because*.
+- The implicit stays unsaid: not what the control, its value, its place or its neighbours show (a
+  picker's formats, the period a date control shows, a count of the rows below, "Optional" where
+  the form marks what is required). A fact is said once: a banner, a badge and a row's line never
+  repeat each other.
+- Where words go: scope, period and unit in the controls; a format or limit in the placeholder,
+  the label or the error; a section's purpose, if it needs one, once under its header, never under
+  each field. A page title stands alone; an introduction before a form's first field holds only a
+  rule that changes what the user enters.
 - No decoration: an icon beside every label, a box around one element, a divider between things
   already apart, a badge that says nothing, an icon inside a field its label names.
 - A value appears once, where it is read or set: not a file's size on its row and again in a
@@ -325,7 +347,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Controls inside a row or a sentence stay quiet: text and a chevron, not an outlined select. A
   switch sits at the row's right edge, its label left.
 - A copy action sits inside the field's end; a field's placeholder shows an example of its
-  format, and a rule it must meet is a muted line under it, never text in a box; a badge marking
+  format; a rule the user cannot guess before typing (a password's) is a muted line under it, any
+  other rule shows as the error when broken, never text in a box; a badge marking
   a row as changed sits at the row's far right with no caption.
 - More: `references/components.md`, before you use a component you have not used in this
   system.

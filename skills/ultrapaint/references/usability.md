@@ -33,8 +33,8 @@ Cancelling puts back what was there before. A set of filters or a selection clea
 
 ## Explaining at the field
 
-A field or setting that needs a word of explanation gets one line of helper text, or a "Learn
-more" link, right next to it; the rest of the screen carries none. A help centre opens on search.
+A field or setting the user would get wrong without a word of explanation gets one line of
+helper text, or a "Learn more" link, right next to it; the rest of the screen carries none. A help centre opens on search.
 
 ## Speed for daily use
 
