@@ -1,0 +1,29 @@
+name: A design the skill got wrong
+description: An agent with the skill made a screen, a page or a component that is wrong.
+labels: ["design-went-wrong"]
+body:
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you asked for
+      description: The prompt or the task, as close to word for word as you can.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What was wrong
+      description: What the agent made, and what you expected instead. A picture helps most.
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      placeholder: Claude Code with Opus, Codex with GPT…
+  - type: input
+    id: version
+    attributes:
+      label: Skill version
+      description: "`metadata.version` in the installed SKILL.md's front matter."
+      placeholder: 0.1.0

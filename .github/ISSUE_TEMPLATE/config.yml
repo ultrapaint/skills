@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A problem with the Ultrapaint editor
+    url: https://github.com/ultrapaint/ultrapaint/issues
+    about: The editor, its agents and its files are in ultrapaint/ultrapaint.

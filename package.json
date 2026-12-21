@@ -1,0 +1,21 @@
+{
+  "name": "@ultrapaint/skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ultrapaint's design skill: interface design rules for any agent building a web interface.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ultrapaint/skills.git"
+  },
+  "type": "module",
+  "files": [
+    "skills"
+  ],
+  "scripts": {
+    "check": "node scripts/check.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
