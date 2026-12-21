@@ -13,20 +13,37 @@ Cursor and others.
 
 ## Install
 
+### Any agent
+
 ```bash
 npx skills add ultrapaint/skills
 ```
 
-The [skills installer](https://github.com/vercel-labs/skills) asks which agents to install it for;
-add `-g` to install it for every repository instead of this one.
+The [skills installer](https://github.com/vercel-labs/skills) asks which agents to install it for:
+Claude Code, Codex, Cursor and others. Add `-g` to install it for every repository instead of
+this one.
 
-- **A version of your choice:** `npx skills add ultrapaint/skills@v<version>`, such as `@v0.2.0`. The versions are the
-  [releases](https://github.com/ultrapaint/skills/releases).
+- **A version of your choice:** `npx skills add ultrapaint/skills@v<version>`, such as `@v0.2.0`.
+  The versions are the [releases](https://github.com/ultrapaint/skills/releases).
 - **Update:** `npx skills update`.
-- **Claude Code plugin:** `/plugin marketplace add ultrapaint/skills`, then
-  `/plugin install ultrapaint@ultrapaint`.
-- **Codex plugin:** `codex plugin marketplace add ultrapaint/skills`, then
-  `codex plugin add ultrapaint@ultrapaint`.
+
+### Claude Code plugin
+
+In Claude Code:
+
+```text
+/plugin marketplace add ultrapaint/skills
+/plugin install ultrapaint@ultrapaint
+```
+
+### Codex plugin
+
+```bash
+codex plugin marketplace add ultrapaint/skills
+codex plugin add ultrapaint@ultrapaint
+```
+
+### Ultrapaint
 
 Ultrapaint, the editor, has the skill built in: nothing to install there.
 
