@@ -9,7 +9,7 @@ screen needs to say is a variant or a prop.
 ## The product's anatomy
 
 Each component keeps the anatomy the product draws, under the name of what it is. A workspace
-switcher is an avatar, a name and a chevron, without a border; a toolbar select is a quiet button
+switcher is an avatar, a name and a chevron, without a border; a view or model select in a toolbar is a quiet button
 with its value; a stat card is a quiet label, a big number and its change. A card is its data,
 and the whole card is the click target: not a title, a line of grey text and a button.
 
@@ -17,8 +17,11 @@ and the whole card is the click target: not a title, a line of grey text and a b
 
 Every component that acts has three axes, and the system fills every cell:
 
-- **Variants** say what the action is: primary, secondary, outline, ghost, destructive, link.
-  The secondary is a light grey fill of the primary's height; the outline a hairline. A screen
+- **Variants** say what the action is: primary, secondary, outline, ghost, destructive, quiet
+  destructive, link. The secondary is a light grey fill of the primary's height; the outline a
+  hairline. The destructive is solid, for the confirmation that commits; the quiet destructive is
+  the outline's form in the destructive text colour, for the action at rest (a danger zone, a
+  row's delete). A screen
   that needs to say something the variants cannot gets a new variant, not an override.
 - **Sizes**: small, default, large. Controls are about `32–36px` high in a technical product,
   `40–48px` in a humanistic one; buttons and fields of one size share a height.
@@ -52,10 +55,22 @@ borders, a segmented control, tabs, a timeline, a search field with its magnifie
 choice cards (`references/components.md` has their anatomy). A product with a dropdown menu and no
 select gets the menu.
 
+Every system has a **Notice**, for what the user must act on or know now: neutral (the raised
+surface and a border, the hue on its icon alone), or a tint of one status colour (info, success,
+warning, destructive) one step off the page; the status's icon, a title and a body in the foreground
+colour, and an actions slot whose buttons take the outline or secondary form, never the
+destructive one; an inline form inside a page and a full-width one above it. A Card is
+content; a Notice is never drawn as one.
+
 ## Components reuse each other
 
 A table's status cell is the Badge, its people the Avatar. The Badge takes the product's case and
-radius and has no coloured variants; a screen adds the status dot inside it. An avatar group is
+radius and has five variants by meaning: neutral (the default), info, success, warning and danger.
+Each coloured variant is its hue's soft tint (the hue at about 10–15% over the card, or its 50–100
+step) with the word in the hue's dark step at `4.5:1`; in dark themes the tint is deeper and the
+word lighter. A system that lacks the tint and word pair for a hue adds it. The dot is a separate
+small mark: an Avatar's presence, a live state, or a dense table's status column, where the Badge
+stays neutral and the dot is its only colour. An avatar group is
 all photos or all initials, one size, ending in "+N"; a person in data never gets an empty grey
 disc.
 
@@ -66,8 +81,7 @@ Where the product has not chosen:
 - A group that needs a surface takes a fill one step off the page first, a `1px` border second, a
   shadow last; most content needs none.
 - Buttons, cards and fields share one radius per family; when buttons are pills, they are pills
-  everywhere. On a public site the cards and buttons sit at about `12px` for a technical product
-  and `16px` for a humanistic or expressive one.
+  everywhere. Their values by character: `references/system/foundations.md`, Radius.
 
 ## Check
 
@@ -78,6 +92,7 @@ Where the product has not chosen:
 | A table drawing its own badges or avatars | The Badge and the Avatar |
 | A variant, size or state left undrawn | Every cell |
 | Buttons and fields of one size at different heights | One height per size |
+| No Notice, or one variant of destructive | The Notice in each status; destructive and quiet destructive |
 | An icon prop that takes an element | The icon's name, drawn by the system's icon component |
 | A wrapping component passing the screen's styling to its inner element | That styling on the outer one |
 | A shadow where a fill or a border would hold the group | The fill, then the border |

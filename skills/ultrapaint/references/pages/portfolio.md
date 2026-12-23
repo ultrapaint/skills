@@ -1,6 +1,6 @@
 # Portfolio, studio, agency
 
-A person's or a studio's work shown as the page: expressive, composed, mostly type and images.
+A person's or a studio's work shown as the page: composed, mostly type and images.
 What every public page shares (sections, imagery, motion) is in `references/pages/landing.md`.
 
 Open with it, before the first element: `references/layout.md`, `references/typography.md`,
@@ -21,7 +21,7 @@ A portfolio picks one and keeps to it; the middle reads as a template.
 - **The work is the hero:** no headline, or a one-sentence bio in its place.
 - **Or the name:** the person's or studio's name as the headline, `1–3` words, the most common
   opening; a statement of `17–35` words is the rarer choice, at `36–58px`, regular, tight leading; one
-  phrase may switch to a serif italic. No subhead, no eyebrow, at most one quiet action (a text
+  phrase may take the muted colour. No subhead, no eyebrow, at most one quiet action (a text
   link, or an underlined email field).
 - **Or one fixed scene:** a 3D render or a product in front of edge-to-edge type, image and
   headline composed as one; or a full-bleed reel behind a small headline set low.
@@ -33,13 +33,14 @@ A portfolio picks one and keeps to it; the middle reads as a template.
   strip, mixed sizes; a tiny mono caption (client, year) or none.
 - **Index:** a hairline table, one row per project: the year muted, the title in the foreground,
   the client muted, an arrow at the right; the whole row is the link.
-- Corners square: images and tiles at radius `0`; at most `4px` on a small control.
+- **Corners:** **Expressive** and **technical** square, at most `4–6px` on a tile or a control;
+  **humanistic** `12–16px` on images.
 
 ## Navigation and actions
 
 - Three or four words at the corners or spread across the top, or one comma-separated line, or a
   "Menu" word. The current page: full ink against muted, an underline or an outline pill.
-- No buttons. Actions are words: an underlined link with a typographic arrow ("↳ All work",
+- In the monochrome gallery, no buttons: actions are words: an underlined link with a typographic arrow ("↳ All work",
   "Project ↗"), a bracketed label ("[ See all ]"), a word for a control ("Menu", "Sound off").
 - Icons: none, apart from a close on a dialog, a two-line hamburger, a social mark.
 
@@ -70,6 +71,27 @@ Many expressive pages move nothing; type can carry the page.
 
 ## Examples by character
 
+**Technical**
+
+- One quiet scale on white, near-black ink: the name `28px`, `500`, top left, a one-line role `16px`
+  muted under it; the work an index of `48px` hairline rows (the year `14px` tabular muted, the title
+  `16px`, what it runs on `13px` mono muted, an arrow at the right); controls `4px`; the action an
+  underlined email link; set apart by rules.
+- A dark grey ground (`#111`), off-white ink; the name `20px` mono, top left, a live local time
+  `13px` mono, top right; a grid of project tiles with `8px` gutters, each a screenshot at `6px`
+  corners in a `1px` border, its caption `12px` mono (project, year); one quiet text link to the
+  code; set apart by borders.
+
+**Humanistic**
+
+- A warm ground, deep brown ink; a one-sentence bio of 22 words at `40px`, regular, `1.2` leading;
+  below it a masonry of illustrations with `8px` gutters, corners `12px`; the action "Say hello" an
+  underlined `18px` link; set apart by space.
+- A pale sage ground, the person's photograph `320px` wide at left, corners `16px`; at its right the
+  name in a `48px` humanist sans and a two-line intro at `18px`; three pieces of work as large tiles
+  `24px` apart, a `16px` title and a `14px` muted line under each; one soft-filled `44px` pill "Get in
+  touch" in the deep green ink.
+
 **Expressive**
 
 - A headline of two words at `220px`, uppercase, tight, edge to edge; a warm off-white ground,
@@ -85,9 +107,9 @@ Many expressive pages move nothing; type can carry the page.
 
 | You see | Fix |
 | --- | --- |
-| A "Get started" button or a filled call to action | Words: an underlined link with an arrow |
+| A "Get started" button, or a filled call to action in a monochrome gallery | Words: an underlined link with an arrow |
 | Captions naming what each piece shows | The client and year, or nothing |
-| Sizes between the giant name and the small labels | Giant and small only |
+| With a giant name, sizes between it and the small labels | Giant and small only |
 | A bento of cards, or every section boxed | Compose: freeform, columns, asymmetric bands |
 | An accent in the chrome beside colourful work | Monochrome chrome |
 | Body text split into words that fade in | Still body; only the display headline moves |

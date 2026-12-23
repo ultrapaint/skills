@@ -29,7 +29,7 @@ Open with it, before the first element: `references/components.md`, `references/
 - A row has no helper line by default. One stays only when the user would otherwise act wrongly
   (a consequence they cannot undo, a limit they will hit first, why the setting is unavailable) or
   as the row's own live data as a value ("Used on 3 invoices"); never because it is true or because
-  the rows beside it have one. A field's format goes in its placeholder, its rule in its error.
+  the rows beside it have one. A format the person can't guess goes in the field's hint, its rule in its error.
   At most one row in three carries a line. A section's note only where its name and rows leave
   its purpose unclear, once under its header.
 - A setting with several options (permissions as checkboxes) is one row: its name, its line if it

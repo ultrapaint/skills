@@ -34,6 +34,44 @@ The primary action sits at the end of a form, in the page header, or fixed to th
 phone when the screen is long; never against the bottom edge of a pane that resizing clips. A
 full-width button on a phone keeps the page margins and its radius.
 
+## The foot of a phone screen
+
+- **The safe area is added to the padding**: `padding-bottom: calc(16px + env(safe-area-inset-bottom))`,
+  so a button ends `16–24px` above the home indicator's zone. `max(16px, env(…))` puts it on the
+  zone's line. `env()` reads `0` until the viewport meta tag has `viewport-fit=cover`.
+- **A docked bar** (tabs, an action bar) runs its fill to the screen's edge, its labels and
+  buttons above the zone. The legal line under a button is above it too.
+- **A pinned action** stands on a bar of the screen's own ground. Where content scrolls under the
+  bar, its top edge is drawn: a `1px` hairline, or a `40–48px` fade above it. Where everything
+  fits, the bar shows no edge. A list whose length varies gets the edge.
+
+## What the phone is held up for
+
+- What the person shows, hands over or reads aloud (a ticket's code, a pass, a pickup number) is on
+  the screen as it opens, large, never behind a button.
+- What they look at from a distance or with busy hands (a cooking step, a workout, a timer) is the
+  largest thing there, its controls few.
+- A changed fact is carried into the ones that follow from it: a train `6` minutes late makes the
+  change after it `44` minutes, not `38`, the old figure struck through.
+
+## Moving between phone screens
+
+- **Deeper** (a list to its item): pushed in from the right, Back at the top left; Back slides it
+  out to the right.
+- **The next step of a flow** (sign-up, setup, a set of questions): Back, the progress and the
+  pinned button stay where they are, outside what moves. Only the step's own content slides, in
+  from the right as the last one leaves to the left; Back reverses it, and the progress fills on
+  to the new step. A screen outside the steps (the welcome, sign-in, whatever opens after the last
+  one) pushes whole.
+- **A task apart** (compose, an edit form): rises to full screen with Close, and drops on closing.
+- **A short choice or an action list**: a sheet.
+- **Between tabs**: no slide.
+
+What arrives, a screen or a step, takes taps from its first frame: the two layers themselves move
+with `transform`, the old one `inert` until it has left, and Back tapped halfway turns them round
+from where they are. A view transition takes no tap until it ends. A Back the browser has drawn itself
+(the edge swipe: `popstate` with `hasUAVisualTransition`) changes the screen at once.
+
 ## A public page's structure
 
 A new section is a band of a new surface or a shared `1px` rule; the colour change or the rule

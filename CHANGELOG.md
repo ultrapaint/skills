@@ -4,6 +4,36 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.3.0
+
+The skill gives a product a character of its own, draws a pattern instead of describing it, and
+knows more about phones, forms and notices.
+
+- **Character.** A public page or a consumer product gets one signature (a form, a face, an edge or
+  a ground) drawn from what it is about; a screen people work in gets none for its own sake. The
+  face, the headline's size and weight, corners and spacing follow the character, with worked
+  examples for each kind of page.
+- **Draw a pattern, write a value.** A change over time, a comparison or a place in a range is drawn
+  on its own data, and the sentence that told it goes, also when the request wrote it. A new review
+  row checks it.
+- **Notices.** What the user must act on now is a Notice in one status hue: neutral with the hue on
+  its icon, or one tint. Red never sits on another status's tint, and the destructive tint is for a
+  failure.
+- **Badges.** A state's badge is coloured whole by its meaning; a dot marks presence, a live state or
+  a dense table's status column.
+- **Forms.** Fields start blank and a format nobody could guess is in the hint; values of one shape
+  group as they are typed and take a paste whole; an optional field says "(optional)" and a required
+  one carries no mark. The primary closes the form at the end edge, or is pinned on a phone's
+  one-job step. A long form is one page for staff who fill it in many times a day, and steps for
+  someone who fills it in now and then.
+- **Phones.** Screens push, rise or stay still by where they lead, and a flow's step slides under
+  its header; the foot of the screen clears the safe area; what the phone is held up for (a ticket's
+  code, a cooking step) is large on the screen as it opens.
+- **Pictures not given.** A list never repeats a placeholder down its rows: its items stand in words
+  or draw what is known of them.
+- **Design systems.** A new system gets a Notice, a quiet destructive button, badge variants by
+  meaning, and text colours for each status.
+
 ## v0.2.0
 
 The skill writes far fewer words of its own on a screen, and the repository is a plugin ready to

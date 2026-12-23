@@ -1,16 +1,19 @@
 # Shop and hospitality
 
-A shop, a food or beauty brand, a restaurant, a bar, a hotel: a humanistic page of photographs
-and bands. What every public page shares (sections, imagery, the photo hero, motion) is in
+A shop, a food or beauty brand, a restaurant, a bar, a hotel: a page of its products and places.
+Most are humanistic; a shop of tools or parts is technical, a fashion or drinks label often
+expressive. What every public page shares (sections, imagery, the photo hero, motion) is in
 `references/pages/landing.md`.
 
 Open with it, before the first element: `references/layout.md`, `references/typography.md`,
 `references/color.md`.
 
+Contents: The page; Type; Colour; Products; Imagery; Restaurant, bar, hotel; Motion; Examples by character; Check.
+
 ## The page
 
 - Full-bleed bands under a photograph; the hero centred, the sections left-aligned.
-- **Between sections:** **Humanistic** `64–100px`; **expressive** `100–160px`.
+- **Between sections:** **Technical** `48–80px`; **humanistic** `64–100px`; **expressive** `100–160px`.
 - **Hero:** the photo hero, or 50/50: a flat brand-colour text panel beside a full-height warm
   photo bleeding to the right edge. Below it, 50/50 bands of a photo and a flat colour panel
   alternate sides.
@@ -18,7 +21,7 @@ Open with it, before the first element: `references/layout.md`, `references/typo
   tracked capitals (`11–13px`); icon-only outline search, account and bag at right, the bag's count
   a small circle or "[0]". An expressive shop keeps search and the bag.
 - **Header icons:** search, account and bag in outline, the same stroke as the wordmark's weight.
-  **Humanistic** `20px`; **expressive** `16px`.
+  **Humanistic** `20px`; **technical** and **expressive** `16px`.
 - **Trust** ("Free shipping · Easy returns") runs as one line or a slow marquee, never a row of
   icons. Social proof is optional. If present, it is one line under the call to action (stars
   with a count, or one press quote), never a logo wall or a testimonial band.
@@ -27,17 +30,18 @@ Open with it, before the first element: `references/layout.md`, `references/typo
 ## Type
 
 - **Headline:** often just the product, range or brand name; a claim only if it says something
-  specific. **Humanistic** `3–5` words; **expressive** `2–4`, most often the name.
-- **Display:** a serif, regular or light, tight; the second line or one word in the same serif's
-  italic. **Humanistic** `48–80px`; **expressive** `64–120px`.
+  specific. Its words and size: the shop's rows in `references/typography.md`.
+- **Display:** **Technical** a neo-grotesque. Otherwise a serif, regular or light, tight; the
+  second line may go muted.
 - **Body** and everything a shopper reads to act: a neo-grotesque or geometric sans.
-- **Body size:** `15–17px`, line-height `1.4–1.5`, in a narrow measure of `40–60` characters.
+- **Body size:** `15–17px`, line-height `1.4–1.5`.
 - **Small text:** buttons and product meta at `11–12px` uppercase, tracked `0.1em`.
 
 ## Colour
 
-- A warm ground (cream, sand, blush, sage); the ink often a deep brand hue (navy, forest,
-  olive-brown, aubergine) that computes to `15:1`.
+- **Technical:** white, a cool light grey or near-black, one accent. Otherwise a warm ground
+  (cream, sand, blush, sage); the ink often a deep brand hue (navy, forest, olive-brown,
+  aubergine), at the ratios a page in one ink holds (`references/color.md`).
 - **One-ink page:** one deep hue carries every heading, line, rule and outline button, with at
   most one filled button in it; the photographs bring every other colour. Single-ink pages slide to
   medium contrast: darken the ink until it computes rather than adding black.
@@ -48,7 +52,8 @@ Open with it, before the first element: `references/layout.md`, `references/typo
 
 ## Products
 
-- **Tile:** no border, no shadow; the product cut out on the page's tint or a pale grey fill, so
+- **Tile:** no border, no shadow (**technical** may draw a `1px` border and put the figures a buyer
+  compares under the name); the product cut out on the page's tint or a pale grey fill, so
   the grid reads as one surface; the name and price under it on one row. Gutters `16–24px`.
 - **Grid and fill:** **Humanistic** `4` columns, the product `12–16px` inside its fill;
   **expressive** `3` columns, the product edge to edge, `0` in.
@@ -98,8 +103,17 @@ Celebration plays where something happens (an order placed), never on arrival.
 
 ## Examples by character
 
+- **Technical:** a white ground, near-black ink, the one accent on "Add" alone; a top bar of text
+  links, a `40px` bordered search field at its centre, "Cart (2)" as a word at right; the hero a
+  product on light grey, `4px` corners, its name in a `40px` neo-grotesque, `600`, the price `24px`
+  tabular, a specification line `13px` mono muted; four columns of tiles in `1px` borders, `6px`
+  corners, `16px` gutters; set apart by borders.
+- **Technical:** a near-black ground, off-white ink; a four-word headline at `56px`, left-aligned,
+  over a specification table of `40px` hairline rows (a `14px` muted label, a `14px` tabular value
+  at the right); one `40px` filled button with the price in it, `6px` corners; products cut out on
+  the ground, no tiles; header icons `16px` outline.
 - **Humanistic:** a 50/50 hero, a flat sage panel at left holding a four-word serif headline at
-  `72px`, the last word italic, a warm full-height photograph bleeding right; corners `0`; one
+  `72px`, a warm full-height photograph bleeding right; corners `0`; one
   square filled button `44px` tall in the deep ink; trust as one line under it; header icons `20px`
   outline.
 - **Humanistic:** a full-bleed warm photograph with a three-word claim centred at `56px` in white
@@ -116,7 +130,7 @@ Celebration plays where something happens (an order placed), never on arrival.
 
 | You see | Fix |
 | --- | --- |
-| Product tiles in bordered or shadowed cards | The product on the page's tint, name and price under it |
+| Product tiles in shadowed cards, or in borders on a page that isn't technical | The product on the page's tint, name and price under it |
 | Two badges on a tile, or badges in different corners | One, in the same corner on every tile |
 | A menu or price list as an image | Hairline rows, the price right-aligned |
 | A shop with no photographs of its products, places or people | Real photographs, through the page |

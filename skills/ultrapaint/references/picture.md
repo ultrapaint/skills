@@ -40,8 +40,9 @@ drag handle at the top right, filters below the title or on its line as the pict
 - **Fills**: every strong fill stays: a selected item in the brand colour, a dark featured card, a
   coloured button, a row or a cell tinted by its state. None becomes a white card with a hairline
   or a grey row with a coloured bar.
-- **Badges**: the system's neutral Badge in the picture's case, radius and border; a coloured dot
-  only where the picture marks a status; a bare number stays a bare number.
+- **Badges**: the system's Badge in the picture's case, radius, border and tone. A status the
+  picture tints stays tinted in the same meaning, and a neutral one stays neutral. A dot appears
+  only where the picture draws one. A bare number stays a bare number.
 - **Colours that tell things apart**: each tag's hue, each step of a stepper, each category. None
   flattens to one grey.
 - **Images**: each one there and loaded, of the same kind: a photo stays a photo, a screenshot
