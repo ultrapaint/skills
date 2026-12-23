@@ -53,8 +53,8 @@ width cap; a muted `18–20px` subhead `16–24px` below, two sentences broken b
 actions `24–40px` lower; at most one muted reassurance line; the visual or the logos.
 
 - The visual shows the product doing its job, readable at a glance: a real phrase being learned, a
-  route planned, an order packed. A form, a calendar or a flat colour beside the headline is not
-  the product.
+  route planned, an order packed. A flat colour, or a form or a calendar that isn't the
+  product's own screen, shows nothing of it.
 - The headline's size, weight and number of words: the table in `references/typography.md`.
 - Actions: **Technical** `2–3`, pills; **humanistic** `2`, pills; **expressive** `1`, a text link.
 - A filled primary beside a secondary of its height and shape (outline, grey or translucent fill,

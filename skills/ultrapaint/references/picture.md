@@ -41,7 +41,7 @@ drag handle at the top right, filters below the title or on its line as the pict
   coloured button, a row or a cell tinted by its state. None becomes a white card with a hairline
   or a grey row with a coloured bar.
 - **Badges**: the system's Badge in the picture's case, radius, border and tone. A status the
-  picture tints stays tinted in the same meaning, and a neutral one stays neutral. A dot appears
+  picture tints stays tinted in the same meaning, and a neutral one stays neutral, where the core would colour it too. A dot appears
   only where the picture draws one. A bare number stays a bare number.
 - **Colours that tell things apart**: each tag's hue, each step of a stepper, each category. None
   flattens to one grey.

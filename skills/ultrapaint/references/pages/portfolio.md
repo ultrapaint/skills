@@ -75,10 +75,10 @@ Many expressive pages move nothing; type can carry the page.
 
 - One quiet scale on white, near-black ink: the name `28px`, `500`, top left, a one-line role `16px`
   muted under it; the work an index of `48px` hairline rows (the year `14px` tabular muted, the title
-  `16px`, what it runs on `13px` mono muted, an arrow at the right); controls `4px`; the action an
+  `16px`, what it runs on `13px` muted, an arrow at the right); controls `4px`; the action an
   underlined email link; set apart by rules.
-- A dark grey ground (`#111`), off-white ink; the name `20px` mono, top left, a live local time
-  `13px` mono, top right; a grid of project tiles with `8px` gutters, each a screenshot at `6px`
+- A dark grey ground (`#111`), off-white ink; mono labels its chosen move; the name `20px` sans, top
+  left, a live local time `13px` mono, top right; a grid of project tiles with `8px` gutters, each a screenshot at `6px`
   corners in a `1px` border, its caption `12px` mono (project, year); one quiet text link to the
   code; set apart by borders.
 
@@ -88,7 +88,7 @@ Many expressive pages move nothing; type can carry the page.
   below it a masonry of illustrations with `8px` gutters, corners `12px`; the action "Say hello" an
   underlined `18px` link; set apart by space.
 - A pale sage ground, the person's photograph `320px` wide at left, corners `16px`; at its right the
-  name in a `48px` humanist sans and a two-line intro at `18px`; three pieces of work as large tiles
+  name in a `44px` humanist sans and a two-line intro at `18px`; three pieces of work as large tiles
   `24px` apart, a `16px` title and a `14px` muted line under each; one soft-filled `44px` pill "Get in
   touch" in the deep green ink.
 

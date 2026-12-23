@@ -43,7 +43,8 @@ On desktop, `40×40px` where the density allows; `24×24px` is the floor, not th
 
 A form's field starts blank: a placeholder vanishes as the person types, so it never holds the label
 or an example they still need. Three fields need no visible label of their own: a search field with
-its magnifier, a message box, and a field whose row label names it. An error is tied to its field. A
+its magnifier, a message box in a conversation headed by who it goes to, and a field whose row label
+names it. Each still has its accessible name. An error is tied to its field. A
 mark of required or optional is words or an explained symbol, never colour alone
 (`references/kinds/form.md`).
 

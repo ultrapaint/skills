@@ -74,7 +74,7 @@ hover.
 | Content entering a public page on scroll | `500–800ms` |
 | A spinner's turn | `1000ms`, `linear` |
 
-Only a phone's screens, the full-height moves and content entering a public page pass `300ms`; nothing in a product
+Only a phone's screens, the full-height moves, a shared element and content entering a public page pass `300ms`; nothing in a product
 passes `500ms`. Exits retrace the path they came in on and run
 shorter: `150ms` where the entrance took `200–250ms`.
 
@@ -115,7 +115,7 @@ icon or a label. Nothing flashes more than three times a second.
 | A phone app's screens swapping with no motion, or all with the same one | Deeper pushes and Back reverses it; a task apart rises and drops; tabs stay still |
 | An intro or preloader holding the content back | Show the content at once |
 | Back, the progress or the pinned button sliding away with a flow's step | They stay still; the step's content slides |
-| A phone screen or step that takes no tap until it has arrived, as in a view transition | Two layers moved with `transform`, the old one `inert` until it has left |
+| A phone screen or step that takes no tap until it has arrived, as in a view transition | Two layers moved with `transform`, the leaving one `inert`, and live again at once when Back turns it round |
 | A selection fill that fades as the keyboard moves it | Instant; a fade only on hover |
 | A cascade whose last step starts after `500ms`, or a stagger in a product's daily screen | Shorter delays or fewer steps; none in a product's daily screen |
 | A scroll reveal that replays on scrolling up | Once |

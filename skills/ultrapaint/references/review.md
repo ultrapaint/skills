@@ -14,7 +14,7 @@ tables.
   colour, surfaces and borders, icons, motion, components, usability, accessibility, and how it
   keeps to a picture it was given.
 - **Within the request.** Its own words are used as written: a word, a label or a line of copy it
-  gives is not a finding, except a sentence that tells a pattern (W32). A picture it gave decides
+  gives is not a finding, except a sentence or a phrase that tells a pattern (W32). A picture it gave decides
   the look. A component of the design system draws itself as the system draws it. Report only what
   the designer can change within the request.
 - **Within its scope.** Judge the screens that are there. A screen, state or flow the request did
@@ -83,7 +83,7 @@ each gap. A row that matches is a finding: report where it is, the row's id and 
 | W28 | More lines under labels or sentences of the interface's own in the first viewport than its kind allows (`references/words/interface.md`, Lines under labels); data is not counted | Cut to the limits, the lines that fail the test first |
 | W29 | A reason given for a personal detail that is vague or not the product's own ("to personalise your experience"), or a reason under a phone or email that only says what the task already needs it for | The concrete reason; none where the task gives it, a line only for a use the person would not expect; no field where there is none |
 | W30 | A row's second line written for the record (a summary of a message, a reason as a sentence) | The record's own text or a short fact |
-| W32 | A sentence telling a pattern in the data (the busy days, slower than last month, near the limit, open until two and again after six), with times in it or not, over its drawing, cut into labels on it, or with no drawing; the request having written it does not keep it | The drawing alone, the sentence its text alternative; a status that matters keeps its word, and the one pick the person came for stays as a short value |
+| W32 | A sentence or a phrase telling a pattern in the data (the busy days, slower than last month, near the limit, open until two and again after six), with times in it or not, over its drawing, cut into labels on it, or with no drawing; the request having written it does not keep it | The drawing alone, the sentence its text alternative; a status that matters keeps its word, and the one pick the person came for stays as a short value |
 
 ## Hierarchy
 
@@ -191,11 +191,11 @@ each gap. A row that matches is a finding: report where it is, the row's id and 
 | C3 | A palette token in a component's colours | The semantic token it stands for |
 | C4 | A blue-grey neutral the character does not ask for | A neutral or warm one; if the system's own is blue-grey, tell the user |
 | C5 | The accent on headings, icons or dividers, unless a public page's chosen move or treatment sets it | Neutral; the accent stays on the action and the selection |
-| C6 | Any second hue in a product's own screens; on a public page, one with no fixed job | Remove it |
+| C6 | Any second hue in a product's own screens but a status's, on what reports that status; on a public page, one with no fixed job | Remove it |
 | C7 | A state shown as a neutral Badge with a coloured dot outside presence, a live state or a dense table's status column; or tints and solid fills mixed | The Badge's variant of that meaning: the whole badge in its hue, the word in its hue; a system's Badge with dots alone gets the variants first |
 | C8 | A selected item on a pale tint of the accent | The system's selected style: neutral, or solid brand |
 | C9 | A gradient on navigation, cards, buttons or a state | A solid fill; a gradient lights a public page or draws a picture with nothing on it (a swatch, an artwork) |
-| C10 | A foreground ink below `15:1`, outside a public page's single ink (`references/color.md`) | The foreground token; if the token itself is below, tell the user |
+| C10 | A foreground ink below `15:1`; on a public page in one ink, body under `7:1`, or its display or a tint of the ink under `4.5:1` | The foreground token, or the ink darkened or lightened until it computes; if the token itself is below, tell the user |
 | C11 | A legend for series already labelled at their lines | Remove it |
 | C12 | A status colour as decoration or a chart series | Neutral, or the chart colours |
 | C13 | Hard-coded white or grey text on a coloured fill | The fill's foreground pair |

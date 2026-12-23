@@ -41,7 +41,8 @@ Contents: The page; Fields; Actions; A long form; The end of a flow; Password; O
 - A limit on free text shows as a count, "24 characters left". Where people often reach it (a text
   message, a sender name) the count is there from the start; where few do (a note of `200` or more)
   it appears at about three quarters. Over it, the count stays and the error says how many to cut.
-- A form's fields start blank, with no placeholder. A format the person can't guess (a registration, a tax
+- A form's fields start blank, with no placeholder, a contact form's message too; only a search field
+  and a chat's message box keep theirs. A format the person can't guess (a registration, a tax
   or policy number) is an example in the muted hint under the field ("GB123456789"); none where
   everyone knows it (a name, an email, a phone), and never "Enter your email"; no underscores or
   sample inside.

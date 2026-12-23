@@ -22,7 +22,8 @@ through its type.
   Geist Mono, JetBrains Mono): a code block, a command, a key or a token the reader copies. Ids,
   times, figures, labels, tabs, buttons, captions and table cells stay in the sans, its tabular
   figures where numbers line up in a column. A public page whose chosen move sets mono labels or
-  captions keeps them (`references/moves.md`).
+  captions keeps them (`references/moves.md`), and so do the titles and main figures of a product whose
+  signature is a mono face (`references/character.md`).
 - **Humanistic**: a friendly geometric or humanist sans for the interface (Figtree, DM Sans,
   Onest, Manrope, Lexend, Nunito, Sora); a rounded face (Fredoka) for a playful product's
   headings. Headlines may take a serif display or a friendly display face over that plain sans
@@ -58,10 +59,10 @@ The hero's headline, one size on the page, by the first row that fits:
 | Headline | Desktop | Weight | Words |
 | --- | --- | --- | --- |
 | A portfolio's giant name | `150–400px` | regular or bold | the name |
-| A brand's home | `96–190px` | the brand's | `1–3` |
 | A technical shop's headline or product name | `40–56px` | `600` | the name, or `3–5` |
 | A shop's serif, humanistic | `48–80px` | regular or light | `3–5` |
 | A shop's serif, expressive | `64–120px` | regular or light | `2–4` |
+| A brand's home that is not a shop's | `96–190px` | the brand's | `1–3` |
 | An editorial front, technical | `76px` | `600` | about `4` |
 | An editorial front, expressive | `120px` | the display face's | about `3` |
 | **Technical** | `56–84px`, about `64px` | `600` | `4–8` |
@@ -112,7 +113,7 @@ choice (a restaurant, a brand page), not a default.
 | A slashed zero in a consumer product's prices, times or dates | A face with a plain zero |
 | A paid face the product does not load and the user holds no licence for | The nearest free face of its kind |
 | Three or more families | One, two at most |
-| The mono on anything but code: a heading, body, an id, a time, a figure, a label, a tab, a button, a cell | The sans, tabular figures in a column; the mono for code and what is copied as code, or where a public page chose a move that sets it (`references/moves.md`) |
+| The mono on anything but code: a heading, body, an id, a time, a figure, a label, a tab, a button, a cell | The sans, tabular figures in a column; the mono for code and what is copied as code, or where a public page chose a move that sets it (`references/moves.md`) or the product's signature is a mono face |
 | A public page with two hero sizes | One hero size; the rest plainly smaller |
 | A headline with two or more accents | One, or none |
 | A small uppercase label above a heading | Remove it, unless it states a fact the heading cannot |
