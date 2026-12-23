@@ -44,6 +44,10 @@ status icon takes the status colour and sits beside a word. Draw each glyph once
 An icon stands without a label only for actions everyone knows: close, search, more, edit,
 delete, add, menu, cart, account, play and pause, sound, previous and next, and platform marks.
 
+One more stands alone: an icon repeated along a series that everyone knows (the sport on each day
+of a training log, the file type on each attachment). Its word is its accessible name; under every
+item it would only repeat the icon.
+
 ## Where icons help
 
 Top-level navigation, menu actions, status, the magnifier in a search field, a check or dash in a
@@ -76,6 +80,7 @@ sound, pause.
 | Icon-to-label gaps that differ between controls | One small step everywhere |
 | A filled region mixing outline icons, or a second set to get filled ones | One style per region; say the set has none |
 | An icon alone for an action outside the known list | Add its label |
+| The same word under the same icon along a row (Run, Run, Swim) | The icon alone, its word as its accessible name |
 | A format badge on a plain article card | Only where the format differs |
 | A marquee, carousel or video that moves on its own with no pause | Add the pause control |
 | An expressive page with icons on its links and menu | Words, a typographic arrow at most |

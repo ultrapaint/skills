@@ -38,8 +38,9 @@ lighter over the darker. A contrast not computed is a guess; a fill that works o
 vanish on dark.
 
 A deep brand ink (navy, forest green) counts as the foreground when it computes to `15:1`, and so
-does an off-white on a dark ground. On a single-ink page, darken the ink until it computes rather
-than adding black.
+does an off-white on a dark ground. A public page set in one ink (gold on near-black, cream on
+ochre) holds `7:1` for its body, `4.5:1` for its display and for any tint of the ink; darken or
+lighten the ink until it computes rather than adding black.
 
 ## One hue, one meaning
 
@@ -52,7 +53,7 @@ come before separate hues, and separate hues only past what a label and a tint c
 `30°` from the primary and from each other. Two places keep a hue per category on purpose, each
 with its label beside it: a shop's ranges or flavours, as the brand's device on their tiles
 (`references/pages/shop.md`), and a move chosen to key groups by hue (`references/moves.md`). A
-category keeps its mark wherever it appears, and a filter for a status repeats the status's dot.
+category keeps its mark wherever it appears, and a filter for a status repeats the status's tint or icon.
 A change badge (↗ 1.2%) is the neutral Badge with its arrow; nothing in it takes a colour.
 
 ## Charts
@@ -69,6 +70,18 @@ A change badge (↗ 1.2%) is the neutral Badge with its arrow; nothing in it tak
 A gradient is light: a glow behind a product screenshot, a wash in a hero, a screenshot fading
 into the page at its foot, a band fading into the next. It is never a state, so buttons stay
 solid. Text on it is computed as on a photograph.
+
+A picture inside an interface may be drawn with one: a swatch of a theme, an artwork, an app's
+icon. It is a picture when it is sized as an object, nothing on it is read or pressed, and the
+card, row or control around it is whole without it.
+
+A product's chrome is flat unless DESIGN.md or the request asks for a gradient there. Unless they
+give its strength too, it is faint light, a signature's included:
+
+- **Where**: empty ground (a header band, a title bar, a sidebar's head, an empty state), clear of
+  body text, lists, tables, forms and the canvas.
+- **How faint**: its two ends one surface step apart or less, the accent in it at `12%` or less.
+- **Labels and icons on it** pass their contrast at its worst point, with no scrim.
 
 ## A public page
 
@@ -93,3 +106,4 @@ solid. Text on it is computed as on a photograph.
 | A hue for every category where a label tells them apart, outside a shop's ranges and a move that keys groups by hue | The label; a hue for the one that needs attention |
 | A colour logo strip beside an accent | Greyscale or monochrome |
 | Type on a bright photograph with no scrim | An overlay or a bottom scrim |
+| A glow behind a product screen's title, navigation or list | Flat; where DESIGN.md allows one, faint and on empty ground |

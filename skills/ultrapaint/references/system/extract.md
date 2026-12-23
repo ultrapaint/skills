@@ -26,7 +26,7 @@ Measure, then round to a scale:
 - **Theme and accent**: dark stays dark, a purple brand stays purple. The accent is the colour of
   the primary button, not the most frequent colour.
 - **Neutrals and text**: sample the page, the card and the sunken surfaces, then the text from
-  darkest to lightest. Each text colour is a level, the darkest the foreground: two are
+  the most contrast to the least. Each text colour is a level, the first the foreground: two are
   foreground and muted; three add faint; four put base between the foreground and muted.
 - **The selected state**, as the product draws it: a neutral fill, or a solid brand fill.
 - **The face**: name it from its letterforms (the `a`, `g`, `R`, `1`) and check it against what
@@ -36,7 +36,8 @@ Measure, then round to a scale:
 - **Spacing and radius**: the gaps that repeat are the steps; buttons, fields, cards and badges
   each give one radius. A value seen once is a mistake or a one-off, not a step.
 - **Icons**: outline or filled, the stroke, the size beside each text size.
-- **Badges**: their case, radius and border; they become the neutral Badge in that shape.
+- **Badges**: their case, radius and border, and the colour each status takes; they become the
+  Badge in that shape, with its variants by meaning (`references/system/components.md`).
 
 ## Scales and roles apart
 

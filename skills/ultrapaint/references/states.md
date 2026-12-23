@@ -19,7 +19,8 @@ command.
 - An action: a spinner inside its control, which keeps its label and its width. The screen is the
   same screen, waiting. A busy control takes the press at once (no second press) and shows its
   indicator only once the wait passes about `400ms`; a wait that can be counted past a few
-  seconds shows its progress.
+  seconds shows its progress. Progress is a bar of its own under or beside the words and figures:
+  a fill whose edge passes behind digits or a button reads as a fault.
 
 ## Errors
 

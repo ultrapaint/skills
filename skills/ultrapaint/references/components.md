@@ -49,6 +49,18 @@ box has a light border; the checked box carries the weight.
   filled button; a border, a tab and a colour together say it three times.
 - A count beside a navigation item sits quiet at the row's right end: a plain muted number, or the
   system's small grey count badge; never an outlined or coloured pill.
+- A state's badge says the state in its word, so it reads without its colour; an icon before the
+  word may repeat it for warning and danger. A dot is never added to every badge: it marks
+  presence and a live state (online, running, syncing), or a dense table's status column where
+  the badge stays neutral and the dot is its one colour.
+
+## Notices
+
+- What the user must act on now (a sign-in to confirm, a failed payment) is the system's Notice:
+  the words at a heading's size, its icon, and one status (the core's Notice
+  rule), in one hue: no red button on an amber notice. Never a Card like the content around
+  it; whatever component would make it quieter is the wrong one. Its buttons are outlined or
+  quietly filled where the screen has a primary of its own: one filled button leads.
 
 ## Tabs and segmented controls
 

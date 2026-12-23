@@ -37,8 +37,9 @@ A toggle: "Send read receipts", not "Read receipts enabled".
 ## Dates and numbers
 
 "2 Oct 2026" or "2 minutes ago"; relative times for what just happened, absolute ones for what is
-planned. Thousands separated, the currency with the amount: "€1,240.00". A placeholder shows an
-example of the format: `name@example.com`.
+planned. Thousands separated, the currency with the amount: "€1,240.00". A field starts
+blank; a format the person can't guess is an example in the hint under it ("GB123456789"), none
+for a name, an email or a phone.
 
 ## Words the screen already says
 

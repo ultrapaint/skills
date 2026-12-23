@@ -6,6 +6,8 @@ exactly as written. A public page's file (`pages/`) gives its own recipes for th
 entrances and reveals: there they are used as that file writes them, and the values below hold
 for everything else.
 
+Contents: Writing it down; Should it move; What moves; Curves; Durations; Stagger and loops; Transitions and springs; Reduced and gated; Check.
+
 ## Writing it down
 
 A static design shows the end state of each transition. Write each one as a line beside the
@@ -21,6 +23,8 @@ gets depends on how often the user sets it off:
 | --- | --- |
 | Once in a while: a first run, a first finished task, a public page's sections arriving | The most it gets: a stagger, a longer entrance |
 | A surface the user opens (a menu, a dialog, a sheet, a toast) | The curves and durations below |
+| A phone app going to another screen | Pushed from the right with Back reversing it, or risen and dropped, by what the screen is (`layout.md`, Moving between phone screens); a flow's next step slides its content alone; none between tabs |
+| An icon tapped to keep something (favourite, save, follow) | It fills and pulses once on the tap, `scale(1)→1.15→1` in `200ms`; already kept when the screen opens, or undone, it does not move |
 | A small state under the pointer (a hover, a tab, a list row) | A colour or opacity change, or none |
 | Many times a minute: typing, a shortcut, the command menu, a selection moved with the keys | None |
 
@@ -64,10 +68,14 @@ hover.
 | Tooltip, small popover | `125–200ms` |
 | Menu, select | `150–250ms` |
 | Dialog, sheet | `200–300ms` |
+| A full-height sheet, a panel across the page, a shared element to a new view | `300–400ms` |
+| A phone screen pushed or risen | `500ms` on the entering curve, which is all but done at `0.6` of it, so it reads as `300ms` |
+| A flow's step sliding under its header | `350ms` on the moving curve |
 | Content entering a public page on scroll | `500–800ms` |
 | A spinner's turn | `1000ms`, `linear` |
 
-Only content entering a public page passes `300ms`. Exits retrace the path they came in on and run
+Only a phone's screens, the full-height moves and content entering a public page pass `300ms`; nothing in a product
+passes `500ms`. Exits retrace the path they came in on and run
 shorter: `150ms` where the entrance took `200–250ms`.
 
 ## Stagger and loops
@@ -78,6 +86,8 @@ shorter: `150ms` where the entrance took `200–250ms`.
 - **A marquee or ambient drift**: `linear`, `20000ms` or more per cycle, slow enough to read; on a
   public page only, one per screen, paused off screen. Loops side by side fall out of step by
   duration, not delay; a negative delay starts them mid-cycle on first paint.
+- **Whatever moves on its own past `5s`**, CSS or canvas, has a pause a person can reach: a button in
+  view while it moves, the title screen's included, that holds the scene as it stands.
 
 ## Transitions and springs
 
@@ -89,7 +99,8 @@ drag-to-dismiss bounces.
 ## Reduced and gated
 
 Under `prefers-reduced-motion: reduce`, movement becomes a short opacity fade and what aids
-comprehension stays; opacity-only fades may stay. Hover motion runs only under
+comprehension stays; opacity-only fades may stay. A loading spinner keeps turning, its wait also said
+in words; a skeleton holds still. Hover motion runs only under
 `@media (hover: hover)`. Every state a motion shows is also visible without it, as a colour, an
 icon or a label. Nothing flashes more than three times a second.
 
@@ -101,9 +112,14 @@ icon or a label. Nothing flashes more than three times a second.
 | `transition: all` | Name each property |
 | `ease-out` written where the entering curve was meant | `cubic-bezier(0.23, 1, 0.32, 1)` |
 | `width`, `height`, `top` or `left` animated | `transform`; `height` only for an accordion |
+| A phone app's screens swapping with no motion, or all with the same one | Deeper pushes and Back reverses it; a task apart rises and drops; tabs stay still |
 | An intro or preloader holding the content back | Show the content at once |
+| Back, the progress or the pinned button sliding away with a flow's step | They stay still; the step's content slides |
+| A phone screen or step that takes no tap until it has arrived, as in a view transition | Two layers moved with `transform`, the old one `inert` until it has left |
 | A selection fill that fades as the keyboard moves it | Instant; a fade only on hover |
 | A cascade whose last step starts after `500ms`, or a stagger in a product's daily screen | Shorter delays or fewer steps; none in a product's daily screen |
 | A scroll reveal that replays on scrolling up | Once |
+| A loop past `5s` with no way to stop it | A pause button in view |
 | Movement still running under reduced motion | An opacity fade |
+| A spinner stopped under reduced motion | It keeps turning |
 | Hover motion on a touch device | Gate it on `(hover: hover)` |

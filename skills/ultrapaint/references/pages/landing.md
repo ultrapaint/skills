@@ -5,20 +5,21 @@ A product's public page, section by section. Its first two parts hold on every p
 Open with it, before the first element: `references/layout.md`, `references/typography.md`,
 `references/color.md`, `references/iconography.md`.
 
+Contents: Every public page; Motion; Hero; By character; Proof and features; Pricing; FAQ, quotes, close, footer; Posts and help; Examples by character; Check.
+
 ## Every public page
 
 - **Sections** change by a band of a new surface or a gap; a hairline between them keeps
   `32–80px` clear each side. Or they are inset sheets: rounded panels (`20–40px`) inset one value,
   `8–24px`, from the viewport, padded `40–60px`, touching or `16–24px` apart.
-- **Length:** **Technical** `7–10` sections, `120–160px` apart; **humanistic** `6–10`, `120–200px`
-  apart; **expressive** `2–7`, bands meeting edge to edge.
-- **Corners:** **Technical** cards `16px`, controls `8px`; **humanistic** cards `24px`, controls
-  `8px`; **expressive** `0–6px`, controls square.
+- **Length:** **Technical** `7–10` sections; **humanistic** `6–10`; **expressive** `2–7`. How far
+  apart they sit is each kind's: By character below, or the kind's own file.
+- **Corners:** the character's (`references/system/foundations.md`, Radius).
 - **Type:** section headings `36–56px`, card titles `17–28px`, feature body `16–20px`. Headlines
   in sentence case; uppercase display is a brand's choice. Uppercase mono carries indices,
   stat captions and legal lines; a section heading has no label above it.
 - **A headline sets apart one thing or nothing:** a muted second line at the same size and weight
-  (it replaces the subhead), one word in the accent or a serif italic, or a highlighter bar.
+  (it replaces the subhead), or one of the other devices in `references/typography.md`.
 - **Imagery** runs through the page, or one strong hero picture and type after it: a real photo
   of the product, place, people or work; illustration only where nothing can be photographed or
   the brand draws. One set, one ratio, corner and treatment; toned to the page (a duotone in the
@@ -26,7 +27,8 @@ Open with it, before the first element: `references/layout.md`, `references/typo
   edge. A caption adds a place, date, credit, client or price, or is absent.
 - **Photo hero:** a full-bleed photo or video under a bottom gradient scrim, white or cream type
   low-left where it is darkest, one small white or outline pill.
-- **Header:** a top bar of text links, no icons, the main action repeated small at its right; no
+- **Header:** a top bar of text links, the main action repeated small at its right, no icons but a
+  shop's search, account and bag; no
   hamburger on a wide screen.
 
 ## Motion
@@ -50,9 +52,10 @@ lines of about `12–20` characters each, broken right before a set-apart phrase
 width cap; a muted `18–20px` subhead `16–24px` below, two sentences broken between them; the
 actions `24–40px` lower; at most one muted reassurance line; the visual or the logos.
 
-- The headline: **Technical** `56–84px`; **humanistic** `60–110px`; **expressive** `90–170px`;
-  `34–46px` on a phone; tracked tight.
-- Its words: **Technical** `4–8`; **humanistic** `4–8`; **expressive** `2–5`, often the name.
+- The visual shows the product doing its job, readable at a glance: a real phrase being learned, a
+  route planned, an order packed. A form, a calendar or a flat colour beside the headline is not
+  the product.
+- The headline's size, weight and number of words: the table in `references/typography.md`.
 - Actions: **Technical** `2–3`, pills; **humanistic** `2`, pills; **expressive** `1`, a text link.
 - A filled primary beside a secondary of its height and shape (outline, grey or translucent fill,
   or a text link with an arrow); white on a dark ground; stacked full width on a phone, primary
@@ -67,13 +70,14 @@ actions `24–40px` lower; at most one muted reassurance line; the visual or the
   it. The hero is a real screenshot wider than the text, on a soft gradient, an offset tinted slab
   or a glow at its top, fading at its foot or overhanging the band below; no bezel, no caption.
   On near-black, the accent is only light behind the screenshot, and cards sit a step lighter.
-- **A serif on a product:** a free serif display (Instrument Serif, Newsreader, Source Serif 4,
-  Fraunces) at `56–88px`, regular, over a small muted sans; the screenshots keep their sans.
-- **Humanistic:** bands under the photo hero, a warm ground, panels inset `8–16px`.
-- **Expressive:** composed (freeform, editorial columns, asymmetric bands), never a bento; the
+- **A serif on a product**, only where DESIGN.md names one: at the headline's size, regular, over a
+  small muted sans; the screenshots keep their sans.
+- **Humanistic:** bands under the photo hero, `120–200px` apart, a warm ground, panels inset
+  `8–16px`.
+- **Expressive:** composed (freeform, editorial columns, asymmetric bands meeting edge to
+  edge), never a bento; the
   product may take the first screen; actions may be text links; no icons.
-- **Expressive** brand home: no cards, with photos and type set apart by space; corners `0–4px`;
-  one action or none, as a text link; display `96–190px`.
+- **Expressive** brand home: no cards, with photos and type set apart by space; one action or none, as a text link.
 
 ## Proof and features
 
@@ -136,8 +140,7 @@ actions `24–40px` lower; at most one muted reassurance line; the visual or the
   link.
 - **Help centre:** search is the hero, a pill about `640×64px`; articles as hairline rows with a
   chevron. Pricing, help and contact pages carry little imagery.
-- **About:** a text-only hero; the story in large body, `18–24px`, left-aligned in one column of
-  about `60ch`; no cards and no icons, with rules or space between parts; actions are text links
+- **About:** a text-only hero; the story in large body, `18–24px`, left-aligned in one column; no cards and no icons, with rules or space between parts; actions are text links
   or there are none.
 
 ## Examples by character
@@ -161,7 +164,7 @@ actions `24–40px` lower; at most one muted reassurance line; the visual or the
     set apart.
   - A light ground; a `96px` serif headline of three words set left across two editorial columns;
     `0` corners; no button, a text link at the column's foot; one illustration crossing the right
-    edge; one word in italic.
+    edge; nothing set apart.
 
 ## Check
 

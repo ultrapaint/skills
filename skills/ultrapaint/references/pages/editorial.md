@@ -17,7 +17,7 @@ Open with it, before the first element: `references/layout.md`, `references/typo
 - Open: sections `64–160px` apart, about `120px`; only a news front with many stories closes the
   step.
 - A magazine's or a blog's opening headline (its title, or one feature alone on the first screen):
-  **Technical** `76px`, about `4` words; **expressive** `120px`, about `3` words. A news front
+  at its row's size in `references/typography.md`. A news front
   opens on its lead story instead, at the story stack's sizes.
 - No buttons on the stories: their headlines are the links.
 - Controls and the page's one action: **Technical** a filled pill or rounded button `34px` high,
@@ -53,7 +53,7 @@ bylines): coral, yellow, purple, crimson, orange. A blog may run a single ink on
 - One column; the headline in the display serif.
 - Reading text in the product's sans, or in a text serif where the publication's system has one
   or the user asks.
-- Reading text `17–20px`, line height `1.4–1.5`, `50–70` characters a line.
+- Reading text `17–20px`, line height `1.4–1.5`.
 - A drop cap may open it. Links are underlined in the text's own ink.
 - Search and account sit in the masthead; a share rail beside the article is the one other place
   icons go.

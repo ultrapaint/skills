@@ -3,7 +3,7 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Ultrapaint
@@ -37,9 +37,10 @@ says what each is called there.
 
 1. **Settle the character.** DESIGN.md's Overview says how the product should feel, and its
    tokens say the rest; a design system without a DESIGN.md says it through its face, radius and
-   colours. Take it and ask nothing. When neither exists, open `references/character.md` before
-   the first element: it settles the character from the product, the picture or the request, or
-   asks the user one question, and writes it down.
+   colours. Take it, its signature included, and ask nothing. When neither exists, open
+   `references/character.md` before the first element: it settles the character and, for a public
+   page or a consumer product, one signature, from the product, the picture or the request, or
+   asks the user one question, and writes them down.
 2. **Name the screen's job, its primary action and its kind** in one sentence: "Billing settings:
    change the plan; settings." Open the kind's file from the table below now, before the first
    element, and the files its first lines name with it. When you cannot name the job, ask the user.
@@ -53,7 +54,9 @@ says what each is called there.
    heading and delete it unless it states a fact the heading cannot. Read the first viewport's
    words that are the interface's own (titles, labels, lines under them, hints, intros, not the
    data) and, for each line under a label and each sentence, name what the user would get wrong
-   without it; remove the ones you cannot. Look at the page at the
+   without it; remove the ones you cannot. Then find each phrase that tells a pattern (quiet after
+   three, growing, longer than last time, nearly full), the request's own included: where a drawing
+   shows it, delete the phrase; where none does, draw it. Look at the page at the
    phone's width and the desktop's, in a view at a width or else in a browser: every image loads,
    and a headline set in pieces keeps the spaces between its words. Look at it again with each of
    its lists at the most it can hold, then with each empty: swap its data for the look, fix what
@@ -142,6 +145,14 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - A row may carry its record's own second line (a date, a count, a status, a place, the opening
   of a message as its author wrote it), as a value or a fragment; never a summary written for the
   record ("Asks the price for 12 kettles", "Tracking has not moved since 9 Nov") or a verdict on it.
+- Draw a pattern, write a value. A change over time, a comparison, a share, a place in a range or
+  where now is goes on its own data: a bar for each hour, a marker on a scale, an icon on each item
+  of a series ("runs until Wednesday, then swims"), the current item highlighted. The drawing
+  replaces the sentence, also when the request wrote it: "Busy until about lunch, quiet after
+  15:00" becomes the bars and stays only as their text alternative. The one pick the person came for
+  is a value, said once and short, its place highlighted ("Shortest queue Tuesday"). A drawing that
+  needs a legend or an explanation loses to the value. Words are for a cause, an instruction, a
+  consequence, a status that matters, a message someone wrote and an exact value.
 - Never comment on the screen's own numbers: no verdict and no arithmetic under a figure ("Behind
   pace by…", "about $202,000 a week", "1.6× what is left"). A target line, a marker or a colour
   says good or bad; a derived figure the user needs is a value with its unit ("€67 / day") in its
@@ -151,12 +162,12 @@ says what the content already shows is noise: remove it, rather than shrinking o
   in 8 days", not "Payday is 28 Nov, in 8 days." A sentence is for an alert, an error, an empty
   state, a confirmation, or a consequence that needs its *because*.
 - The implicit stays unsaid: not what the control, its value, its place or its neighbours show (a
-  picker's formats, the period a date control shows, a count of the rows below, "Optional" where
-  the form marks what is required). A fact is said once: a banner, a badge and a row's line never
+  picker's formats, the period a date control shows, a count of the rows below, a mark on a
+  required field where only optional ones say so). A fact is said once: a banner, a badge and a row's line never
   repeat each other.
-- Where words go: scope, period and unit in the controls; a format or limit in the placeholder,
-  the label or the error; a section's purpose, if it needs one, once under its header, never under
-  each field. A page title stands alone; an introduction before a form's first field holds only a
+- Where words go: scope, period and unit in the controls; a format the person can't guess in a
+  hint under the field, a limit in the label or the error; a section's purpose, if it needs one,
+  once under its header, never under each field. A page title stands alone; an introduction before a form's first field holds only a
   rule that changes what the user enters.
 - No decoration: an icon beside every label, a box around one element, a divider between things
   already apart, a badge that says nothing, an icon inside a field its label names.
@@ -192,8 +203,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - One page for every width, smallest first, with what changes at each breakpoint; never a second
   design for the phone. Check at the system's breakpoints, or `390` and `1440`: something moves at
   each (a panel becomes a sheet, columns stack, a table becomes a list).
-- Text and controls stay `16px` or more inside the edge on a phone; backgrounds, media and
-  full-width tables may bleed. The primary action stays reachable.
+- A phone's side margin is `20px` (`16–24px`; never under `16px`), one edge for text, fields,
+  cards and buttons; backgrounds, media and full-width tables may bleed. The primary action stays
+  reachable.
 - A sidebar is the window's height and scrolls inside itself; what sits at its foot (the
   account, the plan) stays in view, never below the window's edge.
 - One scroll region per page. A horizontal scroller lets the next item peek `16–32px`.
@@ -230,17 +242,17 @@ says what the content already shows is noise: remove it, rather than shrinking o
 
 - Every text takes a text style of the system: size, weight and line height as one decision. Its
   face is the product's, loaded; a fallback face reads as a defect. One sans for the interface,
-  Inter or Geist when nothing names one; a serif only for a page's display headlines, unless the
-  user asked for one.
+  Inter or Geist on a screen people work in when nothing names one, and on a public page or a
+  consumer product chosen from the character (`references/typography.md`); a serif only for a page's display headlines, unless the user asked for one.
 - Three sizes on a product screen (title, body, small), a fourth only for one display figure; a
-  public page up to six, with one hero size (by character, about `64–140px`, `references/typography.md`). Emphasis inside a role is one
+  public page up to six, with one hero size (`references/typography.md`). Emphasis inside a role is one
   weight step, `400` to `500`, not a size.
 - A title is large only on a page about one thing. A top bar's or panel's title is body size, one
   weight up; a dialog's or small form's is about `18–20px` semibold, by the character. A display
-  headline ranks by size, at its character's weight: technical `600`, humanistic `500`,
-  expressive `800`; a brand set light and friendly keeps `400–500`; a thin face only for a
-  literary or luxury brand.
-- Control text (navigation, tabs, buttons, menu items) is one style, medium, never bold.
+  headline ranks by size, at the size and weight `references/typography.md` gives its character; a
+  thin face only for a literary or luxury brand.
+- Control text (navigation, tabs, buttons, menu items) is one style, medium, never bold, so the
+  controls never outweigh the content they act on.
   Navigation is muted; the current item takes the foreground and its row's fill.
 - A field label is semibold, `600`, in the foreground, one style wherever a label sits (a field,
   a checkbox or switch row, a group, a table's row label). In "View · Daily", the label is muted,
@@ -251,9 +263,10 @@ says what the content already shows is noise: remove it, rather than shrinking o
   `1.5`, other text wrapping to three lines `1.4` or more.
 - Tracking: headings `24px` and up `-0.02em`; capitals at label sizes `0.05–0.1em`; uppercase
   display `40px` and up `0` or tighter; body `0`.
-- A paragraph runs `45–65` characters: cap its column at about `60ch`; a lead, a card's or a
+- A paragraph runs `45–75` characters, `max-width: 65ch`; a lead, a card's or a
   feature's text on a public page nearer `50ch`.
-- Floors: body `16px`, interface text `14px`, captions `13px`, nothing under `12px` except an
+- Floors: text for reading `16px`, an interface's body `14px`, its small text `13px` (`12px` in a
+  technical product), nothing under `12px` except an
   uppercase or mono label on a public page at `11px` and a phone bottom bar's labels at `10–11px`. Under `18px` the weight stays `400` or more.
 - Text colours in levels, each plainly apart from the next: the foreground for what is read first
   (titles, names, values, labels of actions); muted for what qualifies it (descriptions, hints,
@@ -279,26 +292,29 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Neutrals neutral or warm, unless the user asked for a cool feel; when the system's are
   blue-grey for a character that is not cool, tell the user.
 - One accent: the primary action and a chosen option (a selected card, a switch on, a checked
-  box). Headings, icons and borders stay neutral. On a button the accent is the fill with its
+  box), so the accent always means act here or chosen. Headings, icons and borders stay neutral. On a button the accent is the fill with its
   foreground pair. A product's screens have one accent; a public page may add one hue with one
   fixed job.
-- The foreground computes to `15:1` or more on its background; base to about `10–12:1`; muted to
+- The foreground computes to `15:1` or more on its background (a page in one ink:
+  `references/color.md`); base to about `10–12:1`; muted to
   about `6.5–7.5:1`; faint to about `3.5:1`, never under `3:1`. Faint is under AA by choice, so
   it carries only what is found when looked for and repeated beside what it belongs to (an id, a
   timestamp, a count, a placeholder), never a value, an error or the one place a fact someone
   acts on is shown. Compute each from the token values in every theme; two levels closer than
   these blur into one: tell the user and use them all the same.
-- A status badge is the system's neutral Badge (a fill that differs from its card, foreground or
-  muted text) with at most a small coloured dot inside. Status colours report status only, never
-  decoration or a chart series. A category is told by its label; a hue of its own goes to the
-  one a reader must not miss. Every category keeps a hue only on a shop's ranges and in a move
-  that keys groups by hue, its label beside it (`references/color.md`).
+- A state's badge is coloured whole: the Badge's variant of its meaning (info, success, warning,
+  danger) in its hue's soft tint with the word at `4.5:1`, or solid where the system's Badge is
+  solid, never both on a screen; neutral only for a fact with no verdict (a plan, a role). A dot
+  only for presence, a live state or a dense table's status column. A system whose Badge has
+  only the dot gets the variants first: add them and say so (`references/system/components.md`).
+  The one fact that must not be missed is never a Badge. Status colours report status only; a
+  category is told by its label (`references/color.md`).
 - Selected is the system's selected style, a neutral fill or a solid brand fill, never a pale wash
   of the accent. Hover, pressed, focus and disabled are steps of the same role; a state brings no
   new hue.
 - Text on a colour takes its pair (primary-foreground on primary); text on a photograph or a
-  gradient sits on a scrim. A gradient is light on a public page, never a surface for
-  navigation, cards or controls.
+  gradient sits on a scrim. A gradient lights a public page or draws a
+  picture, never a card, a control or a product's chrome.
 - A chart takes the chart colours in order; its series are named on the chart, not in a legend
   the styling makes needless.
 - More: `references/color.md`, when you add a token, compute contrast, colour a chart or colour a
@@ -318,8 +334,10 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - A picture the brief names and doesn't give (the brand's own photos, a product shot) is a
   placeholder in its place and crop: one flat tone of the palette, captioned with what it will
   show. Never a stock photo, unless the person asks for stock photos; then one that shows what
-  the brief says. A chart, a diagram or a screen of the product the page can draw is drawn, not
-  left as a placeholder.
+  the brief says. A list or a grid never repeats a placeholder down its rows: items whose
+  pictures aren't given stand in words, or draw what is known of them (a shop's products keep
+  their picture's place). A chart, a diagram or a screen of the product the page can draw is
+  drawn, not left as a placeholder.
 
 ### Icons
 
@@ -333,23 +351,46 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - An icon earns its place where it speeds recognition: not on headings, eyebrows, names, plain
   links or every bullet; all or none in one menu; at most one in a page header's buttons; no
   folder before every item of a tree.
-- An icon-only button has a tooltip and an accessible name. A brand mark keeps its official form.
+- An icon-only button has a tooltip and an accessible name. A brand mark keeps its official form;
+  the product's own, at the head of its chrome, is identity and stays, whatever else names it.
 - More: `references/iconography.md`, when you choose a set or draw icons for a public page.
 
 ### Components
 
 - Compose with the system's components before drawing anything: a button, a field, a badge, a
   dialog, tabs. A copy drawn from boxes and text matches nothing in the code.
+- What the user must act on now (a sign-in to confirm, a failed payment) is the system's Notice,
+  quieter than what the screen is for; never a Card like the content around it. It is neutral, the
+  status hue on its icon alone, or in one status's tint; the destructive tint only when something
+  has failed. One status hue in a notice: its tint, border and icon share it, its words and its
+  buttons are in the foreground colour, and red never sits on another status's tint. The protective
+  action comes first, filled only where the screen has no primary of its own, and each action names
+  its outcome ("Sign out the iPhone"). A system with no Notice gets one before the screen uses it:
+  add it to the system and say so.
+- A destructive action at rest (a danger zone, a row's delete; not signing a device out or
+  freezing a card, which protect and can be undone) takes the quiet destructive variant, never the
+  loudest control on its screen; the solid one belongs to the confirmation that commits it, and to
+  what ends something live (Leave in a call, Stop while recording).
 - Variants carry meaning (destructive, secondary, size); restyle only through props and
   variants. Text inside a component is its own text, real, never "Button".
-- A form is labelled fields in one column, the primary action at its end; two fields share a row
-  only when they are one thing (a city and its postcode).
+- A form is labelled fields in one column; its buttons follow the last field at the group's end
+  edge, the primary last (right in a left-to-right page), unless DESIGN.md names the start edge.
+  Two fields share a row only when they are one thing (a city and its postcode). On a phone, a
+  step with one job (a sign-up page, a single question) pins its full-width primary to the bottom,
+  above the keyboard when it is up, the space above it left open; a step longer than the screen
+  splits in two, or its primary follows the last field unpinned. A pinned button stands on a bar
+  of the screen's ground and the content ends clear of it, so it never covers a field
+  (`references/kinds/form.md`).
 - Controls inside a row or a sentence stay quiet: text and a chevron, not an outlined select. A
   switch sits at the row's right edge, its label left.
-- A copy action sits inside the field's end; a field's placeholder shows an example of its
-  format; a rule the user cannot guess before typing (a password's) is a muted line under it, any
-  other rule shows as the error when broken, never text in a box; a badge marking
-  a row as changed sits at the row's far right with no caption.
+- A copy action sits inside the field's end; a form's field starts blank, with no example in it (a
+  search field and a message box keep a muted line naming what they take, "Reply to Mara"); a format
+  the person can't guess (a registration, a tax or policy number) is an example in a muted hint
+  under the field, none where everyone knows it (a name, an email, a phone); a value of one shape
+  for everyone groups as it is typed and takes a paste whole (`references/kinds/form.md`); a rule
+  the user cannot guess before typing (a password's) is a muted line under it, any other rule shows
+  as the error when broken, never text in a box; a badge marking a row as changed sits at the row's
+  far right with no caption.
 - More: `references/components.md`, before you use a component you have not used in this
   system.
 
@@ -392,7 +433,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Colour is never the only signal: a word or an icon beside it.
 - Focus is visible, as the ring, never a faint fill alone. Targets are `24×24px` at least
   (`44×44px` on touch), reached by padding (a checkbox, a chevron), never overlapping.
-- Every field has a visible label; heading levels run in order; an informative image has alt text.
+- Every field has a visible label; an optional one says "(optional)" after it, a required one
+  carries no mark (`references/kinds/form.md`); heading levels run in order; an informative image has alt text.
 - Focus is never lost: when the focused element goes (a removed row, a dismissed notice, a
   control swapped for its confirmation), focus moves to what took its place, else the next item,
   else the message that reports it. An error that stops the person takes focus (the form's error
@@ -423,11 +465,15 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Each motion has a purpose. Only transform and opacity move, plus a clip-path for a public
   page's reveal and `height` for an accordion; width and position do not, and colours fade.
   Durations: hover and tabs a fade of `150ms` at most, menus `150–250ms`, dialogs and sheets
-  `200–300ms`, a public page's colour hover `150–200ms`. Nothing the user does many times a minute
+  `200–300ms` (a full-height sheet or a panel across the page `300–400ms`), a public page's colour hover `150–200ms`. Nothing the user does many times a minute
   moves.
+- A phone app's change of screen is drawn, in `500ms`, by `transform`, taking taps as it arrives: deeper
+  is pushed from the right and Back reverses it, a task apart rises and drops, tabs switch still. A flow's
+  next step slides its content alone, in `350ms`: Back, progress and the pinned button stay still
+  (`references/layout.md`).
 - An entrance starts at opacity `0` and `scale(0.95)`, not `scale(0)`, on
   `cubic-bezier(0.23, 1, 0.32, 1)`; a popover opens out of the control that opened it. Under
-  reduced motion, loops stop.
+  reduced motion, loops stop, all but a loading spinner.
 - More: `references/motion.md`, before you specify any transition.
 
 ## Reviewing a design

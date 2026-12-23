@@ -14,9 +14,9 @@ tables.
   colour, surfaces and borders, icons, motion, components, usability, accessibility, and how it
   keeps to a picture it was given.
 - **Within the request.** Its own words are used as written: a word, a label or a line of copy it
-  gives is not a finding. A picture it gave decides the look. A component of the design system
-  draws itself as the system draws it. Report only what the designer can change within the
-  request.
+  gives is not a finding, except a sentence that tells a pattern (W32). A picture it gave decides
+  the look. A component of the design system draws itself as the system draws it. Report only what
+  the designer can change within the request.
 - **Within its scope.** Judge the screens that are there. A screen, state or flow the request did
   not ask for is a minor finding at most: asking for more makes the design bigger, not better. A
   fix never adds an element the picture does not have, and never undoes a fix asked for before.
@@ -83,6 +83,7 @@ each gap. A row that matches is a finding: report where it is, the row's id and 
 | W28 | More lines under labels or sentences of the interface's own in the first viewport than its kind allows (`references/words/interface.md`, Lines under labels); data is not counted | Cut to the limits, the lines that fail the test first |
 | W29 | A reason given for a personal detail that is vague or not the product's own ("to personalise your experience"), or a reason under a phone or email that only says what the task already needs it for | The concrete reason; none where the task gives it, a line only for a use the person would not expect; no field where there is none |
 | W30 | A row's second line written for the record (a summary of a message, a reason as a sentence) | The record's own text or a short fact |
+| W32 | A sentence telling a pattern in the data (the busy days, slower than last month, near the limit, open until two and again after six), with times in it or not, over its drawing, cut into labels on it, or with no drawing; the request having written it does not keep it | The drawing alone, the sentence its text alternative; a status that matters keeps its word, and the one pick the person came for stays as a short value |
 
 ## Hierarchy
 
@@ -96,6 +97,14 @@ each gap. A row that matches is a finding: report where it is, the row's id and 
 | H6 | The key figure below its metadata | Move it to the top of its group |
 | H7 | A card in a card in a card | Replace the inner containers with a heading and a gap |
 | H8 | Delete beside Save in the same style | Destructive variant, moved apart |
+| H10 | Something to act on now (a sign-in to confirm, a failure) drawn like the content cards, or a red button on an amber notice | The Notice, neutral or in one status's tint, its buttons in the foreground colour, its protective action first |
+
+## Character
+
+| Id | You see | Fix |
+| --- | --- | --- |
+| W60 | A public page or a consumer screen that could be any product's: a default sans on white or off-white, grey hairlines, one accent on one button (nothing on a screen people work in) | The signature DESIGN.md names, seen in the first viewport; choose one if it names none (`references/character.md`) |
+| W61 | A public page of a centred hero, three icon cards and a row of logos | Compose it by its kind and its character |
 
 ## States
 
@@ -156,7 +165,8 @@ each gap. A row that matches is a finding: report where it is, the row's id and 
 | T4 | On a product screen, four sizes without a display figure, or five or more | Merge to the nearest of three |
 | T5 | A level 3 heading larger than its level 2 | A smaller style for the lower level |
 | T6 | A `28px` bold title in a top bar or over a small form | Body size, one weight up |
-| T7 | A display headline lighter than its character (a thin face for a playful brand, `400` for a technical product whose brand is not set light) | Technical `600`, humanistic `500`, expressive `800`; a light and friendly brand `400–500`; heavier where the brand's wordmark is |
+| T7 | A display headline lighter than its character (a thin face for a playful brand, `400` for a technical product whose brand is not set light) | The weight `references/typography.md` gives its character |
+| T22 | A slashed zero in a consumer product's prices, times or dates | A face with a plain zero |
 | T8 | Control text in bold, or navigation all in the foreground colour | Medium, muted; the current one in the foreground |
 | T9 | A field label at the same weight as its description, or muted | Semibold, the foreground |
 | T10 | Field labels of fields, checkboxes, groups and table rows in different styles | One field-label style for all |
@@ -180,12 +190,12 @@ each gap. A row that matches is a finding: report where it is, the row's id and 
 | C2 | In a system that names tokens by property, one property's token on another (a `background-color-*` on text) | The token of that property, the same meaning |
 | C3 | A palette token in a component's colours | The semantic token it stands for |
 | C4 | A blue-grey neutral the character does not ask for | A neutral or warm one; if the system's own is blue-grey, tell the user |
-| C5 | The accent on headings, icons or dividers | Neutral; the accent stays on the action and the selection |
-| C6 | A second hue with no fixed job, or any second hue in a product's own screens | Remove it |
-| C7 | A badge on a tinted green or red fill | The neutral Badge; at most a coloured dot inside it |
+| C5 | The accent on headings, icons or dividers, unless a public page's chosen move or treatment sets it | Neutral; the accent stays on the action and the selection |
+| C6 | Any second hue in a product's own screens; on a public page, one with no fixed job | Remove it |
+| C7 | A state shown as a neutral Badge with a coloured dot outside presence, a live state or a dense table's status column; or tints and solid fills mixed | The Badge's variant of that meaning: the whole badge in its hue, the word in its hue; a system's Badge with dots alone gets the variants first |
 | C8 | A selected item on a pale tint of the accent | The system's selected style: neutral, or solid brand |
-| C9 | A gradient on navigation, cards, buttons or a state | A solid fill; a gradient only lights the page |
-| C10 | A foreground ink below `15:1` | The foreground token; if the token itself is below, tell the user |
+| C9 | A gradient on navigation, cards, buttons or a state | A solid fill; a gradient lights a public page or draws a picture with nothing on it (a swatch, an artwork) |
+| C10 | A foreground ink below `15:1`, outside a public page's single ink (`references/color.md`) | The foreground token; if the token itself is below, tell the user |
 | C11 | A legend for series already labelled at their lines | Remove it |
 | C12 | A status colour as decoration or a chart series | Neutral, or the chart colours |
 | C13 | Hard-coded white or grey text on a coloured fill | The fill's foreground pair |
@@ -244,7 +254,8 @@ each gap. A row that matches is a finding: report where it is, the row's id and 
 | K4 | An outlined select inside a table row or a sentence | Text and a chevron |
 | K5 | A "Copy" button beside a link field | The copy action inside the field's end |
 | K6 | A switch in front of its label | Label left, switch at the right edge |
-| K7 | A field's hint as text in a box, or an icon laid over a field | The field's placeholder and icon slot |
+| K7 | A field's hint as text in a box, or an icon laid over a field | A muted hint under the field; the icon in the field's icon slot |
+| K9 | A solid destructive button at rest, the loudest control on its screen | The quiet destructive; the solid one in the confirmation |
 | K8 | A change badge under its value, or captioned "vs last year" | Small, at the row's far right, no caption |
 
 ## Accessibility
