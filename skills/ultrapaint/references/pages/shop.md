@@ -19,7 +19,8 @@ Contents: The page; Type; Colour; Products; Imagery; Restaurant, bar, hotel; Mot
   alternate sides.
 - **Header:** a centred wordmark with the links split either side, or at left, in tiny widely
   tracked capitals (`11–13px`); icon-only outline search, account and bag at right, the bag's count
-  a small circle or "[0]". An expressive shop keeps search and the bag.
+  a small circle or "[0]". An expressive shop keeps search and the bag. A technical shop, where
+  people search by part or number, may keep the search field open in the bar and the bag as a word.
 - **Header icons:** search, account and bag in outline, the same stroke as the wordmark's weight.
   **Humanistic** `20px`; **technical** and **expressive** `16px`.
 - **Trust** ("Free shipping · Easy returns") runs as one line or a slow marquee, never a row of
@@ -106,7 +107,7 @@ Celebration plays where something happens (an order placed), never on arrival.
 - **Technical:** a white ground, near-black ink, the one accent on "Add" alone; a top bar of text
   links, a `40px` bordered search field at its centre, "Cart (2)" as a word at right; the hero a
   product on light grey, `4px` corners, its name in a `40px` neo-grotesque, `600`, the price `24px`
-  tabular, a specification line `13px` mono muted; four columns of tiles in `1px` borders, `6px`
+  tabular, a specification line `13px` muted; four columns of tiles in `1px` borders, `6px`
   corners, `16px` gutters; set apart by borders.
 - **Technical:** a near-black ground, off-white ink; a four-word headline at `56px`, left-aligned,
   over a specification table of `40px` hairline rows (a `14px` muted label, a `14px` tabular value

@@ -48,7 +48,7 @@ The scene lives through slow loops, out of step by duration:
 ## Examples by character
 
 - **Technical:** a black ground, a `48px` mono title in off-white, left-aligned at a `64px` inset, a
-  blinking `8×16px` block cursor after it; a menu of three `14px` mono words, the selected one
+  blinking `8×16px` block cursor after it; "Start" and "Skip intro" as `14px` mono words, the selected one
   prefixed "›" in the one lime accent; corners `0`; "Sound: off" in `12px` mono, bottom right; no
   scene but a `1px` dot grid at `8%` ink.
 - **Technical:** a near-black ground under a flat isometric scene of grey line art in `1.5px`

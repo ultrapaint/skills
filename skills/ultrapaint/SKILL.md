@@ -312,9 +312,10 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Selected is the system's selected style, a neutral fill or a solid brand fill, never a pale wash
   of the accent. Hover, pressed, focus and disabled are steps of the same role; a state brings no
   new hue.
-- Text on a colour takes its pair (primary-foreground on primary); text on a photograph or a
-  gradient sits on a scrim. A gradient lights a public page or draws a
-  picture, never a card, a control or a product's chrome.
+- Text on a colour takes its pair (primary-foreground on primary); text on a photograph
+  sits on a scrim, and so does text on a gradient unless it passes at the gradient's worst point. A
+  gradient lights a public page or draws a picture, never a card or a control, nor a product's chrome
+  unless DESIGN.md or the request asks for it there.
 - A chart takes the chart colours in order; its series are named on the chart, not in a legend
   the styling makes needless.
 - More: `references/color.md`, when you add a token, compute contrast, colour a chart or colour a
@@ -433,7 +434,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Colour is never the only signal: a word or an icon beside it.
 - Focus is visible, as the ring, never a faint fill alone. Targets are `24×24px` at least
   (`44×44px` on touch), reached by padding (a checkbox, a chevron), never overlapping.
-- Every field has a visible label; an optional one says "(optional)" after it, a required one
+- Every field has a visible label, save a search field with its magnifier, a chat's message box and a
+  field its row names; an optional one says "(optional)" after it, a required one
   carries no mark (`references/kinds/form.md`); heading levels run in order; an informative image has alt text.
 - Focus is never lost: when the focused element goes (a removed row, a dismissed notice, a
   control swapped for its confirmation), focus moves to what took its place, else the next item,

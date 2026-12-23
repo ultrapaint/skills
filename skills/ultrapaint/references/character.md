@@ -48,7 +48,7 @@ every character.
 
 ## Technical: admin, data, developer tools
 
-- Dials: neutral, compact, sharp, restrained, neo-grotesque, no imagery, terse.
+- Dials: neutral, compact, soft, restrained, neo-grotesque, no imagery, terse.
 - Density: rows `32–40px`, navigation items `32–36px`, tables first.
 - Type: a neo-grotesque sans, its tabular figures where numbers line up; a mono for code only.
 - Shape: soft; hairline borders; shadows only on menus and dialogs.

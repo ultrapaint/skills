@@ -68,8 +68,8 @@ full-width button on a phone keeps the page margins and its radius.
 - **Between tabs**: no slide.
 
 What arrives, a screen or a step, takes taps from its first frame: the two layers themselves move
-with `transform`, the old one `inert` until it has left, and Back tapped halfway turns them round
-from where they are. A view transition takes no tap until it ends. A Back the browser has drawn itself
+with `transform`, the leaving one `inert`, and Back tapped halfway turns them round
+from where they are: the one that returns takes taps again at once, the other becomes `inert`. A view transition takes no tap until it ends. A Back the browser has drawn itself
 (the edge swipe: `popstate` with `hasUAVisualTransition`) changes the screen at once.
 
 ## A public page's structure
