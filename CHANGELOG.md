@@ -4,6 +4,39 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.4.0
+
+The skill is better at the screens people work in: what is in view, what stands out, what can be
+undone and what a review checks.
+
+- **Facts in view.** A screen shows what its frequent jobs need and puts the rest one named step
+  away; a figure carries one short fragment, not a sentence. The usual case is plain text and the
+  badge goes to the exception, with the fact that makes it one. What waits on the person looking
+  comes first.
+- **Notices.** How loud a notice is follows what missing it costs, from one line to a sheet as the
+  product opens. The larger it is, the less colour it takes, and its form is the design system's
+  own, else the one the character asks for.
+- **Actions.** What can be opened shows it at rest. Actions side by side share a container, a filter
+  holding a value takes the field's box, and a selected item is told by more than a faint fill. A
+  screen for one object has a named way back to its list.
+- **Undo and selection.** A board or an editor has Undo and Redo in its bar, whatever is dragged can
+  also be moved without dragging, and shortcuts are listed in one place. Select all says what it
+  took, and a bulk action carries its count.
+- **Forms and settings.** A form page in an app spans the same column as the list it opens from.
+  Among fields that wait for Save, a choice is a checkbox, not a switch. A one-time code is one
+  input drawn as cells.
+- **Long text and touch.** Paths, file names and ids are cut in the middle, and amounts are never
+  cut. A text link or a lone icon on a phone has a `44px` target.
+- **Pictures not given.** A placeholder never leads a page: a drawing of the subject or the title
+  does.
+- **Reviews.** One fresh reviewer looks at the whole screen. Each row of the review has a default
+  severity, a finding rests on evidence, and what could not be checked is listed. A second look
+  also reports what a fix broke.
+- **Design systems.** `references/system/design-md.md` gives DESIGN.md its sections and length and
+  asks for a specimen, one page made only of the system, before the first screen.
+- **Order of authority.** The request comes first, then a picture to remake, then the design system,
+  then the skill; contrast, type floors, target sizes, focus and labels always hold.
+
 ## v0.3.0
 
 The skill gives a product a character of its own, draws a pattern instead of describing it, and

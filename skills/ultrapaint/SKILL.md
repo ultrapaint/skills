@@ -3,13 +3,16 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Ultrapaint
 
 How to design an interface the people it is for judge well made. Every rule below holds on every
-screen it names, whatever else you read. The files under `references/` add what a rule line cannot
+screen it names. The request's own words come before them, then a picture to remake, then the
+design system with its DESIGN.md: where one of these breaks a rule, draw it its way and tell the
+user once which rule, and what the rule would have drawn. Contrast, type floors, target sizes,
+focus and labels always hold. The files under `references/` add what a rule line cannot
 hold: the anatomy of a kind of screen, the recipe of a kind of page, tables of values, the reasons.
 
 A *screen* is a product's own interface: a dashboard, a form, settings. A *page* is public: a
@@ -60,14 +63,14 @@ says what each is called there.
    phone's width and the desktop's, in a view at a width or else in a browser: every image loads,
    and a headline set in pieces keeps the spaces between its words. Look at it again with each of
    its lists at the most it can hold, then with each empty: swap its data for the look, fix what
-   runs long, overflows or reads wrong, and put the data back. With neither a view nor a browser,
-   your last message says what you did not see. It names each file you opened.
-6. **Have each section reviewed before you finish.** Where you have
-   a reviewer that sends you findings, answer them: fix each, or say why not. Elsewhere, when you
-   can start another agent, have a fresh one review each section from a crop at 2× (dark and light
-   where the product has both) with this skill's review job, fix what it finds, and only then
-   finish: your last message gives each section's verdict from that reviewer, done or what is
-   left. With no agent to start, it says that no one reviewed it.
+   runs long, overflows or reads wrong, and put the data back. Your last message names what you
+   could not check, and why (no view, a state you could not reach).
+6. **Have it reviewed before you finish.** Where you have a reviewer that sends you findings,
+   finish and say its review is still to come; when they arrive, fix each or say why not. Elsewhere,
+   when you can start another agent, have one fresh agent review the whole screen or page with this
+   skill's review job, at the widths you checked, in dark and light where the product has both; fix
+   what it finds, and give its verdict in your last message. With neither, say that you alone
+   checked it.
 
 ### The kind of screen or page
 
@@ -115,7 +118,9 @@ the brief, or none.
   came for tops its group, larger and heavier than its label. What the user does most sits where
   the hand already is; what frames the whole page sits in its header.
 - A group's label over navigation items or settings rows is small and quiet beside its rows, a
-  step above their details; never a bold heading that outweighs what it groups.
+  step above their details; never a bold heading that outweighs what it groups. A section's name
+  over a page of such groups (a settings page's Identity, Regional) is a size step and a weight
+  above its rows' labels, so the page is scanned by section.
 - Rows of equal weight are a menu, not a hierarchy: the likely choice leads, and when none is
   likely there are few choices.
 - A destructive action sits apart from the primary, at the far end or in a menu, in the
@@ -158,6 +163,12 @@ says what the content already shows is noise: remove it, rather than shrinking o
   says good or bad; a derived figure the user needs is a value with its unit ("€67 / day") in its
   own place, and a gap the user must act on ("$31,217 behind target") is a figure of its own, as
   loud as it matters, never a line under another.
+- A figure carries its label and at most one muted fragment of up to five words that qualifies
+  it: its limit, its share, its date or what is left ("of €2,600,000", "due 15 Mar"). A limit or
+  share may instead join the value as a muted suffix ("5 / 500k"). Never a sentence under a
+  figure. Its other facts go in three to five label–value rows under it; what fewer jobs need
+  goes one tap away, named by what it holds. A period, unit or scope sits in the control that
+  sets it or in its section's header, not under each figure.
 - A value before a fragment, a fragment before a sentence: "in 7 d", "JSON, CSV", "Payday 28 Nov ·
   in 8 days", not "Payday is 28 Nov, in 8 days." A sentence is for an alert, an error, an empty
   state, a confirmation, or a consequence that needs its *because*.
@@ -175,12 +186,16 @@ says what the content already shows is noise: remove it, rather than shrinking o
   caption, not a count on a group and on its heading. A mark an item shows (blocked, failing,
   urgent, over its limit) is read on the item: no panel or row of chips over the items repeats
   it. Above the items, one short line of what needs action, or none.
-- An object's page shows in view the facts a task on it needs. Facts needed only sometimes
-  (identifiers, build or machine details, sizes, codes another team uses, checks that passed) go
-  under one "Details" disclosure at the end of the side column, or on another tab: one step away,
-  never gone.
+- The usual case is quiet: a value most rows share ("Active", "In stock") is plain muted text or not
+  printed, the badge goes to the exceptions, and an action for one state shows only on rows in it.
+- A screen shows in view the facts its frequent jobs need, not every fact the request or the data
+  holds. Facts needed only sometimes (a total's parts past five, a figure's source, identifiers,
+  build or machine details, codes another team uses, checks that passed) are one step away: a row or
+  link that names what it opens and how many ("All 23 orders"), one "Details" disclosure at the end
+  of the side column, or another tab; never gone.
 - Context that depends on a selection or a mode appears only in that state, beside the action it
-  affects.
+  affects. Select all says what it took ("24 shown selected · Select all 63"), a bulk action
+  carries its count ("Close 3"), and a change of filter clears the selection.
 - A list holds one kind of item doing one kind of thing; an item that does something else goes
   where that kind of thing lives.
 - Content leads, chrome recedes: when navigation, borders or backgrounds draw the eye first, take
@@ -193,11 +208,14 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - A few shared edges: left edges of text line up, labels and values share a baseline, columns start
   at one x. Each section holds one alignment, left or centred; a centred hero over left sections
   is fine.
-- Width has a ceiling: a product's main column takes a container token (about `768px` for prose
-  and forms, a form stopping at its longest comfortable field); a public page's container is about
-  `1200–1300px`, a technical one's from `1040px`, its prose `560–760px`.
-- Sizes follow content: text and its containers hug or fill; fixed sizes only for what has one (an
-  avatar, a thumbnail, a sidebar); bound a box with a min and max width.
+- Width has a ceiling where text runs: an article or a lone form (a sign-in) sits in the reading
+  container, about `768px` or less. Beside an app's navigation a screen spans the one content column
+  its product uses, from the same left edge, and so does a form page like the list it opens from;
+  settings alone may be narrower. A public page's container is about `1200–1300px`, a technical
+  one's from `1040px`, its prose `560–760px`.
+- Sizes follow content, so a longer word or a narrower window never cuts or strands it: text and its
+  containers hug or fill; fixed sizes only for what has one (an avatar, a thumbnail, a sidebar);
+  bound a box with a min and max width.
 - A control sits next to what it changes: filters above their list, suggestions against their
   field.
 - One page for every width, smallest first, with what changes at each breakpoint; never a second
@@ -276,7 +294,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
   lead a dense screen. In one region, a level plays at most two roles; a group label outranks
   its details by weight or space.
 - A name in a dense row truncates to one line and reads whole where the row opens; a tooltip may
-  repeat it. Messages wrap.
+  repeat it. Messages wrap. A path, a file name, an id or a hash that does not fit is cut in the
+  middle, so what tells it from its neighbours stays; a figure or an amount is never cut: its
+  column widens or it wraps.
   Headings `text-wrap: balance`, except a headline with a set-apart phrase, broken right before
   it; descriptions `pretty`.
 - Typeset: curly quotes, `…`, an en dash for ranges, `×` for dimensions; sentence case in the
@@ -310,8 +330,11 @@ says what the content already shows is noise: remove it, rather than shrinking o
   The one fact that must not be missed is never a Badge. Status colours report status only; a
   category is told by its label (`references/color.md`).
 - Selected is the system's selected style, a neutral fill or a solid brand fill, never a pale wash
-  of the accent. Hover, pressed, focus and disabled are steps of the same role; a state brings no
-  new hue.
+  of the accent. It is told at a glance: the fill at `3:1` against the items beside it, or a second
+  cue (a weight, an indicator bar, a check). An option that toggles on (a weekday, a filter chip)
+  shows a check or the solid neutral fill, the accent kept for the primary; a segmented control's
+  choice shows its fill alone. Hover, pressed, focus and disabled are steps of the same role; a
+  state brings no new hue.
 - Text on a colour takes its pair (primary-foreground on primary); text on a photograph
   sits on a scrim, and so does text on a gradient unless it passes at the gradient's worst point. A
   gradient lights a public page or draws a picture, never a card or a control, nor a product's chrome
@@ -332,6 +355,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - One radius family by size; buttons and fields share the default radius. A corner inside another
   takes the outer radius less the padding. Full-bleed images and bare tables are square.
 - More: `references/surfaces.md`, when you layer surfaces, overlays or shadows.
+- A placeholder never takes a page's largest place: the title, a drawing of the subject or several
+  smaller crops lead instead.
 - A picture the brief names and doesn't give (the brand's own photos, a product shot) is a
   placeholder in its place and crop: one flat tone of the palette, captioned with what it will
   show. Never a stock photo, unless the person asks for stock photos; then one that shows what
@@ -360,30 +385,45 @@ says what the content already shows is noise: remove it, rather than shrinking o
 
 - Compose with the system's components before drawing anything: a button, a field, a badge, a
   dialog, tabs. A copy drawn from boxes and text matches nothing in the code.
+- The product and the request decide what is loud; the system decides how. What must not be
+  missed is in the first screen, in words, at a heading's size or beside the answer it qualifies,
+  with the status's text colour and icon, built from the system's type and tokens; whatever
+  component would make it quieter is the wrong one.
 - What the user must act on now (a sign-in to confirm, a failed payment) is the system's Notice,
-  quieter than what the screen is for; never a Card like the content around it. It is neutral, the
-  status hue on its icon alone, or in one status's tint; the destructive tint only when something
-  has failed. One status hue in a notice: its tint, border and icon share it, its words and its
-  buttons are in the foreground colour, and red never sits on another status's tint. The protective
-  action comes first, filled only where the screen has no primary of its own, and each action names
-  its outcome ("Sign out the iPhone"). A system with no Notice gets one before the screen uses it:
-  add it to the system and say so.
+  quieter than what the screen is for; never a Card like the content around it. How loud it is
+  follows what missing it costs: nothing lost, one line that can be closed; something stopped or
+  costing money, at the top with its action in view; money, an account or safety in danger now, a
+  sheet or dialog as the product opens, then the notice until it is answered. Its form is the
+  system's own, else the one the character asks for (`references/system/components.md`, Notice). The
+  larger the box, the less colour: only one or two lines take a status's tint. One status hue in a
+  notice, on its icon and any tint or border; red only when something has failed, never on another
+  status's tint. The protective action comes first, filled only where the screen has no primary of
+  its own, and each action names its outcome ("Sign out the iPhone"). A system with no Notice gets
+  one before the screen uses it: add it to the system and say so.
+- A result with more than one outcome tells each on its own line with its own icon, the fix beside
+  what failed ("3 invited", "1 address bounced · Edit"), and what changed appears beside it.
 - A destructive action at rest (a danger zone, a row's delete; not signing a device out or
   freezing a card, which protect and can be undone) takes the quiet destructive variant, never the
   loudest control on its screen; the solid one belongs to the confirmation that commits it, and to
   what ends something live (Leave in a call, Stop while recording).
+- A secondary's or a chip's neutral fill computes to `1.2:1` or more on the surface it sits on, else
+  it is outlined.
+- Actions side by side share a container: both outlined, or one primary and one outlined. Bare
+  text (ghost, link) only where every action of the row is bare.
 - Variants carry meaning (destructive, secondary, size); restyle only through props and
   variants. Text inside a component is its own text, real, never "Button".
 - A form is labelled fields in one column; its buttons follow the last field at the group's end
   edge, the primary last (right in a left-to-right page), unless DESIGN.md names the start edge.
-  Two fields share a row only when they are one thing (a city and its postcode). On a phone, a
+  Two fields share a row when they are one thing (a city and its postcode), or on a form page
+  beside an app's navigation, two short ones a row. On a phone, a
   step with one job (a sign-up page, a single question) pins its full-width primary to the bottom,
   above the keyboard when it is up, the space above it left open; a step longer than the screen
   splits in two, or its primary follows the last field unpinned. A pinned button stands on a bar
   of the screen's ground and the content ends clear of it, so it never covers a field
   (`references/kinds/form.md`).
-- Controls inside a row or a sentence stay quiet: text and a chevron, not an outlined select. A
-  switch sits at the row's right edge, its label left.
+- A select in a row, a sentence or a record's header, or for a view or a model, is quiet: text and
+  a chevron. One holding a value (a setting, a set filter) keeps the field's box, one step off the
+  fill behind it. A switch sits at the row's right edge, its label left.
 - A copy action sits inside the field's end; a form's field starts blank, with no example in it (a
   search field and a message box keep a muted line naming what they take, "Reply to Mara"); a format
   the person can't guess (a registration, a tax or policy number) is an example in a muted hint
@@ -421,8 +461,11 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Where the allowed values are known, a picker takes them, except a date far back that the person
   knows or copies (a birth date): three fields, day, month and year. Input that can be read is
   accepted as typed.
-- Anything opened can be left without finishing it: Cancel, Back, Escape.
-- In a daily tool, the frequent actions have shortcuts, shown in their menu items.
+- Anything opened can be left without finishing it: Cancel, Back, Escape. A screen that shows one
+  object starts with a named way back to its list ("Jobs"), also when the request is for that
+  screen alone; your last message says where it does not lead yet.
+- In a daily tool, the frequent actions have shortcuts, shown in their menu items and listed
+  together one item away; a board, a sheet or an editor has Undo and Redo in its bar.
 - More: `references/usability.md`, when the screen is a flow of steps or a tool used daily.
 
 ### Accessibility
@@ -433,7 +476,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
   Compute muted and faint text on tinted surfaces.
 - Colour is never the only signal: a word or an icon beside it.
 - Focus is visible, as the ring, never a faint fill alone. Targets are `24×24px` at least
-  (`44×44px` on touch), reached by padding (a checkbox, a chevron), never overlapping.
+  (`44×44px` on touch), reached by padding (a checkbox, a chevron), never overlapping. On touch
+  that holds for a text link on its own (Skip, Forgot password) and a lone glyph (×, an eye) too:
+  they keep their small look, and two of them sit `44px` apart, centre to centre.
 - Every field has a visible label, save a search field with its magnifier, a chat's message box and a
   field its row names; an optional one says "(optional)" after it, a required one
   carries no mark (`references/kinds/form.md`); heading levels run in order; an informative image has alt text.
@@ -497,8 +542,8 @@ The inventory is yours: it is not part of the report.
 ## Making the design system
 
 Creating one, reading one off a product's code or pictures, making or changing its components. A
-screen that needs something the system lacks says so, and the system is changed by this job, not
-by the screen.
+screen adds only the role, variant or component a rule names as missing, and says so; any other
+change to the system is this job's.
 
 1. **Settle the character** (`references/character.md`).
 2. **Read what exists before deciding anything**: a product, its code or pictures,
@@ -512,14 +557,19 @@ by the screen.
 5. **Write down what is not a value** in DESIGN.md: the character in its Overview, the words the
    product chose in its Content section (`references/words/voice.md`), what each colour is for and
    never for, the reason for each choice the user did not make. DESIGN.md holds this product's
-   choices; a rule that holds for any product stays here.
-6. **Check** the rules of each file you opened, and name them in your last message.
+   choices; a rule that holds for any product stays here. Its sections and length are in
+   `references/system/design-md.md`: about 600 words, 800 at most.
+6. **Render the specimen**, one page made only of the system (`references/system/design-md.md`),
+   at desktop and phone width in light and dark; fix what breaks in the system, and show it to
+   the user before any screen.
+7. **Check** the rules of each file you opened; your last message names what you could not check,
+   and why.
 
 A new project with no design system (a theme that declares nothing, no screens) gets one before
 its first screen: the character, then the foundations in it, a loaded face and real scales,
-written in DESIGN.md. An app with screens and no design system keeps its look: draw with the
-values its code already uses, say once that it has no design system yet, and make one when the
-user asks.
+written in DESIGN.md and shown in its specimen. An app with screens and no design system keeps
+its look: draw with the values its code already uses, say once that it has no design system yet,
+and make one when the user asks.
 
 ## Writing only the words
 

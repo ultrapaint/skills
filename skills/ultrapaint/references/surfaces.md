@@ -31,6 +31,9 @@ Layers stack in a fixed order, each a z-index: navigation, then popovers and men
 then tooltips and toasts. A menu, popover or tooltip is attached to what opened it and leaves the
 page undimmed; a dialog is centred and dims the page behind it.
 
+A tooltip waits for the pointer to rest on its trigger, `300–500ms`, and opens at once on keyboard
+focus. It stays while the pointer is on the trigger or on the tooltip itself.
+
 ## Borders
 
 - **Widths**: `1px` for outlines and dividers; `2px` for selection and focus only. The system's
@@ -63,6 +66,7 @@ page undimmed; a dialog is centred and dims the page behind it.
 | A raised surface darker than the page in the dark theme | Lighter as it rises |
 | A panel inside a dialog in the dialog's own white, with a border | A fill a tone step apart |
 | A tooltip under a dialog, or a menu under the header | The fixed order of layers |
+| A tooltip that opens the moment the pointer crosses its trigger | A delay of `300–500ms` on hover, none on focus |
 | A menu or popover dimming the page | Undimmed; only a dialog dims |
 | A `2px` border on a card or divider | `1px`; `2px` for selection and focus |
 | An image's edge lost on its ground, or a grey hairline round it | The black or white `0.1` outline |

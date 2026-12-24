@@ -6,6 +6,8 @@ takes its fields from `references/kinds/form.md`.
 
 Open with it, before the first element: `references/components.md`, `references/states.md`.
 
+Contents: The frame; Header; Body; Footer; Confirmation; Share and invite; Sheet; Upload; Check.
+
 ## The frame
 
 - A dialog is centred and dims the page; a sheet slides from the edge it is attached to and
@@ -61,6 +63,13 @@ Open with it, before the first element: `references/components.md`, `references/
 - The title is the question naming what is lost ("Delete 3 invoices?"); one line says what goes
   with it ("Their payments stay in Reports."); the buttons answer it alone: Cancel and "Delete
   invoices" in the destructive variant, as the equal pair.
+- A decision that costs money, breaks a policy or reaches someone else (approving over a limit,
+  signing out a device) is never one click: its button names the outcome and the cost ("Approve
+  $8,558 over limit"), it opens this confirmation or an undo it says how long lasts, and the
+  comment the flow keeps is offered there. Buttons answer with the outcome ("Sign out iPhone"),
+  never Yes, No or OK. Where the decision sits on the screen beside its alternative (Approve and
+  Decline on a request), one of the pair is the primary: the safe choice when the cost is the
+  risk, else the outcome the person is there to give; never two quiet buttons with none.
 
 ## Share and invite
 

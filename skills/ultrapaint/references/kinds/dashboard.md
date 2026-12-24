@@ -22,6 +22,9 @@ Open with it, before the first element: `references/color.md`, `references/typog
   A sparkline or the card's menu may follow; nothing else.
 - The figure is the screen's one display size, about `30px`, regular or medium. Its unit is
   small and muted on its baseline ("€12.4k", "84 ms").
+- A figure worked out from others (safe to spend, net, forecast) says in its label what it
+  counts, short enough to check ("after rent and 3 bills"); a live balance says when it was last
+  updated. That is the label, not a comment on the figure.
 - A screen built around one figure (a balance, revenue) gives that figure the display size,
   about `36px`, and the other figures the title style.
 - When a card drives the chart below, the chosen card takes the system's selected style (a
@@ -44,6 +47,10 @@ Open with it, before the first element: `references/color.md`, `references/typog
 
 - One series compared with its past is one colour: the current period solid, the previous
   dashed or dotted, a forecast hatched.
+- A chart read for its numbers labels the values that matter on the chart (the latest, the ones
+  missed) or has its table beside it; hover only adds. A target is a line, and the bars short of
+  it differ from those past it. Every mark that differs (hatching, a dashed line, a tick) is in
+  the legend, and a period not yet over is labelled as partial.
 - The tooltip is dark or the overlay surface, rounded, rows of label and value, the value in
   the foreground.
 
@@ -55,3 +62,5 @@ Open with it, before the first element: `references/color.md`, `references/typog
 | Two display sizes (a `36px` balance and `30px` cards) | One display size; the rest the title style |
 | A tinted title strip over an inset white panel | One surface, the title inside it |
 | The previous period in a second hue | The same hue, dashed |
+| The values people read only in a tooltip | Label the ones that matter, or a table beside |
+| A derived figure whose label doesn't say what it counts | What it includes, in the label |

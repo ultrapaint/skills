@@ -3,6 +3,8 @@
 Naming and adding tokens, computing contrast, colouring charts and categories, and colouring a
 public page.
 
+Contents: Naming tokens; Adding a token; Computing contrast; One hue, one meaning; Charts; Gradients; A public page; Check.
+
 ## Naming tokens
 
 Use the names the design system has for its semantic tokens. Two forms are common:

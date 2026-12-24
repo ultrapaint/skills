@@ -29,7 +29,8 @@ the value.
 - **The accent's strength** follows the character: restrained for a technical product, livelier
   for a humanistic one, the brand's own for an expressive page.
 - **States**: hover and pressed are the hover tokens or the fill at `90%`; focus is the ring
-  colour; disabled is `50%` opacity.
+  colour; disabled is `50%` opacity. Selected (`selected`, its foreground pair) holds `3:1` against
+  the rest fill beside it, or the components that use it add a second cue.
 - **Text levels**: the foreground, base (a technical product only), muted and faint, steps of the
   neutral scale at `15:1`, `10–12:1`, `6.5–7.5:1` and about `3.5:1` (never under `3:1`) on the
   background, in every theme.
@@ -121,9 +122,10 @@ empty states and feature tiles.
 
 ## Widths
 
-Container tokens for the core's widths (with Tailwind: `container-3xl` at `768px` for a product's
-main column, `container-md` or `container-lg` for a form, `container-7xl` at `1280px` for a page's
-bands, `65ch` for prose) and the breakpoints the product supports, smallest first.
+Container tokens for the core's widths (with Tailwind: `container-3xl` at `768px` for an article,
+`container-md` or `container-lg` for a lone form such as a sign-in, one content width for every
+screen beside an app's navigation, the one its code's pages use, `container-7xl` at `1280px` for a
+page's bands, `65ch` for prose) and the breakpoints the product supports, smallest first.
 
 ## Check
 

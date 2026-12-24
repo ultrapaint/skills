@@ -3,6 +3,8 @@
 How to find what a component of the design system takes, and the anatomy of the controls screens
 most often get wrong.
 
+Contents: Look before you use it; Buttons; Fields; Selects and menus; Switches and checkboxes; Badges; Notices; Tabs and segmented controls; Choice cards; Details and events; New pieces are named; Check.
+
 ## Look before you use it
 
 Read a component's documentation where you have it, else its source or the list of components
@@ -13,9 +15,9 @@ prop. When no variant says what the screen needs, take another component or ask 
 
 ## Buttons
 
-- The primary pairs with a quieter partner of the same height: the secondary (a light grey fill),
-  the outline (a hairline border) or a text link with a chevron. A second action is never a second
-  colour.
+- The primary pairs with a quieter partner of the same height: the secondary (a light grey fill, or
+  outlined), the outline (a hairline border) or a text link with a chevron. A second action is never
+  a second colour.
 - A filter button is its word and, once set, its value ("Status: Open"); no icon in front.
 - Previous, Today and Next are one button group with shared borders, not three buttons.
 - A helper action over a column ("Disable all") is a muted link, underlined.
@@ -32,8 +34,11 @@ prop. When no variant says what the screen needs, take another component or ask 
 
 ## Selects and menus
 
-- A quiet select in a row or a sentence ("Can view") has no fill and no fixed width either: it
-  sizes to its text. In a form it takes the field's box.
+- A quiet select ("Can view" in a row, a view, a model, a filter with nothing set, a property in
+  its record's header) has no fill and no fixed width either: it
+  sizes to its text, and a fill shows on hover and while its menu is open.
+- A select holding a value takes the field's box: in a form, a settings page, an inspector, a tray
+  under a composer; and a filter once it is set. A tray's own fill is never the box's fill again.
 - A badge that only shows a value never opens a menu: no chevron on it.
 
 ## Switches and checkboxes
@@ -56,11 +61,13 @@ box has a light border; the checked box carries the weight.
 
 ## Notices
 
-- What the user must act on now (a sign-in to confirm, a failed payment) is the system's Notice:
-  the words at a heading's size, its icon, and one status (the core's Notice
-  rule), in one hue: no red button on an amber notice. Never a Card like the content around
-  it; whatever component would make it quieter is the wrong one. Its buttons are outlined or
-  quietly filled where the screen has a primary of its own: one filled button leads.
+- What the user must act on now (a sign-in to confirm, a failed payment) is the system's Notice: the
+  words at a heading's size, its icon, and one status, as loud as missing it is costly (the core's
+  Notice rule), in one hue: no red button on an amber notice. Never a Card like the content around
+  it; whatever component would make it quieter is the wrong one. Its buttons are outlined or quietly
+  filled where the screen has a primary of its own: one filled button leads.
+- What must not be missed is built from the system's type and tokens, beside the answer it
+  qualifies, never a line of small text under another figure.
 
 ## Tabs and segmented controls
 
@@ -91,6 +98,8 @@ the user it is new: it needs making as a component (`references/system/component
 
 | You see | Fix |
 | --- | --- |
+| A setting, a set filter or a value sent with a message drawn as bare text and a chevron | The field's box at rest, one step off the fill behind it |
+| A secondary button's fill that fades into its card or page | A fill at `1.2:1` on that surface, or the outline |
 | An icon or chips laid over a field | The field's own icon slot and chips |
 | A value the user only reads, in a field's box | Text |
 | An icon button for search where the field fits | The search field |

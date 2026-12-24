@@ -3,6 +3,8 @@
 Choosing a face and loading it, the type of a public page, and the few text details a screen's
 text styles leave open.
 
+Contents: Choosing a face; Loading it; A public page's type; Details in running text; One line, one size; Check.
+
 ## Choosing a face
 
 The character picks it when the product has none. On a screen people work in (a table, a board, an
