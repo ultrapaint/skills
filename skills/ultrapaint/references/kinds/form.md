@@ -6,7 +6,7 @@ the parts any form reaches for: field rows, a code, a password's rules, choice c
 Open with it, before the first element: `references/components.md`, `references/states.md`,
 `references/words/interface.md`.
 
-Contents: The page; Fields; Actions; A long form; The end of a flow; Password; One-time code; Onboarding; Choice cards; Choices the product makes; Check.
+Contents: The page; A form page in an app; Fields; Actions; A long form; The end of a flow; Password; One-time code; Onboarding; Choice cards; Choices the product makes; Check.
 
 ## The page
 
@@ -28,7 +28,23 @@ Contents: The page; Fields; Actions; A long form; The end of a flow; Password; O
   technical product, fields `8px` apart, padding `12–16px`. The spacing above is
   for a form that is the whole page.
 
+## A form page in an app
+
+A record's create or edit page, beside the app's navigation, is a working screen like the list it
+opens from.
+
+- It spans the same content column from the same left edge, at the width DESIGN.md, the code's page
+  wrapper or the screens beside it use.
+- The room goes to the form: section titles in a column at the left with the fields beside them,
+  short fields two a row, sections side by side, or a preview of the result. A long text runs
+  across; a postcode or a price stays short.
+- One column below `md`.
+
 ## Fields
+
+- What someone typed outlives the page: who leaves half way, by the navigation or the browser's Back,
+  finds it when they open the form again, or is asked before they go. Only Cancel and a finished
+  save clear it. "Saved" shows only once it is.
 
 - Up to about six options show at once: radios, or a segmented control when the labels are
   short; a select from about seven (One choice from a handful, below). A toggle acts the moment it changes, so a choice saved
@@ -254,8 +270,10 @@ or the product's pattern for its forms names one, and the default holds where ne
 | A link or button between the terms line and the button it belongs to | The terms line first, right under the button |
 | Finished steps as loud as the current one, or louder | A muted check and muted name |
 | "0 / 200" under an empty note | No count until about three quarters of the limit, then "N characters left" |
+| A form page narrower than the list it opens from | The same content column, the room given to the form |
 | A sample value or `___-___` inside an empty field | The field blank; the grouping appears as it is typed, an example in the hint only where the format can't be guessed |
 | An asterisk on every field of an all-required form, or "Required" beside each label | No mark; "(optional)" on the optional ones |
+| A half-filled form empty again after a look at another screen | What was typed kept until Cancel or the save, or a question before leaving |
 | A phone or postcode field forcing one shape | A plain field taking any format, tidied after |
 | Code cells that take one digit each and refuse a paste | One input drawn as cells, a paste filling them all |
 | A form in a side panel spaced like a whole page | Controls at the compact height, fields `8px` apart, padding `12–16px` |

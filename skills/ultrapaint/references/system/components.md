@@ -6,6 +6,8 @@ its own file, with its variants as one map from a variant to its styles (in Reac
 `variants` object) and typed props; screens compose with it and never restyle it, so whatever a
 screen needs to say is a variant or a prop.
 
+Contents: The product's anatomy; Variants, sizes and states; Props a screen can fill; Quiet versions for rows and sentences; The components a job names; Components reuse each other; Surfaces and radius by default; Check.
+
 ## The product's anatomy
 
 Each component keeps the anatomy the product draws, under the name of what it is. A workspace
@@ -55,12 +57,19 @@ borders, a segmented control, tabs, a timeline, a search field with its magnifie
 choice cards (`references/components.md` has their anatomy). A product with a dropdown menu and no
 select gets the menu.
 
-Every system has a **Notice**, for what the user must act on or know now: neutral (the raised
-surface and a border, the hue on its icon alone), or a tint of one status colour (info, success,
-warning, destructive) one step off the page; the status's icon, a title and a body in the foreground
-colour, and an actions slot whose buttons take the outline or secondary form, never the
-destructive one; an inline form inside a page and a full-width one above it. A Card is
-content; a Notice is never drawn as one.
+Every system has a **Notice**, for what the user must act on or know now: one status (info, success,
+warning, destructive), its icon, a title, a body and an actions slot whose buttons are never the
+destructive one; inline in a page and full width above it. A Card is content; a Notice is never
+drawn as one. A system that has a Notice keeps its form; a new one takes one form as its own:
+
+| Form | Values | The character it suits |
+| --- | --- | --- |
+| Solid icon, the default | The raised surface and its border; a `24px` icon filled in the status colour, its mark in that colour's foreground pair; title and body in the foreground and muted; outline buttons | Calm, plain, or nothing chosen |
+| Slim | One or two lines, `48–72px` high; the status's hue at about `oklch(0.97 0.015 h)` (amber `0.98 0.02`) with a border at `oklch(0.89 0.05 h)`, in dark themes `0.26 0.03` and `0.38 0.05`; the icon and words at `4.5:1`; its one action a link on the line, or a chevron when the whole row opens | Dense, a tool used all day |
+| Inverted | The foreground colour as the surface, the background colour for the words; the icon alone in the status's light step (its dark step in a dark theme); the first action filled in the background colour | Bold, high contrast |
+
+A notice with two actions is never slim: both stay in view. A brand with a strong colour of its own
+may give the inverted form that colour, when it is not a status's.
 
 ## Components reuse each other
 
@@ -93,6 +102,7 @@ Where the product has not chosen:
 | A variant, size or state left undrawn | Every cell |
 | Buttons and fields of one size at different heights | One height per size |
 | No Notice, or one variant of destructive | The Notice in each status; destructive and quiet destructive |
+| A selected state a reader has to look for | `3:1` against its neighbours, or a second cue |
 | An icon prop that takes an element | The icon's name, drawn by the system's icon component |
 | A wrapping component passing the screen's styling to its inner element | That styling on the outer one |
 | A shadow where a fill or a border would hold the group | The fill, then the border |

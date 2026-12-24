@@ -5,6 +5,8 @@ menu, an editor's toolbar, a calendar and a date picker.
 
 Open with it, before the first element: `references/iconography.md`, `references/components.md`.
 
+Contents: Sidebar; Bottom bar (phone); Top bar; Command menu; Dropdown and account menus; Mega menu; Editor toolbar; Calendar; Date picker; Check.
+
 ## Sidebar
 
 - A row: the icon at the system's size, the small step, the label in the control style. Row

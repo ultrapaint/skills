@@ -6,6 +6,8 @@ What every public page shares (sections, imagery, motion) is in `references/page
 Open with it, before the first element: `references/layout.md`, `references/typography.md`,
 `references/motion.md`.
 
+Contents: Two poles; The first screen; The work; Navigation and actions; Colour; Space; Motion; Examples by character; Check.
+
 ## Two poles
 
 A portfolio picks one and keeps to it; the middle reads as a template.

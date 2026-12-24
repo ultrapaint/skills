@@ -17,10 +17,15 @@ A link in running text is underlined; a chart's series differ by shape or label 
 ## Focus
 
 The focus ring is `2px` in the ring colour, `2px` off the edge, at full opacity and `3:1` against
-what it sits on. Draw the focused state of every control you design yourself.
+what it sits on, drawn with `outline` so forced colours keep it; a selected item keeps a border, an
+icon or a weight there. Draw the focused state of every control you design yourself.
 
 ## Keyboard
 
+- The first Tab lands on a skip link ("Skip to content") that shows on focus and moves focus to
+  the main region, on every page or screen with a navigation before its content.
+- After a move to another screen in the app, focus goes to its level-1 heading
+  (`tabindex="-1"`), and the document's title names the screen, then the product.
 - Everything clickable is reached with Tab in reading order; inside one composite control (tabs,
   a menu, a radio group, a list box, a grid) the arrow keys move and Tab leaves it.
 - Enter or Space acts; Escape closes the open overlay and returns focus to what opened it.
@@ -29,9 +34,9 @@ what it sits on. Draw the focused state of every control you design yourself.
   `tabindex="-1"` so it can hold it.
 - A message that stops the person carries its way on (Try another card); a live region is only for
   what doesn't block.
-- Typing, ticking or picking never moves focus or submits on its own. A code split into cells is
-  the exception: a filled cell moves focus to the next, Backspace in an empty one goes back, and a
-  pasted code fills every cell. A date's day, month and year fields wait for Tab.
+- Typing, ticking or picking never moves focus or submits on its own. A code drawn as cells is one
+  input, so nothing has to move (`references/kinds/form.md`, One-time code). A date's day, month and
+  year fields wait for Tab.
 - A bar fixed to the top pads with `scroll-padding-top`, one at the bottom with
   `scroll-padding-bottom`; the content starts below a top bar, not under it.
 
@@ -59,11 +64,14 @@ that only ages ("40 seconds ago") is not announced.
 ## Names for what has no words
 
 An image that carries meaning has `alt` text saying the meaning; a decorative one has an empty
-`alt`. An icon button is named for its action: "Search", not "magnifying glass".
+`alt`. An icon button is named for its action: "Search", not "magnifying glass". Links or buttons
+that repeat down a list are told apart: "Edit invoice 1042", the added words visually hidden.
 
 ## Text can grow
 
 The layout survives `200%` text size and a `320px` viewport with nothing hidden or overlapping.
+What `order`, `row-reverse` or grid placement moves, Tab still follows in the DOM: keep the DOM in
+reading order at both widths.
 
 ## Check
 
@@ -74,6 +82,8 @@ The layout survives `200%` text size and a `320px` viewport with nothing hidden 
 | An overlay that Escape leaves open, or that drops focus on close | Escape closes it; focus returns to its trigger |
 | A custom toggle or disclosure with no state for a screen reader | Its role and its state |
 | A toast or "Saved" that a screen reader never hears | A live region |
+| No skip link before a navigation | The first Tab stop, shown on focus, to the main region |
+| "Book", "Edit" or "Open" repeated down a list with the same name | The object in the accessible name |
 | Focus shown only by a fill, under `3:1` against the resting one | The ring |
 | Text a person needs (a cut name, why a button is disabled) only in a tooltip | On the page: wrapped, or whole where it is opened; a tooltip only repeats or adds, and sits on a focusable element |
 | A decorative image with descriptive `alt` | An empty `alt` |

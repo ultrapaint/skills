@@ -3,6 +3,8 @@
 How one page reflows from a phone to a wide screen, in CSS terms, and how a public page's bands
 are structured by its character.
 
+Contents: Mobile-first, one tree; Collapse late; What moves at each width; The foot of a phone screen; What the phone is held up for; Moving between phone screens; A public page's structure; Check.
+
 ## Mobile-first, one tree
 
 Write the smallest width as the base styles, then change what differs from a breakpoint up with

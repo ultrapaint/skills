@@ -6,6 +6,8 @@ integrations, a profile and a team page.
 Open with it, before the first element: `references/components.md`, `references/typography.md`,
 `references/layout.md`.
 
+Contents: Settings are rows; Saving; Sub-pages; Billing; Integrations; Profile; Team page; Check.
+
 ## Settings are rows
 
 - On a desktop the content column keeps `720–1090px` and is centred in the space beside the
@@ -13,7 +15,8 @@ Open with it, before the first element: `references/components.md`, `references/
   never a narrow column, never rows stretched across a wide window. On a phone it takes the full
   width.
 - The page title is the page's name in one or two words ("Billing", "Members") at `20px`; section
-  names at `16px`; rows at `14px`, their lines at `12–13px`. No subtitle under the title.
+  names at `16–18px` semibold; rows' labels at `14px` medium, their lines at `12–13px`; a section
+  name is a step and a weight above its rows' labels. No subtitle under the title.
 - A section is one surface (or the bare page) holding a stack of rows split by hairlines; never
   a card per row. The section's name sits outside its surface, above it or in a left column.
 - A section's surface is a faint `1px` border on the page fill, no shadow.
@@ -49,7 +52,9 @@ Open with it, before the first element: `references/components.md`, `references/
   "Saved" beside the control that changed.
 - A group edited as one (an address, a profile's fields) ends in Save and Cancel, right-aligned
   at the end of its surface.
-- One page saves one of the two ways.
+- One page saves one of the two ways. A switch applies at once, so it never sits among fields that
+  wait for Save: there the choice is a checkbox. Where the product's own way is a switch that
+  waits, its label or the save bar says so.
 
 ## Sub-pages
 
@@ -107,6 +112,7 @@ Open with it, before the first element: `references/components.md`, `references/
 | A stored value drawn as a disabled field | The value as text, an Edit action at the row's end |
 | An inline edit that shifts the text or its weight | The field takes the text's style and place |
 | Save buttons on a page whose switches already save | One way of saving per page |
+| A switch among fields that wait for Save | A checkbox, or the switch outside the form |
 | An icon tile in the gutter beside a section title | Remove it |
 | Every plan card with a primary button | The primary on the plan you can move to only |
 | Most rows with a line, or a section opening with a note its name and rows already make plain | Lines only on the rows that need them; a note only where the section's purpose is unclear |

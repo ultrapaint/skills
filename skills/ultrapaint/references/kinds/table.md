@@ -45,6 +45,16 @@ Open with it, before the first element: `references/components.md`, `references/
 - A row's second line is the record's own text (a message's opening as its author wrote it, an
   email, a path), never one written for it: no summary of what a message asks, no reason a row
   is flagged in a sentence when a status or a short fact says it.
+- A log of changes puts the old and the new value where the eye finds them, in their own cells or as
+  "4 → 6" in the foreground, the rest of the entry muted.
+- A state most rows share ("In stock", "Active") is plain muted text; the badge goes to the
+  exceptions, so a scan down the column finds them. The exception says what it is and the fact that
+  makes it one ("New country" as the badge, Portugal beside it); an ordinary row keeps its value,
+  muted, never an empty cell.
+- Where every row's name opens its record, the name's weight is the link style and the underline
+  comes on hover and focus: a column of underlines is a second rule on every row. A short table
+  inside a record's page (its last orders) ends each row in a chevron too: nothing there says it is
+  a list that opens.
 - People take avatars, records their logo or type icon; no other icons in cells.
 - The row ends in its main action in view (a "View" link) or a kebab opening an icon-and-label
   menu; edit and delete live in that menu.
@@ -58,6 +68,9 @@ Open with it, before the first element: `references/components.md`, `references/
   actions beside it, or a floating dark bar at the bottom holds them ("3 selected · Export ·
   Archive · Delete"), the destructive one last.
 - Escape or one "Clear" ends the selection.
+- Select all takes the rows on screen and says so ("50 on this page selected"), with a link to take
+  every match ("Select all 1,284"). A bulk action names its count before it runs; a change of
+  filter clears or recounts the selection; a bulk action that fails on some says which.
 
 ## Pagination and the edge
 
@@ -83,4 +96,6 @@ Open with it, before the first element: `references/components.md`, `references/
 | An icon in the Filters button | The word, and its value when set |
 | "Showing page 1 of 10" beside the numbered pages, "Search results (4)" over four rows | Remove it |
 | Every cell in one muted size and weight | The identity in the label style, values foreground |
+| A green badge on every healthy row | Muted text; badges on the exceptions |
+| Every name in the column underlined at rest | Its weight; the underline on hover and focus |
 | Two-line rows in a dense technical table | One line, `32–40px` |
