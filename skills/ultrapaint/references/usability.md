@@ -74,7 +74,7 @@ actions, and many commands get a command menu (`⌘K`). None of it is in the way
 | Cancel that keeps part of what was entered | Cancel puts back what was there |
 | Filters or a selection cleared one by one | One action that clears them |
 | A board or an editor whose only undo is in a toast, or with no Redo | Undo and Redo in the bar, many steps |
-| Something that can be put in order only by dragging | Move up and Move down in its menu |
+| Something that can be put in order, or moved to another place, only by dragging | Move up, Move down and "Move to" in its menu |
 | A help icon on every label | Helper text where a rule needs it; nothing elsewhere |
 | What waits on the person sorted by amount, or among the rest | First, marked, then by due date |
 | A name, figure, row or tile that opens something, drawn like plain text | The link style, a chevron, or a control |
