@@ -21,10 +21,11 @@ Contents: Judging; Severity and sign-off; A second look; The rows; Words, and wh
   the designer can change within the request.
 - **Within its scope.** Judge the screens that are there. A state that an action or the data on the
   screen implies (the error after a submit, a search with no result, a conflict on save) belongs to
-  them, asked for or not: its lack is major when without it the person can lose data, money or
-  their place, or cannot tell whether it worked, and minor otherwise. A screen or flow the request
-  did not ask for is a minor finding at most: asking for more makes the design bigger, not better.
-  A fix never adds an element the picture does not have, and never undoes a fix asked for before.
+  them, asked for or not: its lack is major when without it the person can lose data, money or their
+  place, or cannot tell whether it worked, and minor otherwise. A screen or flow the request did not
+  ask for is a minor finding at most: asking for more makes the design bigger, not better. A fix
+  never adds an element the picture does not have, save what such a state needs to show (the
+  submit's error), and never undoes a fix asked for before.
 - **One finding per problem**: what is wrong and where, the rule it breaks (its file and its
   words, or none where no rule here holds it), its severity and its fix. A problem the states of
   one screen share is one finding, given once on the first that has it, naming the others. Leave
@@ -39,9 +40,10 @@ Contents: Judging; Severity and sign-off; A second look; The rows; Words, and wh
 | Minor | Noticeable, worth fixing |
 | Nit | Polish |
 
-Each row below names its default severity. A match takes it, moved one step at most, with the
-reason in the finding, where this design makes it cost the person more or less. A failure no row
-names is graded by the table above. The same failure has one severity throughout a review.
+Each row below names its default severity. A match takes it, moved one step at most, with the reason
+in the finding, where this design makes it cost the person more or less; what meets the blocker's
+definition is a blocker whatever its row says. A failure no row names is graded by the table above.
+The same failure has one severity throughout a review.
 
 A design is done, for what was asked, when no blocker or major is left: minor findings and nits are
 worth fixing and do not hold it back. Hold a product screen to a high bar, and a quick sketch the
@@ -170,9 +172,9 @@ verified" lists each in a few words with what would settle it ("the fields' labe
 | U10 | A name, figure, row or tile that opens something and looks like plain text at rest (a table's name column is told by its weight), outside a list where every row opens | Major | The link style, a chevron or arrow, or a control |
 | U12 | What waits on the person sorted among the rest | Major | First in its list, marked; then by due date |
 | U13 | A costly, policy-breaking or others-reaching decision taken in one click, or answered Yes or OK | Major | The outcome and cost on the button, a confirmation or an undo |
-| U14 | Chart values only on hover; a mark missing from the legend; a partial period unmarked | Minor | Label what matters, every mark in the legend, the period called partial |
+| U14 | Chart values only on hover; a mark named neither on the chart nor in a legend; a partial period unmarked | Minor | Label what matters, name every mark, the period called partial |
 | U15 | A figure worked out from others whose label doesn't say what it counts | Minor | What it includes, in its label |
-| U16 | Something put in order only by dragging | Major | Move up and Move down in its menu |
+| U16 | Something put in order, or moved to another place, only by dragging | Major | Move up, Move down and "Move to" in its menu |
 | U17 | Select all that doesn't say what it took, or a bulk action with no count | Major | "24 shown selected · Select all 63"; "Close 3" |
 | U18 | A success and a failure told in one notice | Major | Each outcome on its own line with its icon, the fix beside the failure |
 | U19 | One object's screen with no way back to its list | Major | A named way back ("Jobs") at its start |
@@ -303,10 +305,10 @@ verified" lists each in a few words with what would settle it ("the fields' labe
 
 | Id | You see | Default | Fix |
 | --- | --- | --- | --- |
-| A1 | Muted text at `12–14px` on a tinted surface | Major | Compute it; the foreground colour if it fails |
+| A1 | Muted text at `12–14px` on a tinted surface that computes below `4.5:1` | Major | The foreground colour |
 | A2 | Status shown by colour alone | Major | Add an icon or a word |
 | A3 | An icon button under `24px` square | Major | Pad it to the target size |
-| A4 | A field with only a placeholder | Major | A visible label |
+| A4 | A field with only a placeholder, other than a search with its magnifier or a chat or row field, each with an accessible name | Major | A visible label |
 | A5 | Heading levels jumping from 1 to 3 | Minor | Levels in order |
 | A6 | An informative image with no `alt` | Major | Describe its meaning |
 | A7 | A fixed height on a box of text | Minor | Let it hug its text, or a minimum height |

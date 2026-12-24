@@ -9,11 +9,12 @@ metadata:
 # Ultrapaint
 
 How to design an interface the people it is for judge well made. Every rule below holds on every
-screen it names. The request's own words come before them, then a picture to remake, then the
-design system with its DESIGN.md: where one of these breaks a rule, draw it its way and tell the
-user once which rule, and what the rule would have drawn. Contrast, type floors, target sizes,
-focus and labels always hold. The files under `references/` add what a rule line cannot
-hold: the anatomy of a kind of screen, the recipe of a kind of page, tables of values, the reasons.
+screen it names. The request's own words come before them (all but a phrase that tells a pattern,
+which its drawing replaces), then a picture to remake, then the design system with its DESIGN.md:
+where one of these breaks a rule, draw it its way and tell the user once which rule, and what the
+rule would have drawn. Contrast, type floors, target sizes, focus and labels always hold. The files
+under `references/` add what a rule line cannot hold: the anatomy of a kind of screen, the recipe of
+a kind of page, tables of values, the reasons.
 
 A *screen* is a product's own interface: a dashboard, a form, settings. A *page* is public: a
 landing page, a shop, a portfolio, a magazine. A rule that names one holds for that one.

@@ -69,8 +69,8 @@ Open with it, before the first element: `references/components.md`, `references/
   Archive · Delete"), the destructive one last.
 - Escape or one "Clear" ends the selection.
 - Select all takes the rows on screen and says so ("50 on this page selected"), with a link to take
-  every match ("Select all 1,284"). A bulk action names its count before it runs; a change of
-  filter clears or recounts the selection; a bulk action that fails on some says which.
+  every match ("Select all 1,284"). A bulk action names its count before it runs; a change of filter
+  clears the selection; a bulk action that fails on some says which.
 
 ## Pagination and the edge
 

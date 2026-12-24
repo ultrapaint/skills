@@ -65,11 +65,12 @@ drawn as one. A system that has a Notice keeps its form; a new one takes one for
 | Form | Values | The character it suits |
 | --- | --- | --- |
 | Solid icon, the default | The raised surface and its border; a `24px` icon filled in the status colour, its mark in that colour's foreground pair; title and body in the foreground and muted; outline buttons | Calm, plain, or nothing chosen |
-| Slim | One or two lines, `48–72px` high; the status's hue at about `oklch(0.97 0.015 h)` (amber `0.98 0.02`) with a border at `oklch(0.89 0.05 h)`, in dark themes `0.26 0.03` and `0.38 0.05`; the icon and words at `4.5:1`; its one action a link on the line, or a chevron when the whole row opens | Dense, a tool used all day |
-| Inverted | The foreground colour as the surface, the background colour for the words; the icon alone in the status's light step (its dark step in a dark theme); the first action filled in the background colour | Bold, high contrast |
+| Slim | One or two lines, `48–72px` high, growing when its text wraps further; the status's hue at about `oklch(0.97 0.015 h)` (amber `0.98 0.02`) with a border at `oklch(0.89 0.05 h)`, in dark themes `0.26 0.03` and `0.38 0.05`; the icon and words at `4.5:1`; its one action a link on the line, or a chevron when the whole row opens | Dense, a tool used all day |
+| Inverted | The foreground colour as the surface, the background colour for the words; the icon alone in the status's light step (its dark step in a dark theme); the first action filled in the background colour where the screen has no primary of its own, else outlined in it | Bold, high contrast |
 
-A notice with two actions is never slim: both stay in view. A brand with a strong colour of its own
-may give the inverted form that colour, when it is not a status's.
+A notice with two actions is never slim: both stay in view. A system whose form is slim draws that
+one in the solid icon form. A brand with a strong colour of its own may give the inverted form that
+colour, when it is not a status's.
 
 ## Components reuse each other
 
