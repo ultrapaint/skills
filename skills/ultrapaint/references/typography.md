@@ -30,9 +30,20 @@ through its type.
   Onest, Manrope, Lexend, Nunito, Sora); a rounded face (Fredoka) for a playful product's
   headings. Headlines may take a serif display or a friendly display face over that plain sans
   body.
-- **Expressive**: the brand's face. Headings range from a neo-grotesque to a serif display
-  (Instrument Serif, Fraunces, Newsreader), a grotesque display (Bricolage Grotesque, Space
-  Grotesk) or a condensed face; the body stays a sans unless the page is for long reading.
+- **Expressive**: the brand's face, and its build comes from the subject. Before opening the list
+  of faces, name two letterings the subject already lives with, from different parts of it: what it
+  makes, where it stands, how its people write, what it is sold in (a workshop's stamped plate, a
+  jar's label, a jersey's number, a baker's painted window, a record sleeve). Take the one fewer
+  products could claim and describe its build: serif or not, thick against thin, narrow or wide,
+  round or square, sharp or soft. Then take the face the project can load whose large letters are
+  nearest to it. The builds: a sharp, high-contrast serif (Playfair, Bodoni Moda, Instrument
+  Serif); a soft old-style serif (Fraunces, Young Serif, Newsreader); a slab (Roboto Slab); tall and
+  narrow (Big Shoulders); squarish (Anybody); wide and round (Unbounded, Syne); a grotesque
+  (Bricolage Grotesque, Archivo, Space Grotesk). In DESIGN.md the two faces it was chosen against
+  are of two other builds. A heavy sans is the usual answer: take one only when the lettering you
+  named is a heavy sans. That a face also sets the body, is the safest or can change its width is
+  not a reason, and letters that stretch are no signature unless the subject's own lettering
+  stretches. The body takes its own plain sans, unless the page is for long reading.
 
 Look at the zero: a face that slashes or dots it by default (Atkinson Hyperlegible Next) makes
 prices, times and phone numbers read as code. Keep it to technical products; anywhere else choose
@@ -69,7 +80,7 @@ The hero's headline, one size on the page, by the first row that fits:
 | An editorial front, expressive | `120px` | the display face's | about `3` |
 | **Technical** | `56–84px`, about `64px` | `600` | `4–8` |
 | **Humanistic** | `60–110px`, about `76px` | `500` | `4–8` |
-| **Expressive** | `90–170px`, about `120px` | `800` | `2–5`, often the name |
+| **Expressive** | `90–170px`, about `120px` | `800` in a sans or a slab; a serif's own, `400–700` | `2–5`, often the name |
 
 On a phone, `36–44px`. A brand set light and friendly keeps `400–500`; one whose wordmark is heavier
 goes heavier. Tracked `-0.02em` to `-0.03em`; sentence case: uppercase headlines are a character's
@@ -114,6 +125,7 @@ choice (a restaurant, a brand page), not a default.
 | A face named in the tokens and not loaded, or rendered in the fallback | Load it, or the nearest free face, and say which |
 | A slashed zero in a consumer product's prices, times or dates | A face with a plain zero |
 | A paid face the product does not load and the user holds no licence for | The nearest free face of its kind |
+| An expressive page's headline in a heavy grotesque because it is flexible, safe, stretches or sets the body too | The face whose build is nearest the subject's own lettering, over a plain sans |
 | Three or more families | One, two at most |
 | The mono on anything but code: a heading, body, an id, a time, a figure, a label, a tab, a button, a cell | The sans, tabular figures in a column; the mono for code and what is copied as code, or where a public page chose a move that sets it (`references/moves.md`) or the product's signature is a mono face |
 | A public page with two hero sizes | One hero size; the rest plainly smaller |

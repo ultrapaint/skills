@@ -4,6 +4,18 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.5.0
+
+A bold page's headline is lettered like its subject, and a warning stays on the page.
+
+- **Display faces.** On an expressive page the headline's face follows lettering the subject already
+  lives with, such as a jar's label or a workshop's plate: its build is described first, then the
+  nearest face the project can load is taken. The faces are listed by build. A face is not chosen
+  for being safe, flexible or able to set the body too, and the body keeps its own plain sans. A
+  serif headline keeps its own weight, `400–700`.
+- **Notices.** Money, an account or safety in danger is told by the notice, first on the screen the
+  product opens to and there until it is answered. No sheet or dialog opens over that screen.
+
 ## v0.4.0
 
 The skill is better at the screens people work in: what is in view, what stands out, what can be
