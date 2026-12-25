@@ -127,10 +127,11 @@ verified" lists each in a few words with what would settle it ("the fields' labe
 | H7 | A card in a card in a card | Minor | Replace the inner containers with a heading and a gap |
 | H9 | What the brief says must not be missed set as a Badge or small text under a bigger figure | Major | In the first screen beside the answer it qualifies: words at a heading's size, the status's text colour and icon |
 | H10 | Something to act on now (a sign-in to confirm, a failure) drawn like the content cards, or a red button on an amber notice | Major | The system's Notice, one status hue, its protective action first |
-| H11 | A status's tint filling a box taller than two lines, or an account or money in danger now told below other content, in a notice that closes, or in a sheet over the screen | Minor | The notice's solid icon or inverted form; first on the screen the product opens to, until it is answered |
+| H11 | A status's tint filling a box taller than two lines | Minor | The notice's solid icon or inverted form |
 | H13 | A display figure inside a card's or list's header, or one line mixing sizes beyond a figure and its unit | Minor | The count in the title at the title's size, muted; the display figure only in a block of its own, its label muted |
 | H14 | Every fact of the request in view, each list in full | Minor | What frequent jobs need; the rest one tap away behind a row that names it ("12 payments due") |
 | H15 | Section names at the size and weight of their rows' labels | Minor | A size step and a weight above them |
+| H16 | Money, an account or safety in danger now told below other content, in a notice that closes, or in a sheet over the screen | Major | The notice, first on the screen the product opens to, until it is answered |
 
 ## Character
 
