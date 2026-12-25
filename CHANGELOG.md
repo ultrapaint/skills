@@ -11,10 +11,11 @@ A bold page's headline is lettered like its subject, and a warning stays on the 
 - **Display faces.** On an expressive page the headline's face follows lettering the subject already
   lives with, such as a jar's label or a workshop's plate: its build is described first, then the
   nearest face the project can load is taken. The faces are listed by build. A face is not chosen
-  for being safe, flexible or able to set the body too, and the body keeps its own plain sans. A
-  serif headline keeps its own weight, `400–700`.
+  for being safe, flexible or able to set the body too. The body keeps its own plain sans, unless
+  the page is for long reading, and a serif headline keeps its own weight.
 - **Notices.** Money, an account or safety in danger is told by the notice, first on the screen the
-  product opens to and there until it is answered. No sheet or dialog opens over that screen.
+  product opens to and there until it is answered. No sheet or dialog opens over that screen, and a
+  review counts one that can be closed as a major problem.
 
 ## v0.4.0
 
