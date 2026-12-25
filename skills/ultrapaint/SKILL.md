@@ -3,7 +3,7 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Ultrapaint
@@ -393,12 +393,12 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - What the user must act on now (a sign-in to confirm, a failed payment) is the system's Notice,
   quieter than what the screen is for; never a Card like the content around it. How loud it is
   follows what missing it costs: nothing lost, one line that can be closed; something stopped or
-  costing money, at the top with its action in view; money, an account or safety in danger now, a
-  sheet or dialog as the product opens, then the notice until it is answered. Its form is the
-  system's own, else the one the character asks for (`references/system/components.md`, Notice). The
-  larger the box, the less colour: only one or two lines take a status's tint. One status hue in a
-  notice, on its icon and any tint or border; red only when something has failed, never on another
-  status's tint. The protective action comes first, filled only where the screen has no primary of
+  costing money, at the top with its action in view; money, an account or safety in danger now, the
+  first thing on the screen the product opens to, with no close, until it is answered: never a sheet
+  or dialog over that screen. Its form is the system's own, else the one the character asks for
+  (`references/system/components.md`, Notice). The larger the box, the less colour: only one or two
+  lines take a status's tint. One status hue in a notice, on its icon and any tint or border; red
+  only when something has failed, never on another status's tint. The protective action comes first, filled only where the screen has no primary of
   its own, and each action names its outcome ("Sign out the iPhone"). A system with no Notice gets
   one before the screen uses it: add it to the system and say so.
 - A result with more than one outcome tells each on its own line with its own icon, the fix beside
