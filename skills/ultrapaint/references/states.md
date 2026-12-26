@@ -101,6 +101,7 @@ undo stays until it is dismissed.
 | A button that loses its label or changes width while it works | A spinner inside it, label and width kept |
 | A skeleton in shapes the content does not have | The loaded layout's shapes and sizes |
 | An error that blocks the whole screen for one section | The error in its section, the rest usable |
+| An error told by its red alone | The small error icon first in its message and in the summary |
 | An error still there after the value is right, or gone at the first key while it is wrong | Checked again as the value changes, once it has been shown |
 | "Couldn't save" that fades after a few seconds | It stays until it is saved, retried or closed |
 | A disabled control with no reason | Say why, or enable it and say what is missing |
