@@ -3,7 +3,7 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.7.0"
+  version: "0.8.0"
 ---
 
 # Ultrapaint
@@ -248,8 +248,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - A phone's side margin is `20px` (`16–24px`; never under `16px`), one edge for text, fields,
   cards and buttons; backgrounds, media and full-width tables may bleed. The primary action stays
   reachable.
-- A sidebar is the window's height and scrolls inside itself; what sits at its foot (the
-  account, the plan) stays in view, never below the window's edge.
+- A sidebar is the window's height and scrolls inside itself, its foot (the account, the plan)
+  always in view.
 - One scroll region per page. A horizontal scroller lets the next item peek `16–32px`.
 - Density follows the task: compact where the user works (tables, toolbars, editors), open where
   they read or decide (settings, onboarding, empty states).
@@ -291,8 +291,7 @@ says what the content already shows is noise: remove it, rather than shrinking o
   weight step, `400` to `500`, not a size.
 - A title is large only on a page about one thing. A top bar's or panel's title is body size, one
   weight up; a dialog's or small form's is about `18–20px` semibold, by the character. A display
-  headline ranks by size, at the size and weight `references/typography.md` gives its character; a
-  thin face only for a literary or luxury brand.
+  headline ranks by size, at the size and weight `references/typography.md` gives its character.
 - Control text (navigation, tabs, buttons, menu items) is one style, medium, never bold, so the
   controls never outweigh the content they act on.
   Navigation is muted; the current item takes the foreground and its row's fill.
@@ -448,14 +447,15 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - A select in a row, a sentence or a record's header, or for a view or a model, is quiet: text and
   a chevron. One holding a value (a setting, a set filter) keeps the field's box, one step off the
   fill behind it. A switch sits at the row's right edge, its label left.
-- A copy action sits inside the field's end; a form's field starts blank, with no example in it (a
+- A copy action sits inside the field's end, and beside a value people carry elsewhere (an order
+  number, an id, an address); a form's field starts blank, with no example in it (a
   search field and a message box keep a muted line naming what they take, "Reply to Mara"); a format
   the person can't guess (a registration, a tax or policy number) is an example in a muted hint
   under the field, none where everyone knows it (a name, an email, a phone); a value of one shape
   for everyone groups as it is typed and takes a paste whole (`references/kinds/form.md`); a rule
-  the user cannot guess before typing (a password's) is a muted line under it, any other rule shows
-  as the error when broken, never text in a box; a badge marking a row as changed sits at the row's
-  far right with no caption.
+  the user cannot guess before typing (a password's, the least or the most, a step, the first and
+  last day) is a muted line under it, any other rule shows as the error when broken, never text in
+  a box.
 - More: `references/components.md`, before you use a component you have not used in this
   system.
 
@@ -492,8 +492,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
   where it can be acted on, never its list.
 - Where the allowed values are known, a picker takes them, except a date far back that the person
   knows or copies (a birth date): three fields, day, month and year. A date picker's field also
-  takes a typed date; the month grid is never the only way. Input that can be read is accepted as
-  typed.
+  takes a typed date; the month grid is never the only way. Where some days can't
+  be picked, the field's hint says which can and why ("Any day from tomorrow, once we've checked
+  it"). Input that can be read is accepted as typed.
 - Enter in a one-line field does what its button does (a real `form`); in a chat's message box it
   sends, and Shift with Enter starts a line. A search that holds text has one × at its end that
   empties it and keeps focus in it; so does Escape, except in a menu or a dialog, which it closes.
@@ -517,7 +518,6 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Contrast meets AA: text `4.5:1`, faint text excepted (about `3.5:1`, above); large text (`24px`, or `18.7px` bold), icons and focus rings
   `3:1`. A field's or an outline button's border is `3:1` only when nothing else shows it is there
   (no fill, no value, no label in or beside it); else it is a quiet line, about `1.3–1.6:1`.
-  Compute muted and faint text on tinted surfaces.
 - Colour is never the only signal: a word or an icon beside it.
 - Focus is visible, as the ring, never a faint fill alone. Targets are `24×24px` at least
   (`44×44px` on touch), reached by padding (a checkbox, a chevron), never overlapping. On touch
@@ -525,7 +525,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
   they keep their small look, and two of them sit `44px` apart, centre to centre.
 - Every field has a visible label, save a search field with its magnifier, a chat's message box and a
   field its row names; an optional one says "(optional)" after it, a required one
-  carries no mark (`references/kinds/form.md`); heading levels run in order; an informative image has alt text.
+  carries no mark (`references/kinds/form.md`); heading levels run in order; each
+  view, and each thing opened at its own address, sets `document.title` (its name, then the
+  product's); an informative image has alt text.
 - Focus is never lost: when the focused element goes (a removed row, a dismissed notice, a control
   swapped for its confirmation), focus moves to what took its place, else the next item, else the
   message that reports it; content a button adds in place (Show more, a new row, an editor opened)

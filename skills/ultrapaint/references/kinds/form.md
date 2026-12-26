@@ -55,7 +55,8 @@ opens from.
 - A field's width follows its expected length. Fields that share a row size by what they hold:
   town, region and postcode wide, narrow, narrow; expiry and CVC side by side.
 - No helper text by default. It carries only a rule the user cannot guess before typing (a
-  password's), an example of a format the person can't guess, or live data (an available
+  password's, a least or a most, a step, a date's first and last day, a name nobody else has:
+  "30 to 70, in steps of 5"), an example of a format the person can't guess, or live data (an available
   balance), as a fragment; never how to use the field, what it is for, or a format everyone knows.
 - A limit on free text shows as a count, "24 characters left". Where people often reach it (a text
   message, a sender name) the count is there from the start; where few do (a note of `200` or more)
@@ -81,6 +82,8 @@ opens from.
   long form mixes many required and optional fields and a miss would show only late (on a later
   step or after sending), each required field also takes an asterisk, with "* Required" once
   above the first field. A mark is words or an explained symbol, never colour alone.
+- A stepper starts on the usual value, can be typed into, moves with the up and down arrow keys, never
+  with the wheel, and its minus and plus stop at the limits.
 - Repeated inputs of one kind (inviting several emails) share one label above the stack.
 - A sensitive detail whose use the task doesn't make plain (a date of birth, an ID or tax number,
   a health detail) says why it is asked in its hint, and the why is this product's own reason,
