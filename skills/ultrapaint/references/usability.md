@@ -11,7 +11,9 @@ An action keeps its label, its variant and its side of the footer on every scree
 on the next form. Where the platform already has a form for something, it is used: the logo leads
 home, a link looks like a link, a checkbox stays a checkbox. What a choice depends on sits beside
 it: the price by the button that charges it, the item's name in its confirmation. A search or a
-picker opens on recent and suggested items. Each action has a control on the screen; a shortcut, a
+picker opens on recent and suggested items, and matches the way people type: any case, accent,
+spacing and word order, part of a word, a small typo, and each field they would look by (a name, a
+number, a place); what matches every word comes first. Each action has a control on the screen; a shortcut, a
 gesture, a long press or a tap on a figure is an extra way to it, never the only one. Pull to
 refresh asks for no button at rest: opening the screen or coming back to it refreshes too, and a
 refresh that failed says so with Try again.
@@ -43,7 +45,9 @@ groups, and tidied afterwards.
 
 Whatever a person opens, they can close without finishing it: a dialog takes Escape, its close
 button and Cancel; a step has Back; editing, selecting and full screen show how to leave them.
-Cancelling puts back what was there before. A set of filters or a selection clears in one action.
+Cancelling puts back what was there before; the X and Escape are in `references/kinds/dialog.md`, The
+frame. A list's filters, search, sort and tab are kept in the address and its scroll in the history
+entry, so a reload and the browser's Back keep them too. A set of filters or a selection clears in one action.
 
 ## Explaining at the field
 
@@ -72,6 +76,8 @@ actions, and many commands get a command menu (`⌘K`). None of it is in the way
 | The primary on the left of one footer and the right of the next | One side on every screen |
 | An action reachable only by a shortcut | A visible control, the shortcut shown beside it |
 | Cancel that keeps part of what was entered | Cancel puts back what was there |
+| Back to a list at its top, its filters gone | Where the person was |
+| A search that finds nothing for "ceiling B41" beside "B-41, ceiling" | Matched word by word, spacing and signs aside |
 | Filters or a selection cleared one by one | One action that clears them |
 | A board or an editor whose only undo is in a toast, or with no Redo | Undo and Redo in the bar, many steps |
 | Something that can be put in order, or moved to another place, only by dragging | Move up, Move down and "Move to" in its menu |

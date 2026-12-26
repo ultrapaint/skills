@@ -31,6 +31,13 @@ A form that fails with errors in more than one field, or below the first screen,
 summary at its top: what failed ("2 answers need fixing") and each error as a link to its field,
 worded as under the field; focus moves to it. One error on a short form is the field's alone.
 
+- A field's error goes at once when its value is right, with no second submit; the first
+  key of a value still wrong doesn't clear it.
+- A failure stays until it is fixed or closed, never on a timer. The same failure again says more
+  than the first time: what to check, then who to ask.
+- The line for a lost connection listens for it (`offline`, `online`), and shows too when
+  a request can't get through: "You're offline. What you write is kept and is sent when you're back."
+
 ## Lists know their range
 
 A list drawn at the count its sample happened to have looks finished and is not. Before drawing a
@@ -72,7 +79,9 @@ yours; the page you hand over stays at its usual count.
 
 Default, hover, pressed, focused, selected and disabled, through the component's own props where
 it has them. Disabled is rare and says why; letting the user try and saying what is missing is
-usually better.
+usually better. One that must stay unavailable keeps a label that can be read (`3:1`), is reached with
+the keyboard (`aria-disabled`, not `disabled`, and it does nothing when pressed) and, unless its label tells it
+(Undo), has its reason in view beside it, tied to it with `aria-describedby`: "Unfreeze the card to change this", a stepper's "Only 3 left".
 
 ## Success is quiet
 
@@ -89,6 +98,8 @@ undo stays until it is dismissed.
 | A button that loses its label or changes width while it works | A spinner inside it, label and width kept |
 | A skeleton in shapes the content does not have | The loaded layout's shapes and sizes |
 | An error that blocks the whole screen for one section | The error in its section, the rest usable |
+| An error still there after the value is right, or gone at the first key while it is wrong | Checked again as the value changes, once it has been shown |
+| "Couldn't save" that fades after a few seconds | It stays until it is saved, retried or closed |
 | A disabled control with no reason | Say why, or enable it and say what is missing |
 | A toast for a change visible where it was made | The change in place, no toast |
 | An undo that times out before it can be read | Until dismissed |

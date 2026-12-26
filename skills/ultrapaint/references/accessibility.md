@@ -56,7 +56,8 @@ mark of required or optional is words or an explained symbol, never colour alone
 ## Structure
 
 One level-1 heading per page. Lists are lists, tabular data is a table, buttons act and links
-navigate. A header, a navigation and a main region frame the page. In code, native elements come
+navigate. A header, a navigation and a main region frame the page. A region that shows no heading
+because its content names it keeps one for a screen reader, visually hidden, not an `aria-label` alone. In code, native elements come
 before ARIA; a custom control states its role and its state (expanded, selected, pressed,
 checked). A live region announces politely; a result count waits until typing pauses, and a line
 that only ages ("40 seconds ago") is not announced.
@@ -67,9 +68,25 @@ An image that carries meaning has `alt` text saying the meaning; a decorative on
 `alt`. An icon button is named for its action: "Search", not "magnifying glass". Links or buttons
 that repeat down a list are told apart: "Edit invoice 1042", the added words visually hidden.
 
+## The person's own settings
+
+- **Forced colours** replace every fill and drop every shadow. What is drawn by a fill alone (a
+  button, a chip, a menu, a card that acts) carries a `1px` transparent border, which takes a colour
+  there; the current choice of a segmented control, a tab, a calendar or a list takes a border in
+  `Highlight` inside `@media (forced-colors: active)`, or has a check or a weight already. A mark
+  hidden by a transparent colour shows there: hide it with `visibility`.
+- **More contrast** (`prefers-contrast: more`) is one block of tokens, in light and dark: muted and
+  faint text to `7:1`, control borders to `4.5:1`, see-through surfaces solid.
+- **Light or dark**: a product with both opens in the one the person's device asks for, and its settings
+  offer Light, Dark and System.
+
 ## Text can grow
 
-The layout survives `200%` text size and a `320px` viewport with nothing hidden or overlapping.
+The layout survives `200%` text size and a `320px` viewport with nothing hidden or overlapping. Text
+sizes and breakpoints are in `rem`, line heights have no unit, and the root is left at `100%`: the scale's pixels are the
+size at the default setting, and text in `px` ignores the person's own. At `400%` zoom a laptop's
+window is about `320×256px`: fields side by side stack, and a fixed header or bottom bar lets go
+(`@media (max-height: 30rem)`, `position: static`), or it covers the content.
 What `order`, `row-reverse` or grid placement moves, Tab still follows in the DOM: keep the DOM in
 reading order at both widths.
 
@@ -86,4 +103,7 @@ reading order at both widths.
 | "Book", "Edit" or "Open" repeated down a list with the same name | The object in the accessible name |
 | Focus shown only by a fill, under `3:1` against the resting one | The ring |
 | Text a person needs (a cut name, why a button is disabled) only in a tooltip | On the page: wrapped, or whole where it is opened; a tooltip only repeats or adds, and sits on a focusable element |
+| A chosen option shown by its fill alone | A border in `Highlight` under forced colours, or a check |
+| Text sizes in `px` | `rem` |
+| A header and a bar that fill a window zoomed to `400%` | Let go under about `480px` of height |
 | A decorative image with descriptive `alt` | An empty `alt` |

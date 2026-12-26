@@ -3,7 +3,7 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
 ---
 
 # Ultrapaint
@@ -48,8 +48,29 @@ says what each is called there.
 2. **Name the screen's job, its primary action and its kind** in one sentence: "Billing settings:
    change the plan; settings." Open the kind's file from the table below now, before the first
    element, and the files its first lines name with it. When you cannot name the job, ask the user.
+
+   **A new design of a screen that exists** (a redesign, a new version, another take on it) starts
+   from what the screen holds, never from how it is drawn. The old layout in new colours is the
+   answer only to a request for a restyle. Before the first element, read the screen once and
+   write four things:
+   - **What it holds**, in words: each fact, object, action and state, who uses it and for what,
+     with no region, column, card or order in it. A line that only decorates is not content.
+   - **Today's layout**, in one line: where its navigation is, what leads, how the rest is grouped.
+     It is the one layout this design may not have.
+   - **What today's does well for the job**: how plain its first answer is, how fast its main
+     action and those needed in a hurry are reached. The new design keeps each or does it better;
+     a new form that takes more reading than the old one is dropped.
+   - **The new one**, in one line: what leads now, and the layout that follows from the job. What
+     leads may be today's, the layout is not, and a person who knows the old screen sees the
+     difference at a glance.
+
+   Then build it in new markup, not by editing the old. The navigation, its items and their order
+   are questioned like the rest, unless screens that stay as they are share it; the name, the logo, the design system and a DESIGN.md stay. At the
+   end, go through what the screen held, item by item: each is there and works, or your last
+   message names it as left out, and why.
 3. **Build it with the design system**: its components, text styles and tokens, by the rules
-   below. A picture to remake: open `references/picture.md` first.
+   below. A picture to remake (a screen you are redesigning is not one): open
+   `references/picture.md` first.
 4. **Draw its states**: the ones its content implies (States, below).
 5. **Check.** Open the topic file of every concern the screen has that you have not opened yet:
    its words, icons, states, surfaces, colour, type, components, layout, usability,
@@ -115,7 +136,8 @@ the brief, or none.
   siblings (the client, the day it was placed), none of them shown elsewhere on the page; its
   state is the badge beside the title. Amounts, payments and who did what are read where the page
   shows them, never again in that line. With nothing to add, no line.
-- In a row, the identifying content leads; metadata and actions trail. The one figure the user
+- In a row, the identifying content leads; metadata and actions trail. What the choice between rows
+  turns on (a price, a size, a distance, a place) is not in the muted line. The one figure the user
   came for tops its group, larger and heavier than its label. What the user does most sits where
   the hand already is; what frames the whole page sits in its header.
 - A group's label over navigation items or settings rows is small and quiet beside its rows, a
@@ -149,7 +171,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
   unavailable. True and useful is not enough; what a field is for, where its value shows or what
   the screen shows does not pass. Rewrite the label before adding a line under it.
 - A row may carry its record's own second line (a date, a count, a status, a place, the opening
-  of a message as its author wrote it), as a value or a fragment; never a summary written for the
+  of a message as its author wrote it), as a value or a fragment, unless the choice between rows
+  turns on it; never a summary written for the
   record ("Asks the price for 12 kettles", "Tracking has not moved since 9 Nov") or a verdict on it.
 - Draw a pattern, write a value. A change over time, a comparison, a share, a place in a range or
   where now is goes on its own data: a bar for each hour, a marker on a scale, an icon on each item
@@ -174,7 +197,7 @@ says what the content already shows is noise: remove it, rather than shrinking o
   in 8 days", not "Payday is 28 Nov, in 8 days." A sentence is for an alert, an error, an empty
   state, a confirmation, or a consequence that needs its *because*.
 - The implicit stays unsaid: not what the control, its value, its place or its neighbours show (a
-  picker's formats, the period a date control shows, a count of the rows below, a mark on a
+  picker's formats, the period a date control shows, a count of the rows below that no search or filter has cut, a mark on a
   required field where only optional ones say so). A fact is said once: a banner, a badge and a row's line never
   repeat each other.
 - Where words go: scope, period and unit in the controls; a format the person can't guess in a
@@ -376,7 +399,7 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Outline by default, filled when active. One icon per meaning across the window, and the icon
   and its name agree.
 - An icon earns its place where it speeds recognition: not on headings, eyebrows, names, plain
-  links or every bullet; all or none in one menu; at most one in a page header's buttons; no
+  links to the same site or every bullet; all or none in one menu; at most one in a page header's buttons; no
   folder before every item of a tree.
 - An icon-only button has a tooltip and an accessible name. A brand mark keeps its official form;
   the product's own, at the head of its chrome, is identity and stays, whatever else names it.
@@ -446,11 +469,14 @@ says what the content already shows is noise: remove it, rather than shrinking o
   at most.
 - Loading keeps the layout: skeletons, not a page spinner; every loading state can end in an error
   with a retry.
-- An error sits under the field it belongs to. A submit stays enabled and says what is missing.
+- An error sits under the field it belongs to, until its value is right. A submit stays enabled and says what is missing.
 - A field that saves on its own shows saving and saved beside it.
 - What can be undone acts and offers the undo; a confirmation names what is lost.
 - In a run of steps (a build, an import, a checkout), the steps that depend on a failed one did
   not run: no tick, no time, marked as not run.
+- Where people type, send or are out and about, losing the connection is a state: one line that
+  shows at once and lasts, says whether their work is kept, and goes when it is back. What fails to
+  send names the other way through beside Try again (the phone number, the desk).
 - More: `references/states.md`, when you draw a list or any state beyond the loaded one.
 
 ### Usability
@@ -462,9 +488,16 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Where the allowed values are known, a picker takes them, except a date far back that the person
   knows or copies (a birth date): three fields, day, month and year. Input that can be read is
   accepted as typed.
-- Anything opened can be left without finishing it: Cancel, Back, Escape. A screen that shows one
+- Anything opened can be left without finishing it: Cancel, Back, Escape. Closing a dialog or a
+  sheet other than by Cancel never loses in silence what was entered in it, and it stays open until its action has
+  worked. Back lands where the person was: the same scroll, filters and tab. A screen that shows one
   object starts with a named way back to its list ("Jobs"), also when the request is for that
   screen alone; your last message says where it does not lead yet.
+- A link or button that opens another site or a new tab ends in an arrow-out icon (a typographic ↗ where
+  the page's links carry no icons), and its accessible name says so.
+- Where a person commits to a booking, an order or a payment, and on its confirmation, the screen
+  says until when it can be changed or cancelled, at what cost and how ("Free to cancel until Thu
+  14 May, 18:00"), or that it can't be.
 - In a daily tool, the frequent actions have shortcuts, shown in their menu items and listed
   together one item away; a board, a sheet or an editor has Undo and Redo in its bar.
 - More: `references/usability.md`, when the screen is a flow of steps or a tool used daily.
@@ -485,17 +518,22 @@ says what the content already shows is noise: remove it, rather than shrinking o
   carries no mark (`references/kinds/form.md`); heading levels run in order; an informative image has alt text.
 - Focus is never lost: when the focused element goes (a removed row, a dismissed notice, a
   control swapped for its confirmation), focus moves to what took its place, else the next item,
-  else the message that reports it. An error that stops the person takes focus (the form's error
+  else the message that reports it; content a button adds in place (Show more, a new row, an editor
+  opened) moves focus to its first new item. An error that stops the person takes focus (the form's error
   summary, else its first wrong field, else the message, such as a declined payment). A dialog
   confirming what can't be undone opens on its Cancel. A fixed bar pads the scroll area by its
   height (`scroll-padding`), and a bottom bar the content's end too, so no focused field sits
   under it.
 - What changes without focus moving (a toast, "Saved", a busy button's new label, a result
-  count, a total) is announced through a polite live region (`role="status"`).
+  count, a total) is announced through a polite live region (`role="status"`). How many match a
+  search or a filter is also in view over the results, on cards as in a table ("12 of 84").
 - Text a person needs (a cut name, why a button is disabled) is on the page, wrapped or whole
   where it opens; a tooltip only repeats or adds to it.
-- A box of text has no fixed height.
-- More: `references/accessibility.md`, when you build focus, keyboard or screen reader behaviour.
+- A box of text has no fixed height, and text is sized in `rem`.
+- The person's own settings are answered: forced colours (what a fill or a shadow alone shows gets
+  an edge or a mark there), more contrast, light or dark, less motion.
+- More: `references/accessibility.md`, when you build focus, keyboard or screen reader
+  behaviour, or write the styles for the person's own settings.
 
 ### Words
 
@@ -512,7 +550,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
 
 - Each motion has a purpose. Only transform and opacity move, plus a clip-path for a public
   page's reveal and `height` for an accordion; width and position do not, and colours fade.
-  Durations: hover and tabs a fade of `150ms` at most, menus `150–250ms`, dialogs and sheets
+  Durations: hover a fade of `150ms` at most, the mark of the current tab or segment a slide of
+  `200ms` by `transform`, menus `150–250ms`, dialogs and sheets
   `200–300ms` (a full-height sheet or a panel across the page `300–400ms`), a public page's colour hover `150–200ms`. Nothing the user does many times a minute
   moves.
 - A phone app's change of screen is drawn, in `500ms`, by `transform`, taking taps as it arrives: deeper

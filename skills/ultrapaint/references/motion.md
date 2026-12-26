@@ -25,7 +25,8 @@ gets depends on how often the user sets it off:
 | A surface the user opens (a menu, a dialog, a sheet, a toast) | The curves and durations below |
 | A phone app going to another screen | Pushed from the right with Back reversing it, or risen and dropped, by what the screen is (`layout.md`, Moving between phone screens); a flow's next step slides its content alone; none between tabs |
 | An icon tapped to keep something (favourite, save, follow) | It fills and pulses once on the tap, `scale(1)→1.15→1` in `200ms`; already kept when the screen opens, or undone, it does not move |
-| A small state under the pointer (a hover, a tab, a list row) | A colour or opacity change, or none |
+| The mark of the current choice inside one track (a segmented control's chip, the underline of a tab row) | It slides to the new choice, `200ms` on the moving curve, at once when moved with the keys; what it switches changes at once |
+| A small state under the pointer (a hover, a list row), or a chip that stands apart | A colour or opacity change, or none |
 | Many times a minute: typing, a shortcut, the command menu, a selection moved with the keys | None |
 
 Keyboard input shows its result on the next frame, a keyboard-moved selection included. The
@@ -38,8 +39,9 @@ that happens once only). Data the user is reading stays still, with no loop behi
 
 ## What moves
 
-`height` is animated only for an accordion. A dialog grows from the centre, a sheet slides from
-its edge, a toast from its corner. Content entering a public page rises from `translateY(16–24px)`
+`height` is animated only for an accordion. A menu or popover grows from the
+corner its trigger is at (`transform-origin`) and goes back to it, a dialog from the centre; a sheet
+slides from its edge, a toast from its corner. Content entering a public page rises from `translateY(16–24px)`
 with opacity `0`, once, as it scrolls into view, never replaying on the way back up. Bigger moves
 further and longer: small items `16px` in `400ms`, blocks `24px` in `500ms`, hero lines `40px` in
 `800ms`. A hover names each property (`color`, `background-color`, `opacity`); `transform` only on
@@ -113,6 +115,7 @@ icon or a label. Nothing flashes more than three times a second.
 | `ease-out` written where the entering curve was meant | `cubic-bezier(0.23, 1, 0.32, 1)` |
 | `width`, `height`, `top` or `left` animated | `transform`; `height` only for an accordion |
 | A phone app's screens swapping with no motion, or all with the same one | Deeper pushes and Back reverses it; a task apart rises and drops; tabs stay still |
+| A segmented control's chip that vanishes here and appears there | One mark that slides |
 | An intro or preloader holding the content back | Show the content at once |
 | Back, the progress or the pinned button sliding away with a flow's step | They stay still; the step's content slides |
 | A phone screen or step that takes no tap until it has arrived, as in a view transition | Two layers moved with `transform`, the leaving one `inert`, and live again at once when Back turns it round |

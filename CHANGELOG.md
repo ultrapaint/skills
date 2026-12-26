@@ -4,6 +4,34 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.6.0
+
+A redesign starts from the job, not from the old layout, and nothing a person entered or did is lost
+in silence.
+
+- **Redesigns.** A new design of a screen that exists starts from what the screen holds and what it is
+  for. Its layout is not today's, what the old one did well is kept, and at the end
+  every fact and action is accounted for.
+- **Closing and going back.** The close X and Escape never drop what was typed without asking or keeping it.
+  A dialog stays open until its action has worked, its title and buttons stay in view when it is tall,
+  and on a phone a form fills the screen. Back returns to the same scroll, filters and tab.
+- **Errors and lost connections.** Empty, incomplete and wrong have their own words, and an error goes
+  as soon as the value is right. A failure stays until it is dealt with. Losing the connection is a
+  state that says whether the work is kept, and what fails to send names another way through.
+- **Toasts.** Only a short success leaves by itself. A toast is never the only place for a fact or an
+  undo, and nothing that acts stays stuck under it.
+- **Commitments.** A booking, an order or a payment says until when it can be changed or cancelled, at
+  what cost and how, where the person commits and on the confirmation.
+- **Lists and search.** What a choice turns on, such as the price or the place, is never in the muted
+  line. The number of matches is in view, search forgives case, accents, spacing and small typos, and
+  what a narrow width hides has another place.
+- **The person's own settings.** Forced colours, more contrast, light or dark, larger text and `400%`
+  zoom are answered.
+- **Motion.** The mark of the current tab or segment slides to the new one, and a menu grows from the corner
+  its trigger is at.
+- **Headings and links.** A section's heading names what it holds and shares its menu item's word. A
+  link to another site or a new tab says so.
+
 ## v0.5.0
 
 A bold page's headline is lettered like its subject, and a warning stays on the page.

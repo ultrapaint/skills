@@ -13,6 +13,10 @@ subhead. No form is the default, and a page's headings don't repeat a cadence: t
 stacked, or one set against what the thing is not ("weeks, not years"), comes once on a page at
 most. Section titles may take the full stop too ("How we compare.").
 
+The claim is for the first screen. A section further down names what it holds, so the headings read
+alone tell what is on the page ("Membership from €9 a month", not "Never miss a class"); one the
+menu links to has the menu's word in it: "Membership" never lands on a heading without it.
+
 ## The subhead
 
 One sentence, about `15` words (`19` technical, `13` expressive), written only when it adds what

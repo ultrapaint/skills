@@ -15,7 +15,13 @@ Open with it, before the first element: `references/states.md`, `references/icon
   muted first, then the positive action brighter ("Undo", "View file").
 - One way to close it: the close X at the top right, or "Dismiss"; not both.
 - It sits at the bottom right, on the overlay level, often inverted (a near-black surface in
-  the light theme). An undo stays until it is dismissed or acted on.
+  the light theme). Nothing that acts is stuck under it: while it is up, the scroll area ends with
+  room for it, its height and margin; on a phone it stands above a docked bar. While a sheet is
+  open, the message shows inside the sheet, not as a toast.
+- Only a short success leaves by itself, after about 5 seconds, its time held while the pointer or
+  the focus is on it. A failure, a text to copy and an undo stay until dismissed or acted on.
+- It is never the only place for what it says or offers: the copy it made, the message it sent or
+  the row it archived is found on the screen it belongs to, and can be undone or reopened there.
 
 ## Notification panel
 
@@ -57,7 +63,9 @@ Open with it, before the first element: `references/states.md`, `references/icon
 | --- | --- |
 | A toast for a change the user can see happen | No toast; the change in place |
 | A close X and "Dismiss" on one toast | One of them |
-| An undo toast that leaves before the user can act | It stays until dismissed |
+| An undo or a failure that leaves before the user can act | It stays until dismissed |
+| A draft, a sent message or an archived row found only through its toast | On its screen too, with its way back |
+| A toast lying over the last rows' buttons until it is closed | Room for it at the end of the scroll area |
 | Toast actions as filled buttons at the right | Text actions under the text, Dismiss first |
 | Unread rows in a tinted fill | A dot at the row's end |
 | Attachments or buttons aligned under the avatar | Indented to the text column |

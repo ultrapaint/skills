@@ -49,6 +49,9 @@ opens from.
 - Up to about six options show at once: radios, or a segmented control when the labels are
   short; a select from about seven (One choice from a handful, below). A toggle acts the moment it changes, so a choice saved
   with the form's button is a checkbox or radios, never a toggle.
+- The options cover every true answer: "None of these" or "Not sure yet" where a person may honestly
+  say so, and "Other" with its own field where the list can't be complete (a reason, a kind of
+  work). A single choice that is optional can be taken back.
 - A field's width follows its expected length. Fields that share a row size by what they hold:
   town, region and postcode wide, narrow, narrow; expiry and CVC side by side.
 - No helper text by default. It carries only a rule the user cannot guess before typing (a
@@ -153,7 +156,8 @@ again. A flow longer than a sitting keeps its answers across a reload.
 
 A payment, order, booking or application ends on its own page: the outcome as the heading, its
 reference, what happens next and when, how to get help and its hours, a way to change what was given while it
-still can be, and a way to keep it. One primary leads on; the page is never a dead end. Its
+still can be, and a way to keep it. How to cancel is
+never only "cancel any time". Help keeps one place on every step before it, not only here. One primary leads on; the page is never a dead end. Its
 address still shows it later.
 
 ## Password
@@ -237,7 +241,8 @@ or the product's pattern for its forms names one, and the default holds where ne
 ### How an error is worded
 
 - **Every way**: a missing answer is an instruction that names what is missing; a broken limit
-  states the limit with its number; one form across the product; never a generic message,
+  states the limit with its number; empty, incomplete and wrong are different errors in different
+  words ("Enter your card number", "This card number is 2 digits short"), one at a time for each field; one form across the product; never a generic message,
   jargon, a plea, a joke, a code or blame.
 - **The ways**: (a) terse: the instruction or the limit alone ("Enter your date of birth"); (b)
   explained: what is wrong and the rule, with an example only for a format the person can't
