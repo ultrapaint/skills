@@ -503,8 +503,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
   worked. Back lands where the person was: the same scroll, filters and tab. A screen that shows one
   object starts with a named way back to its list ("Jobs"), also when the request is for that
   screen alone.
-- Everything drawn to be pressed does what it says. Only the navigation's other sections may wait,
-  listed in your last message; any other link with nowhere to go is not drawn.
+- Everything drawn to be pressed does what it says. Only the navigation's other sections and the way
+  back to a list you weren't asked for may wait, listed in your last message; any other link with
+  nowhere to go is not drawn.
 - What goes somewhere is a link with an address, opened in the same tab, another site too, unless
   leaving would lose work. One to another site or a new tab ends in an arrow-out icon (a typographic
   ↗ where the page's links carry no icons), and its accessible name says which.

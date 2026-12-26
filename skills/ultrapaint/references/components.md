@@ -111,4 +111,5 @@ the user it is new: it needs making as a component (`references/system/component
 | A chevron on a badge that only shows a value | No chevron |
 | A navigation count as an outlined or coloured pill | A muted number or the small grey count badge |
 | A plan or choice marked by tint, border and colour at once | One mark: the `2px` border and its check, or the tab |
+| A disabled button that is the enabled one faded, or that still fills on hover | A muted fill or none, the label in the faint text colour (`3:1`), no change on hover |
 | A secondary action in a second colour | The secondary, outline or a text link |

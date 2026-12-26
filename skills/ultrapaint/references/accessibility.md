@@ -113,6 +113,7 @@ reading order at both widths.
 | Focus shown only by a fill, under `3:1` against the resting one | The ring |
 | Text a person needs (a cut name, why a button is disabled) only in a tooltip | On the page: wrapped, or whole where it is opened; a tooltip only repeats or adds, and sits on a focusable element |
 | A chosen option shown by its fill alone | A border in `Highlight` under forced colours, or a check |
+| A tab title that stays the same when a form has errors, or on every step of a flow | "Error: " first; the step |
 | Text sizes in `px` | `rem` |
 | A header and a bar that fill a window zoomed to `400%` | Let go under about `480px` of height |
 | A decorative image with descriptive `alt` | An empty `alt` |

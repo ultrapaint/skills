@@ -8,8 +8,9 @@ capability the skill names, a file's path) lists it under **Breaking**.
 
 What can be pressed does something, and a form's trouble shows in more than its colour.
 
-- **Links.** Everything drawn to be pressed does what it says. Only the navigation's other sections may
-  wait, listed in the agent's last message; any other link with nowhere to go isn't drawn.
+- **Links.** Everything drawn to be pressed does what it says. Only the navigation's other sections and
+  the way back to a list outside the request may wait, listed in the agent's last message; any other
+  link with nowhere to go isn't drawn.
 - **Errors.** A field's error message opens with a small error icon, and the summary takes the same one.
 - **Tab titles.** A form that comes back with errors puts "Error: " first in the tab's title, and a flow
   says its step.
