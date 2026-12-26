@@ -3,7 +3,7 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.8.0"
+  version: "0.9.0"
 ---
 
 # Ultrapaint
@@ -355,8 +355,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
   of the accent. It is told at a glance: the fill at `3:1` against the items beside it, or a second
   cue (a weight, an indicator bar, a check). An option that toggles on (a weekday, a filter chip)
   shows a check or the solid neutral fill, the accent kept for the primary; a segmented control's
-  choice shows its fill alone. Hover, pressed, focus and disabled are steps of the same role; a
-  state brings no new hue.
+  choice shows its fill alone. Hover, pressed and focus are steps of the same role, disabled is
+  neutral; a state brings no new hue.
 - Text on a colour takes its pair (primary-foreground on primary); text on a photograph
   sits on a scrim, and so does text on a gradient unless it passes at the gradient's worst point. A
   gradient lights a public page or draws a picture, never a card or a control, nor a product's chrome
@@ -502,7 +502,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
   sheet other than by Cancel never loses in silence what was entered in it, and pressing its action closes it only once that has
   worked. Back lands where the person was: the same scroll, filters and tab. A screen that shows one
   object starts with a named way back to its list ("Jobs"), also when the request is for that
-  screen alone; your last message says where it does not lead yet.
+  screen alone.
+- Everything drawn to be pressed does what it says. Only the navigation's other sections may wait,
+  listed in your last message; any other link with nowhere to go is not drawn.
 - What goes somewhere is a link with an address, opened in the same tab, another site too, unless
   leaving would lose work. One to another site or a new tab ends in an arrow-out icon (a typographic
   ↗ where the page's links carry no icons), and its accessible name says which.
