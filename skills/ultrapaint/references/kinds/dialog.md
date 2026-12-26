@@ -111,7 +111,7 @@ Contents: The frame; Header; Body; Footer; Confirmation; Share and invite; Sheet
 | --- | --- |
 | A typed message, an address or a photo gone after the X, Escape or a press outside | Kept for the next opening, or a question that names the loss |
 | A dialog that closes on Send with no busy state and no place for a failure | Open until it has worked, the failure inside |
-| A tall dialog that scrolls whole, its title and buttons gone | The body scrolls between them |
+| A tall dialog that scrolls whole, its title and buttons gone | The body scrolls between them (in a window under `480px` high the whole dialog scrolls) |
 | A centred box with side margins on a phone | A form fills the screen, a question is a bottom sheet |
 | A bordered icon tile, a texture or a 3D object heading a working dialog | Remove it; the title leads |
 | The dialog's pane darker than the dimmed page, or its two panes one tone | The overlay surface, a step above; the panes a step apart |
