@@ -42,7 +42,7 @@ A toggle: "Send read receipts", not "Read receipts enabled".
 
 ## Dates and numbers
 
-"2 Oct 2026" or "2 minutes ago"; relative times for what just happened, absolute ones for what is
+"2 Oct 2026" or "2 minutes ago"; relative times for what just happened (a payment or a deadline is exact), absolute ones for what is
 planned. The year goes when it is this one, except on what is kept (an invoice, a receipt) or in a
 list that crosses years; the day goes when only the month matters; a range people
 plan around has both weekdays ("Fri 21 to Mon 24 Nov"). Thousands separated, the currency with the amount: "€1,240.00". A field starts
