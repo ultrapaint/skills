@@ -32,6 +32,10 @@ grow most.
 | Columns, a split hero, a feature row | stacked, in reading order | two columns | the full grid |
 | A table | a list of rows, the name and one or two values each | the table, fewer columns | every column |
 
+What a narrower width takes out of view keeps another place there: a column's value in the item it
+opens, its sort and its filter in the list's own menu, a header's facts in its sheet. Hidden with no
+other place, it is lost to whoever has only a phone or a zoomed window.
+
 The primary action sits at the end of a form, in the page header, or fixed to the bottom on a
 phone when the screen is long; never against the bottom edge of a pane that resizing clips. A
 full-width button on a phone keeps the page margins and its radius.
@@ -94,6 +98,7 @@ after, and an image that bleeds keeps bleeding to the screen's edge.
 | You see | Fix |
 | --- | --- |
 | Columns squeezed unreadable at `390` | One column at the base, the row from `md` up |
+| A column, its sort or a fact gone at a narrow width, found nowhere else | In the item it opens, the list's menu or the sheet |
 | An element written twice, one for the phone and one for wide screens | One element; hide or move it by breakpoint |
 | The wide layout given up while it still fits | Change it where it starts to crowd |
 | A primary action pinned to the bottom of a resizable pane | In the flow, or in fixed chrome |

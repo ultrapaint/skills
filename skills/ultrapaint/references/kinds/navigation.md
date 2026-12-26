@@ -20,7 +20,6 @@ Contents: Sidebar; Bottom bar (phone); Top bar; Command menu; Dropdown and accou
   above it; a collapse control or menu may sit at its right.
 - A count sits at the row's right end: a plain muted figure or the system's small grey count
   badge; never outlined or coloured.
-- An external link ends in an arrow-out icon.
 - Pinned to the bottom: Support and Settings, then the account row: avatar, the name over a
   muted email, a chevron or menu at the right. A dismissible upgrade or storage card above it
   only when the product sells one.

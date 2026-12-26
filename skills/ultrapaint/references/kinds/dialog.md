@@ -19,7 +19,19 @@ Contents: The frame; Header; Body; Footer; Confirmation; Share and invite; Sheet
   fields, buttons and surfaces inside it.
 - The title `18px` semibold, the muted line and the body `14px`, hints and metadata `12–13px`;
   nothing in a dialog is display-sized.
-- Escape, the close X and Cancel all leave, and Cancel leaves no trace.
+- It grows with its content up to the screen's height less a margin. Past that only the body
+  scrolls: the title, the close X and the footer stay in view and the page behind stays still, also
+  with the phone's keyboard up. In a window under about `480px` high the whole dialog scrolls.
+- On a phone it is not the desktop's centred box: one that holds a form fills the screen, a short
+  question is a sheet along the bottom.
+- Escape, the close X and Cancel all leave, at once while nothing has been entered. Once something
+  has been typed, picked or attached, closing never loses it in silence: the X and Escape keep it,
+  there when the dialog opens again, or ask first, naming what goes ("Discard this repair report?",
+  Keep editing and Discard). Cancel is the way that throws it away, and leaves no trace. A press on
+  the backdrop closes only a dialog nothing was entered in. One short field, quick to type again (a
+  code, an amount), may just close.
+- While a dialog sends or saves, its button is busy and its fields wait; a failure is said inside it, at the field or under the header, with every answer kept.
+  It never closes first and leaves the failure to the page behind.
 
 ## Header
 
@@ -97,6 +109,10 @@ Contents: The frame; Header; Body; Footer; Confirmation; Share and invite; Sheet
 
 | You see | Fix |
 | --- | --- |
+| A typed message, an address or a photo gone after the X, Escape or a press outside | Kept for the next opening, or a question that names the loss |
+| A dialog that closes on Send with no busy state and no place for a failure | Open until it has worked, the failure inside |
+| A tall dialog that scrolls whole, its title and buttons gone | The body scrolls between them |
+| A centred box with side margins on a phone | A form fills the screen, a question is a bottom sheet |
 | A bordered icon tile, a texture or a 3D object heading a working dialog | Remove it; the title leads |
 | The dialog's pane darker than the dimmed page, or its two panes one tone | The overlay surface, a step above; the panes a step apart |
 | Two finishing actions at the left of a split footer | One utility left; finishing actions right |

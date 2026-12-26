@@ -29,7 +29,7 @@ the value.
 - **The accent's strength** follows the character: restrained for a technical product, livelier
   for a humanistic one, the brand's own for an expressive page.
 - **States**: hover and pressed are the hover tokens or the fill at `90%`; focus is the ring
-  colour; disabled is `50%` opacity. Selected (`selected`, its foreground pair) holds `3:1` against
+  colour; disabled is `50%` opacity, or its own tokens where that takes the label under `3:1`. Selected (`selected`, its foreground pair) holds `3:1` against
   the rest fill beside it, or the components that use it add a second cue.
 - **Text levels**: the foreground, base (a technical product only), muted and faint, steps of the
   neutral scale at `15:1`, `10–12:1`, `6.5–7.5:1` and about `3.5:1` (never under `3:1`) on the
