@@ -536,8 +536,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
   its height (`scroll-padding`), and a bottom bar the content's end too, so no focused field sits
   under it.
 - Options you draw for one choice (radio cards, segments, tabs that switch in place) are one Tab
-  stop, on the chosen one, and the arrow keys move between them. The Down arrow opens a menu from
-  its button.
+  stop, on the chosen one, else the first, and the arrow keys move between them. The Down arrow
+  opens a menu from its button.
 - What changes without focus moving (a toast, "Saved", a busy button's new label, a result
   count, a total) is announced through a polite live region (`role="status"`). How many match a
   search or a filter is also in view over the results, on cards as in a table ("12 of 84").

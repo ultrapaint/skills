@@ -11,11 +11,12 @@ keys do, and what is a link.
 
 - **Links.** What goes somewhere is a link with an address, opened in the same tab unless leaving
   would lose work. A notification or a teaser of one thing opens that thing, never its list.
-- **Keyboard.** A dialog opens on its first field, or on its title when it has none, never on the ×.
+- **Keyboard.** A dialog opens on its first field, or on its title when it has none, never on the ×;
+  one confirming what can't be undone still opens on Cancel.
   Options drawn for one choice are one Tab stop and the arrow keys move between them. A region that
   only scrolls takes Tab.
 - **Fields.** Enter in a one-line field does what its button does. A search that holds text has one ×
-  that empties it, and Escape does the same. A date picker's field also takes a typed date, and days
+  that empties it, and Escape does the same outside a menu or a dialog. A date picker's field also takes a typed date, and days
   that can't be picked say why. Nothing is preselected that costs more, overwrites something or gives
   consent.
 - **Lists and tables.** A long list ends in the way to the rest, with its count. A table opens sorted

@@ -30,7 +30,7 @@ icon or a weight there. Draw the focused state of every control you design yours
   a menu, a radio group, a list box, a grid) the arrow keys move and Tab leaves it. In a radio group
   they choose too, round the ends. An opened list starts on the chosen option, scrolled into view;
   they move only the highlight, not the choice, Home and End go to the ends, a typed letter to its
-  match, Enter or Space chooses. In a field that filters its list, letters, Space, Home and End stay
+  match, Enter or Space chooses, and that Enter does not send the form. In a field that filters its list, letters, Space, Home and End stay
   the text's.
 - Enter or Space acts; Escape closes the open overlay and returns focus to what opened it.
 - A dialog keeps focus inside it while it is open.
