@@ -36,6 +36,8 @@ Open with it, before the first element: `references/components.md`, `references/
 
 - Small labels (`12px`, the small style), muted, on a faint band or bare above a hairline. No
   icons; a sort chevron beside each sortable column's label.
+- It opens sorted for its main task (the newest, the most severe, the soonest due; by name when no
+  order means more), that column marked (`aria-sort`). Sort by value, not text: `212 MB` before `1.4 GB`.
 
 ## Rows
 

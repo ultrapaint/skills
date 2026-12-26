@@ -27,9 +27,15 @@ icon or a weight there. Draw the focused state of every control you design yours
 - After a move to another screen in the app, focus goes to its level-1 heading
   (`tabindex="-1"`), and the document's title names the screen, then the product.
 - Everything clickable is reached with Tab in reading order; inside one composite control (tabs,
-  a menu, a radio group, a list box, a grid) the arrow keys move and Tab leaves it.
+  a menu, a radio group, a list box, a grid) the arrow keys move and Tab leaves it. In a radio group
+  they choose too, round the ends. An opened list starts on the chosen option, scrolled into view;
+  they move only the highlight, not the choice, Home and End go to the ends, a typed letter to its
+  match, Enter or Space chooses. In a field that filters its list, letters, Space, Home and End stay
+  the text's.
 - Enter or Space acts; Escape closes the open overlay and returns focus to what opened it.
-- A dialog keeps focus inside it while it is open and puts it on its first field or its primary.
+- A dialog keeps focus inside it while it is open.
+- A region that scrolls on its own with nothing in it to press (a dialog's long text, a wide table,
+  code) takes Tab itself (`tabindex="0"`, `role="region"`), with a name and the ring.
 - Focus that has to move never falls back to the top of the page; a message it moves to takes
   `tabindex="-1"` so it can hold it.
 - A message that stops the person carries its way on (Try another card); a live region is only for

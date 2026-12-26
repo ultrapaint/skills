@@ -204,7 +204,7 @@ address still shows it later.
   stays. Unselected: the system's border and an empty circle in the same spot. Nothing else
   changes: no tint, no coloured text.
 - One option likely: it leads, and is preselected only when it is a setting, not an answer about
-  the person.
+  the person, and never when it costs more, overwrites something, gives consent or carries legal weight.
 
 ## Choices the product makes
 

@@ -26,6 +26,7 @@ Contents: The page; Type; Colour; Products; Imagery; Restaurant, bar, hotel; Mot
 - **Trust** ("Free shipping · Easy returns") runs as one line or a slow marquee, never a row of
   icons. Social proof is optional. If present, it is one line under the call to action (stars
   with a count, or one press quote), never a logo wall or a testimonial band.
+- **Footer:** Delivery and Returns beside Contact, Help, Privacy and Terms.
 - No email modal over the hero on load. An offer, if any, states one offer and holds one field.
 
 ## Type

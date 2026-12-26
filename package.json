@@ -1,6 +1,6 @@
 {
   "name": "@ultrapaint/skills",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "private": true,
   "description": "Ultrapaint's design skill: interface design rules for any agent building a web interface.",
   "license": "MIT",

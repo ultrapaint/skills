@@ -46,7 +46,8 @@ Open with it, before the first element: `references/states.md`, `references/icon
 - A message's actions (copy, retry) are a small row of icon buttons, each with its tooltip: in
   view under the latest answer, raised on hover or focus under the earlier ones.
 - The composer is a bordered box: the field, then a strip under it with the model or mode select
-  at the left (its text and a chevron), attach and send at the right.
+  at the left (its text and a chevron), attach and send at the right. An attached file shows above
+  the field before it is sent: its icon or thumbnail, its name, which opens it, and a remove action.
 - When the assistant asks before acting, two buttons of equal width (Cancel, then the action
   named) or two text buttons, inside its message.
 

@@ -3,7 +3,7 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.6.0"
+  version: "0.7.0"
 ---
 
 # Ultrapaint
@@ -130,8 +130,7 @@ the brief, or none.
   shapes. When five things compete for first, demote four.
 - Rank by position first, then weight or colour, then size, which is the loudest. One tool per
   step; all three on one element shouts.
-- The page title says what the screen is in two to four words. Every heading leads its section;
-  the text under it adds what the heading does not say.
+- The page title says what the screen is in two to four words. Every heading leads its section.
 - Under an object's title, at most one quiet line of one or two facts that tell it from its
   siblings (the client, the day it was placed), none of them shown elsewhere on the page; its
   state is the badge beside the title. Amounts, payments and who did what are read where the page
@@ -193,15 +192,14 @@ says what the content already shows is noise: remove it, rather than shrinking o
   figure. Its other facts go in three to five label–value rows under it; what fewer jobs need
   goes one tap away, named by what it holds. A period, unit or scope sits in the control that
   sets it or in its section's header, not under each figure.
-- A value before a fragment, a fragment before a sentence: "in 7 d", "JSON, CSV", "Payday 28 Nov ·
+- A value before a fragment, a fragment before a sentence: "JSON, CSV", "Payday 28 Nov ·
   in 8 days", not "Payday is 28 Nov, in 8 days." A sentence is for an alert, an error, an empty
   state, a confirmation, or a consequence that needs its *because*.
 - The implicit stays unsaid: not what the control, its value, its place or its neighbours show (a
   picker's formats, the period a date control shows, a count of the rows below that no search or filter has cut, a mark on a
   required field where only optional ones say so). A fact is said once: a banner, a badge and a row's line never
   repeat each other.
-- Where words go: scope, period and unit in the controls; a format the person can't guess in a
-  hint under the field, a limit in the label or the error; a section's purpose, if it needs one,
+- Where words go: scope, period and unit in the controls; a section's purpose, if it needs one,
   once under its header, never under each field. A page title stands alone; an introduction before a form's first field holds only a
   rule that changes what the user enters.
 - No decoration: an icon beside every label, a box around one element, a divider between things
@@ -227,8 +225,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
 
 ### Layout
 
-- A page is a few regions (header, navigation, main column, maybe a side panel) laid out first,
-  then filled. A public page is a stack of full-bleed bands, each band's content in one container.
+- A page is a few regions (header, navigation, main column, maybe a side panel) laid out first, then
+  filled. A public page is a stack of full-bleed bands, each band's content in one container, and
+  ends in a footer with contact, help, privacy and terms.
 - A few shared edges: left edges of text line up, labels and values share a baseline, columns start
   at one x. Each section holds one alignment, left or centred; a centred hero over left sections
   is fine.
@@ -244,7 +243,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
   field.
 - One page for every width, smallest first, with what changes at each breakpoint; never a second
   design for the phone. Check at the system's breakpoints, or `390` and `1440`: something moves at
-  each (a panel becomes a sheet, columns stack, a table becomes a list).
+  each (a panel becomes a sheet, columns stack, a table becomes a list). Look too at `768`, `1280`
+  and `1920`.
 - A phone's side margin is `20px` (`16–24px`; never under `16px`), one edge for text, fields,
   cards and buttons; backgrounds, media and full-width tables may bleed. The primary action stays
   reachable.
@@ -317,12 +317,11 @@ says what the content already shows is noise: remove it, rather than shrinking o
   muted, for the running text under a title (a row's summary, a message's body), so the titles
   lead a dense screen. In one region, a level plays at most two roles; a group label outranks
   its details by weight or space.
-- A name in a dense row truncates to one line and reads whole where the row opens; a tooltip may
-  repeat it. Messages wrap. A path, a file name, an id or a hash that does not fit is cut in the
-  middle, so what tells it from its neighbours stays; a figure or an amount is never cut: its
-  column widens or it wraps.
-  Headings `text-wrap: balance`, except a headline with a set-apart phrase, broken right before
-  it; descriptions `pretty`.
+- A name in a dense row truncates to one line and reads whole where the row opens. Messages wrap. A
+  path, a file name, an id or a hash that does not fit is cut in the middle, so what tells it from
+  its neighbours stays; a figure or an amount is never cut: its column widens or it wraps. Headings
+  `text-wrap: balance`, except a headline with a set-apart phrase, broken right before it;
+  descriptions `pretty`.
 - Typeset: curly quotes, `…`, an en dash for ranges, `×` for dimensions; sentence case in the
   copy, capitals from the style. Tabular figures only in columns compared down.
 - More: `references/typography.md`, when you choose or load a face, or set a public page's type.
@@ -401,8 +400,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - An icon earns its place where it speeds recognition: not on headings, eyebrows, names, plain
   links to the same site or every bullet; all or none in one menu; at most one in a page header's buttons; no
   folder before every item of a tree.
-- An icon-only button has a tooltip and an accessible name. A brand mark keeps its official form;
-  the product's own, at the head of its chrome, is identity and stays, whatever else names it.
+- An icon-only button has the system's tooltip, never `title`, and an accessible name. A brand mark
+  keeps its official form; the product's own, at the head of its chrome, is identity and stays,
+  whatever else names it.
 - More: `references/iconography.md`, when you choose a set or draw icons for a public page.
 
 ### Components
@@ -465,11 +465,15 @@ says what the content already shows is noise: remove it, rather than shrinking o
   one unbreakable string); a list (how many it can really hold, against its place: drawn whole
   if that fits, else a way past what fits; its empty state); the network (loading
   and the error); input (field errors, submitting); a change (success, the confirmation or undo).
+- A screen's own long list ends in the way to the rest: pages, or "Load more" with its count ("24 of
+  180").
 - An empty state says it is empty and offers the action that fills it; three or four suggestions
   at most.
 - Loading keeps the layout: skeletons, not a page spinner; every loading state can end in an error
   with a retry.
 - An error sits under the field it belongs to, until its value is right. A submit stays enabled and says what is missing.
+- A change that lands away from what was pressed (a row sorted away, a total at the top) is marked
+  there with a brief highlight; off the screen, it is told beside the control.
 - A field that saves on its own shows saving and saved beside it.
 - What can be undone acts and offers the undo; a confirmation names what is lost.
 - In a run of steps (a build, an import, a checkout), the steps that depend on a failed one did
@@ -484,17 +488,23 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - An action keeps one label, one variant and one place on every screen, and the same place and
   form once used as when empty. What a choice depends on sits beside it.
 - A row's main action shows at rest, the rest in its menu, never only under the pointer. Rows that
-  look alike do the same thing on click.
+  look alike do the same thing on click. A notification or a teaser of one thing opens that thing,
+  where it can be acted on, never its list.
 - Where the allowed values are known, a picker takes them, except a date far back that the person
-  knows or copies (a birth date): three fields, day, month and year. Input that can be read is
-  accepted as typed.
+  knows or copies (a birth date): three fields, day, month and year. A date picker's field also
+  takes a typed date; the month grid is never the only way. Input that can be read is accepted as
+  typed.
+- Enter in a one-line field does what its button does (a real `form`); in a chat's message box it
+  sends, and Shift with Enter starts a line. A search that holds text has one × at its end that
+  empties it and keeps focus in it; so does Escape, except in a menu or a dialog, which it closes.
 - Anything opened can be left without finishing it: Cancel, Back, Escape. Closing a dialog or a
   sheet other than by Cancel never loses in silence what was entered in it, and pressing its action closes it only once that has
   worked. Back lands where the person was: the same scroll, filters and tab. A screen that shows one
   object starts with a named way back to its list ("Jobs"), also when the request is for that
   screen alone; your last message says where it does not lead yet.
-- A link or button that opens another site or a new tab ends in an arrow-out icon (a typographic ↗ where
-  the page's links carry no icons), and its accessible name says so.
+- What goes somewhere is a link with an address, opened in the same tab, another site too, unless
+  leaving would lose work. One to another site or a new tab ends in an arrow-out icon (a typographic
+  ↗ where the page's links carry no icons), and its accessible name says which.
 - Where a person commits to a booking, an order or a payment, and on its confirmation, the screen
   says until when it can be changed or cancelled, at what cost and how ("Free to cancel until Thu
   14 May, 18:00"), or that it can't be.
@@ -516,14 +526,18 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Every field has a visible label, save a search field with its magnifier, a chat's message box and a
   field its row names; an optional one says "(optional)" after it, a required one
   carries no mark (`references/kinds/form.md`); heading levels run in order; an informative image has alt text.
-- Focus is never lost: when the focused element goes (a removed row, a dismissed notice, a
-  control swapped for its confirmation), focus moves to what took its place, else the next item,
-  else the message that reports it; content a button adds in place (Show more, a new row, an editor
-  opened) moves focus to its first new item. An error that stops the person takes focus (the form's error
+- Focus is never lost: when the focused element goes (a removed row, a dismissed notice, a control
+  swapped for its confirmation), focus moves to what took its place, else the next item, else the
+  message that reports it; content a button adds in place (Show more, a new row, an editor opened)
+  moves focus to its first new item. An error that stops the person takes focus (the form's error
   summary, else its first wrong field, else the message, such as a declined payment). A dialog
-  confirming what can't be undone opens on its Cancel. A fixed bar pads the scroll area by its
-  height (`scroll-padding`), and a bottom bar the content's end too, so no focused field sits
+  confirming what can't be undone opens on its Cancel, any other on its first field, else on its
+  title (`tabindex="-1"`), never on the ×, last in the source. A fixed bar pads the scroll area by
+  its height (`scroll-padding`), and a bottom bar the content's end too, so no focused field sits
   under it.
+- Options you draw for one choice (radio cards, segments, tabs that switch in place) are one Tab
+  stop, on the chosen one, and the arrow keys move between them. The Down arrow opens a menu from
+  its button.
 - What changes without focus moving (a toast, "Saved", a busy button's new label, a result
   count, a total) is announced through a polite live region (`role="status"`). How many match a
   search or a filter is also in view over the results, on cards as in a table ("12 of 84").
@@ -542,7 +556,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Nouns label, verbs act: "Send invoice", not "Submit" or "OK". Sentence case.
 - An error says what happened and how to fix it; a confirmation names the consequence; a link
   names where it goes; a setting describes its on state.
-- One form for the labels of one list, one format for one kind of fact.
+- One form for the labels of one list, one format for one kind of fact. A date people plan around
+  has its weekday ("Thu 14 May"); one they act on or prove (a payment, a deadline) is exact, never
+  only "3 weeks ago".
 - More: `references/words/interface.md` for a screen's words, `references/words/pages.md` for a
   page's, `references/words/voice.md` to settle how the product sounds.
 
