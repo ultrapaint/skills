@@ -4,6 +4,20 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.8.0
+
+What a person has to know is said before they need it, and what they carry elsewhere can be copied.
+
+- **Limits.** A field says its least and its most, its step, or its first and last day before anything is
+  typed, not only in the error. Where some days can't be picked, the hint says which can and why.
+- **Copying.** An order number, an id or an address has a copy action beside it.
+- **Tab titles.** Each view, and each thing opened at its own address, sets the browser tab's title: its
+  own name, then the product's.
+- **Steppers.** A stepper starts on the usual value, can be typed into, follows the arrow keys and
+  never the wheel, and stops at its limits.
+- **Screen readers.** A table is named by its title. A wrong field is marked as invalid until it is
+  right, and its error is announced when it shows on leaving the field.
+
 ## v0.7.0
 
 The small behaviours of a screen are settled: where focus lands, what Enter, Escape and the arrow
