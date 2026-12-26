@@ -21,6 +21,9 @@ prop. When no variant says what the screen needs, take another component or ask 
 - A filter button is its word and, once set, its value ("Status: Open"); no icon in front.
 - Previous, Today and Next are one button group with shared borders, not three buttons.
 - A helper action over a column ("Disable all") is a muted link, underlined.
+- **Disabled**, whatever the variant, a stepper's minus and an arrow at its end too: a muted fill or
+  none, the label or icon in the faint text colour (`3:1`), no accent, no red, no hover or press
+  change. Never the enabled button at a lower opacity. One busy with its own action keeps its look.
 
 ## Fields
 

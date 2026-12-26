@@ -4,6 +4,18 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.9.0
+
+What can be pressed does something, and a form's trouble shows in more than its colour.
+
+- **Links.** Everything drawn to be pressed does what it says. Only the navigation's other sections may
+  wait, listed in the agent's last message; any other link with nowhere to go isn't drawn.
+- **Errors.** A field's error message opens with a small error icon, and the summary takes the same one.
+- **Tab titles.** A form that comes back with errors puts "Error: " first in the tab's title, and a flow
+  says its step.
+- **Disabled buttons.** One muted neutral look for every variant, a stepper's end included, with a label
+  that can still be read. Never the enabled button faded.
+
 ## v0.8.0
 
 What a person has to know is said before they need it, and what they carry elsewhere can be copied.

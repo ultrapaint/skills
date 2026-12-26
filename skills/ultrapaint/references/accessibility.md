@@ -25,7 +25,9 @@ icon or a weight there. Draw the focused state of every control you design yours
 - The first Tab lands on a skip link ("Skip to content") that shows on focus and moves focus to
   the main region, on every page or screen with a navigation before its content.
 - After a move to another screen in the app, focus goes to its level-1 heading
-  (`tabindex="-1"`), and the document's title names the screen, then the product.
+  (`tabindex="-1"`), and the document's title names the screen, then the product. A form's
+  title carries its state too: "Error: " first when it comes back with errors, and in a flow the
+  step ("Delivery, step 2 of 3").
 - Everything clickable is reached with Tab in reading order; inside one composite control (tabs,
   a menu, a radio group, a list box, a grid) the arrow keys move and Tab leaves it. In a radio group
   they choose too, round the ends. An opened list starts on the chosen option, scrolled into view;
