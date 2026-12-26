@@ -94,7 +94,7 @@ Open with it, before the first element: `references/components.md`, `references/
 | A grey frame around an inset white table | One edge: the surface or the table's border |
 | Icons in the header row | Labels only, a sort chevron where it sorts |
 | An icon in the Filters button | The word, and its value when set |
-| "Showing page 1 of 10" beside the numbered pages, "4 rows" over four rows | Remove it |
+| "Showing page 1 of 10" beside the numbered pages, "4 rows" over four rows no search or filter has cut | Remove it |
 | Every cell in one muted size and weight | The identity in the label style, values foreground |
 | A green badge on every healthy row | Muted text; badges on the exceptions |
 | Every name in the column underlined at rest | Its weight; the underline on hover and focus |

@@ -72,8 +72,8 @@ that repeat down a list are told apart: "Edit invoice 1042", the added words vis
 
 - **Forced colours** replace every fill and drop every shadow. What is drawn by a fill alone (a
   button, a chip, a menu, a card that acts) carries a `1px` transparent border, which takes a colour
-  there; the current choice of a segmented control, a tab, a calendar or a list takes a border in
-  `Highlight` inside `@media (forced-colors: active)`, or has a check or a weight already. A mark
+  there; the current choice of a segmented control, a tab, a calendar or a list takes a thicker
+  border in `Highlight` inside `@media (forced-colors: active)`, or has a check or a weight already. A mark
   hidden by a transparent colour shows there: hide it with `visibility`.
 - **More contrast** (`prefers-contrast: more`) is one block of tokens, in light and dark: muted and
   faint text to `7:1`, control borders to `4.5:1`, see-through surfaces solid.

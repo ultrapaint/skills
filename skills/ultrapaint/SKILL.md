@@ -489,7 +489,7 @@ says what the content already shows is noise: remove it, rather than shrinking o
   knows or copies (a birth date): three fields, day, month and year. Input that can be read is
   accepted as typed.
 - Anything opened can be left without finishing it: Cancel, Back, Escape. Closing a dialog or a
-  sheet other than by Cancel never loses in silence what was entered in it, and it stays open until its action has
+  sheet other than by Cancel never loses in silence what was entered in it, and pressing its action closes it only once that has
   worked. Back lands where the person was: the same scroll, filters and tab. A screen that shows one
   object starts with a named way back to its list ("Jobs"), also when the request is for that
   screen alone; your last message says where it does not lead yet.

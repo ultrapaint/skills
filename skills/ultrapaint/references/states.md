@@ -36,7 +36,8 @@ worded as under the field; focus moves to it. One error on a short form is the f
 - A failure stays until it is fixed or closed, never on a timer. The same failure again says more
   than the first time: what to check, then who to ask.
 - The line for a lost connection listens for it (`offline`, `online`), and shows too when
-  a request can't get through: "You're offline. What you write is kept and is sent when you're back."
+  a request can't get through. It says which it is ("You're offline", "We can't reach the server")
+  and only what the product does: "What you write is kept and is sent when you're back" where it is.
 
 ## Lists know their range
 
@@ -80,7 +81,7 @@ yours; the page you hand over stays at its usual count.
 Default, hover, pressed, focused, selected and disabled, through the component's own props where
 it has them. Disabled is rare and says why; letting the user try and saying what is missing is
 usually better. One that must stay unavailable keeps a label that can be read (`3:1`), is reached with
-the keyboard (`aria-disabled`, not `disabled`, and it does nothing when pressed) and, unless its label tells it
+the keyboard (`aria-disabled`, not `disabled`, and it does nothing when pressed; a field, `readonly`) with its focus ring at full strength and, unless its label tells it
 (Undo), has its reason in view beside it, tied to it with `aria-describedby`: "Unfreeze the card to change this", a stepper's "Only 3 left".
 
 ## Success is quiet
