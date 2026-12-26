@@ -4,6 +4,29 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.7.0
+
+The small behaviours of a screen are settled: where focus lands, what Enter, Escape and the arrow
+keys do, and what is a link.
+
+- **Links.** What goes somewhere is a link with an address, opened in the same tab unless leaving
+  would lose work. A notification or a teaser of one thing opens that thing, never its list.
+- **Keyboard.** A dialog opens on its first field, or on its title when it has none, never on the ×.
+  Options drawn for one choice are one Tab stop and the arrow keys move between them. A region that
+  only scrolls takes Tab.
+- **Fields.** Enter in a one-line field does what its button does. A search that holds text has one ×
+  that empties it, and Escape does the same. A date picker's field also takes a typed date, and days
+  that can't be picked say why. Nothing is preselected that costs more, overwrites something or gives
+  consent.
+- **Lists and tables.** A long list ends in the way to the rest, with its count. A table opens sorted
+  for its main task, with that column marked. What a change moved is marked where it landed.
+- **Dates and words.** A date people plan around has its weekday, and one they act on is exact, never
+  only "3 weeks ago". A warning says what may go wrong, by when and what to do. A button with two
+  states shows the change in its pressed state or in its label, not both.
+- **Files.** An attached file shows its thumbnail or icon, and its name opens it.
+- **Public pages** end in a footer with contact, help, privacy and terms.
+- **Widths.** A screen is also checked at `768`, `1280` and `1920`.
+
 ## v0.6.0
 
 A redesign starts from the job, not from the old layout, and nothing a person entered or did is lost

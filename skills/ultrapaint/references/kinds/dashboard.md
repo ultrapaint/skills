@@ -48,7 +48,7 @@ Open with it, before the first element: `references/color.md`, `references/typog
 - One series compared with its past is one colour: the current period solid, the previous
   dashed or dotted, a forecast hatched.
 - A chart read for its numbers labels the values that matter on the chart (the latest, the ones
-  missed) or has its table beside it; hover only adds. A target is a line, and the bars short of it
+  missed) or has its table beside it; hover only adds, and on the focused chart the arrow keys show the same. A target is a line, and the bars short of it
   differ from those past it. Every mark that differs (hatching, a dashed line, a tick) is named on
   the chart, or in a legend where it cannot be, and a period not yet over is labelled as partial.
 - The tooltip is dark or the overlay surface, rounded, rows of label and value, the value in

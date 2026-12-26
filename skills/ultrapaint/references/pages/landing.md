@@ -15,6 +15,8 @@ Contents: Every public page; Motion; Hero; By character; Proof and features; Pri
 - **Length:** **Technical** `7–10` sections; **humanistic** `6–10`; **expressive** `2–7`. How far
   apart they sit is each kind's: By character below, or the kind's own file.
 - **Corners:** the character's (`references/system/foundations.md`, Radius).
+- **Footer:** whatever its style, also a lone wordmark or on a page about one thing, its columns or
+  its legal row hold those links, even when the header has them too.
 - **Type:** section headings `36–56px`, card titles `17–28px`, feature body `16–20px`. Headlines
   in sentence case; uppercase display is a brand's choice. Uppercase mono carries indices,
   stat captions and legal lines; a section heading has no label above it.
@@ -175,6 +177,7 @@ actions `24–40px` lower; at most one muted reassurance line; the visual or the
 | A plan marked by a tab, a border and a colour | One mark |
 | Images of one set in mixed crops or treatments | One ratio, corner and treatment |
 | A glow or pattern behind several sections | One, behind the hero, or none |
+| A footer with no way to get in touch, no privacy or terms | A row of plain links |
 | An "i" on every comparison row, an icon per feature cell | Remove them |
 | Comparison values as heavy as their row labels | Values `400` |
 | Customer logos with no logo files, drawn as interface icons, invented shapes or mixed faces | Their names in the page's own face, one weight and one grey, no boxes or captions; tell the user they stand in |

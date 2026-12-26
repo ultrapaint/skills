@@ -8,6 +8,12 @@ empty states, links, settings, dates and numbers.
 Both short: "Invoices", "Send invoice", "Save draft". Uppercase is a text style laid over
 sentence-case text, never a way of writing it.
 
+A warning says what may go wrong, by when, and what to do about it.
+A limit you word includes its own number: "aged 25 and under", "free from €40", not "over €40".
+What opens more names it and turns round once open: "Show 8 more refunds", then "Show fewer refunds".
+A button with two states either keeps its label and is pressed, in looks and in `aria-pressed`, or
+changes its label to what the next press does ("Mute", then "Unmute") with no `aria-pressed`.
+
 ## Confirmations
 
 "Delete 3 invoices?" with `Delete invoices` and `Cancel`: the buttons alone answer the question,
@@ -37,7 +43,9 @@ A toggle: "Send read receipts", not "Read receipts enabled".
 ## Dates and numbers
 
 "2 Oct 2026" or "2 minutes ago"; relative times for what just happened, absolute ones for what is
-planned. Thousands separated, the currency with the amount: "€1,240.00". A field starts
+planned. The year goes when it is this one, except on what is kept (an invoice, a receipt) or in a
+list that crosses years; the day goes when only the month matters; a range people
+plan around has both weekdays ("Fri 21 to Mon 24 Nov"). Thousands separated, the currency with the amount: "€1,240.00". A field starts
 blank; a format the person can't guess is an example in the hint under it ("GB123456789"), none
 for a name, an email or a phone.
 

@@ -99,6 +99,9 @@ Contents: Sidebar; Bottom bar (phone); Top bar; Command menu; Dropdown and accou
 
 - Presets ("Last 7 days", "This quarter") in a side column; the month grid; a footer repeating
   the range in two fields joined by "–", with Cancel and Apply at the right.
+- Days that can't be picked (past, taken, before the start) are disabled and struck through, not only
+  paler; a line by the grid says why where it isn't plain ("Closed on Mondays"). It opens on the
+  chosen day, else today or the next free day.
 
 ## Check
 
