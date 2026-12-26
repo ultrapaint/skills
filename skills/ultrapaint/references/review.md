@@ -300,7 +300,6 @@ verified" lists each in a few words with what would settle it ("the fields' labe
 | K7 | A field's hint as text in a box, or an icon laid over a field | Minor | A muted hint under the field; the icon in the field's icon slot |
 | K9 | A solid destructive button at rest, the loudest control on its screen | Major | The quiet destructive; the solid one in the confirmation |
 | K10 | An action as bare text beside a bordered one ("Remove" by "Replace") | Minor | Both outlined, or one primary and one outlined |
-| K8 | A change badge under its value, or captioned "vs last year" | Nit | Small, at the row's far right, no caption |
 
 ## Accessibility
 

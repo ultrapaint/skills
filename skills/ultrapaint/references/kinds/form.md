@@ -82,8 +82,8 @@ opens from.
   long form mixes many required and optional fields and a miss would show only late (on a later
   step or after sending), each required field also takes an asterisk, with "* Required" once
   above the first field. A mark is words or an explained symbol, never colour alone.
-- A stepper starts on the usual value, can be typed into, moves with the up and down arrow keys, never
-  with the wheel, and its minus and plus stop at the limits.
+- A stepper, unlike other fields, starts on the usual value. It can be typed into and moves with the up
+  and down arrow keys, never with the wheel; the keys and its minus and plus stop at the limits.
 - Repeated inputs of one kind (inviting several emails) share one label above the stack.
 - A sensitive detail whose use the task doesn't make plain (a date of birth, an ID or tax number,
   a health detail) says why it is asked in its hint, and the why is this product's own reason,

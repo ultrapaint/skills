@@ -32,8 +32,8 @@ Contents: Settings are rows; Saving; Sub-pages; Billing; Integrations; Profile; 
 - A row has no helper line by default. One stays only when the user would otherwise act wrongly
   (a consequence they cannot undo, a limit they will hit first, why the setting is unavailable) or
   as the row's own live data as a value ("Used on 3 invoices"); never because it is true or because
-  the rows beside it have one. A format the person can't guess goes in the field's hint, its rule in its error.
-  At most one row in three carries a line. A section's note only where its name and rows leave
+  the rows beside it have one. A format or a limit the person can't guess goes in the
+  field's hint, any other rule in its error. At most one row in three carries a line, such hints apart. A section's note only where its name and rows leave
   its purpose unclear, once under its header.
 - A setting with several options (permissions as checkboxes) is one row: its name, its line if it
   has one, and its reset in the label column, the options stacked in the control column; never a heading
