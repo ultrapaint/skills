@@ -4,6 +4,18 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.10.0
+
+Controls are large enough to touch wherever they are, and a set of segments keeps its shape.
+
+- **Touch targets.** On a touch screen of any width, 44px holds in a dialog, a table's rows and a
+  segmented control too.
+- **Segmented controls.** Segments are equal in width and stay on one line. Where they don't fit, the
+  control becomes a menu showing the current choice. A table with more than four saved views has
+  underlined tabs, and a select on a phone.
+- **Errors.** An error in a dialog, on a discount code, a note too long or a message box has the same icon
+  as the main form's.
+
 ## v0.9.0
 
 What can be pressed does something, and a form's trouble shows in more than its colour.

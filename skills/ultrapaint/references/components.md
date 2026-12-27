@@ -77,6 +77,8 @@ box has a light border; the checked box carries the weight.
 - Tabs switch the views of one thing: an underline under the current tab, a segmented track with
   a raised chip, or plain text with a fill on the current one.
 - The modes of one dialog or panel are a segmented control across its full width.
+- Segments are equal in width, set by the longest label, on one line. Where they don't fit, the
+  control becomes a menu showing the current choice, never a second row or a sideways scroll.
 
 ## Choice cards
 
@@ -112,4 +114,5 @@ the user it is new: it needs making as a component (`references/system/component
 | A navigation count as an outlined or coloured pill | A muted number or the small grey count badge |
 | A plan or choice marked by tint, border and colour at once | One mark: the `2px` border and its check, or the tab |
 | A disabled button that is the enabled one faded, or that still fills on hover | A muted fill or none, the label in the faint text colour (`3:1`), no change on hover |
+| Segments as wide as their own word, or scrolling sideways on a phone | Equal widths on one line, else a menu showing the current choice |
 | A secondary action in a second colour | The secondary, outline or a text link |

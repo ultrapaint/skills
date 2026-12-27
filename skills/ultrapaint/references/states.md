@@ -32,7 +32,8 @@ summary at its top: what failed ("2 answers need fixing") and each error as a li
 worded as under the field; focus moves to it. One error on a short form is the field's alone.
 
 - A field's error is its border and its message in the error colour, the message opening with a small
-  error icon; the summary takes the same icon.
+  error icon; the summary takes the same icon. So does an error in a
+  dialog or a message box, on a discount code, or on a note too long.
 - A field's error goes at once when its value is right, with no second submit; the first
   key of a value still wrong doesn't clear it.
 - A failure stays until it is fixed or closed, never on a timer. The same failure again says more

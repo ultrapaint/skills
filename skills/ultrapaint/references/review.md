@@ -312,7 +312,7 @@ verified" lists each in a few words with what would settle it ("the fields' labe
 | A5 | Heading levels jumping from 1 to 3 | Minor | Levels in order |
 | A6 | An informative image with no `alt` | Major | Describe its meaning |
 | A7 | A fixed height on a box of text | Minor | Let it hug its text, or a minimum height |
-| A8 | A checkbox or chevron whose target is its `16px` box; on touch, a text link or a lone glyph tappable only on its ink | Major | `24×24` by padding, `44×44` on touch |
+| A8 | A checkbox or chevron whose target is its `16px` box; on touch, a text link or a lone glyph tappable only on its ink, or a dialog's, a table row's or a segment's target under `44px` | Major | `24×24` by padding, `44×44` on touch |
 | A9 | No skip link before a navigation of several links | Major | "Skip to …", first in the Tab order, shown on focus |
 
 ## Motion
