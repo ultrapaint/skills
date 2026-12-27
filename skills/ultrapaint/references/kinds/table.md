@@ -27,8 +27,9 @@ Open with it, before the first element: `references/components.md`, `references/
 ## Toolbar
 
 - Above the table, on one row: a segmented control of saved views at the left ("All, Active,
-  Archived"); a search field and a Filters button at the right; the table's actions in the
-  page header above. A reading table may have no primary.
+  Archived"), its segments equal (past four views, underlined tabs, a select on a phone); a search
+  field and a Filters button at the right; the table's actions in the page header above. A
+  reading table may have no primary.
 - Search is a field with its magnifier and a placeholder; it needs no label.
 - Filters is its word and, when set, its value ("Status: Paid"), no icon. One action clears
   every filter. A long set of filters sits in a sunken well that opens under the toolbar.

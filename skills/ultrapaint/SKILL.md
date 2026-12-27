@@ -3,7 +3,7 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.9.0"
+  version: "0.10.0"
 ---
 
 # Ultrapaint
@@ -524,8 +524,9 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Colour is never the only signal: a word or an icon beside it.
 - Focus is visible, as the ring, never a faint fill alone. Targets are `24×24px` at least
   (`44×44px` on touch), reached by padding (a checkbox, a chevron), never overlapping. On touch
-  that holds for a text link on its own (Skip, Forgot password) and a lone glyph (×, an eye) too:
-  they keep their small look, and two of them sit `44px` apart, centre to centre.
+  (`pointer: coarse`, whatever the width) that holds in a dialog, a table's rows and a segmented
+  control, and for a text link on its own (Skip, Forgot password) and a lone glyph (×, an eye):
+  these keep their small look, and two of them sit `44px` apart, centre to centre.
 - Every field has a visible label, save a search field with its magnifier, a chat's message box and a
   field its row names; an optional one says "(optional)" after it, a required one
   carries no mark (`references/kinds/form.md`); heading levels run in order; each
