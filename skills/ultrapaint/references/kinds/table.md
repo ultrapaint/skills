@@ -103,3 +103,4 @@ Open with it, before the first element: `references/components.md`, `references/
 | A green badge on every healthy row | Muted text; badges on the exceptions |
 | Every name in the column underlined at rest | Its weight; the underline on hover and focus |
 | Two-line rows in a dense technical table | One line, `32–40px` |
+| Five saved views or more squeezed into segments, or tabs that scroll on a phone | Underlined tabs; a select on a phone |
