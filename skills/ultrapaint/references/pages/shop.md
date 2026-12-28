@@ -62,6 +62,7 @@ Contents: The page; Type; Colour; Products; Imagery; Restaurant, bar, hotel; Mot
 - **Badge:** one, only when it says something ("Bestseller", "Limited"), in the same corner of
   every image; an outline heart at the top right; filled stars with a count under the name.
 - **Sale:** the struck-through original beside the price.
+- **Costs:** delivery and every fee stand by the price and in the basket, before checkout.
 - **Buttons** often run square, `0px`, with tiny uppercase tracked labels: one filled (dark on
   cream, white on a photo), every other action an underlined text link, or a hairline outline where
   it must look like a button.
@@ -136,5 +137,6 @@ Celebration plays where something happens (an order placed), never on arrival.
 | Two badges on a tile, or badges in different corners | One, in the same corner on every tile |
 | A menu or price list as an image | Hairline rows, the price right-aligned |
 | A shop with no photographs of its products, places or people | Real photographs, through the page |
+| Delivery or a fee that shows only at checkout | By the price and in the basket |
 | Trust claims as a row of icons | One line or a slow marquee |
 | An accent fighting colourful photographs | Neutral or one-ink chrome |
