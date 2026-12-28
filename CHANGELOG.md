@@ -13,7 +13,8 @@ An assistant answers first, and says why it suggests what it suggests.
   a view that starts at the top of a new answer. Several options come as low rows, each with why it fits.
   The chat panel's anatomy moved there from `references/kinds/feedback.md`.
 - **Costs.** In a shop, delivery and every fee stand by the price and in the basket, before checkout.
-- **Totals.** A total or a price the person changes with a press rolls its changed digits.
+- **Totals.** A total or a price changed by a tap or a click rolls its changed digits; by a key, or in a tool
+  used all day, it changes at once.
 
 ## v0.10.0
 
