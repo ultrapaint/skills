@@ -32,7 +32,8 @@ then tooltips and toasts. A menu, popover or tooltip is attached to what opened 
 page undimmed; a dialog is centred and dims the page behind it.
 
 A tooltip waits for the pointer to rest on its trigger, `300–500ms`, and opens at once on keyboard
-focus. It stays while the pointer is on the trigger or on the tooltip itself.
+focus. It stays while the pointer is on the trigger or on the tooltip itself, with a short delay to
+cross between them, and Escape closes it while the pointer or the focus stays where it is.
 
 ## Borders
 
@@ -67,6 +68,7 @@ focus. It stays while the pointer is on the trigger or on the tooltip itself.
 | A panel inside a dialog in the dialog's own white, with a border | A fill a tone step apart |
 | A tooltip under a dialog, or a menu under the header | The fixed order of layers |
 | A tooltip that opens the moment the pointer crosses its trigger | A delay of `300–500ms` on hover, none on focus |
+| A tooltip or a chart's hover card drawn by CSS `:hover` alone | Escape closes it, before anything under it |
 | A menu or popover dimming the page | Undimmed; only a dialog dims |
 | A `2px` border on a card or divider | `1px`; `2px` for selection and focus |
 | An image's edge lost on its ground, or a grey hairline round it | The black or white `0.1` outline |

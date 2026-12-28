@@ -4,6 +4,21 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.12.0
+
+A wrong address says so, a table keeps its selection, and a file on its way shows how far it is.
+
+- **Addresses.** An address that finds nothing opens a page that says what can't be found and why it may
+  be, with the way to its list. It never opens the home or the list as if nothing had happened.
+- **Tables.** Running a bulk action keeps the rows still in the list selected, ready for the next one. A
+  table whose rows hold controls has a link, shown on focus, that goes past it.
+- **Lists.** A count that says it is a part ("9 of 1,904") has the way to the rest beside it, on a phone too.
+- **Files.** An upload or a download shows a bar and how much has gone, and past a minute the time left.
+- **Tooltips.** Escape closes a tooltip, and the pointer can cross to it; CSS alone doesn't draw one.
+- **Forms.** Where one form asks the same of two people or two places, every label says whose: "Tenant's
+  phone" and "Landlord's phone".
+- **Totals.** A total whose digits are still rolling changes at once when the next press comes.
+
 ## v0.11.0
 
 An assistant answers first, and says why it suggests what it suggests.

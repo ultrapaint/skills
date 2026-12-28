@@ -117,7 +117,7 @@ icon or a label. Nothing flashes more than three times a second.
 | `width`, `height`, `top` or `left` animated | `transform`; `height` only for an accordion |
 | A phone app's screens swapping with no motion, or all with the same one | Deeper pushes and Back reverses it; a task apart rises and drops; tabs stay still |
 | A segmented control's chip that vanishes here and appears there | One mark that slides |
-| A basket's total that swaps in one frame when a stepper or a plan is tapped or clicked | Its changed digits roll in `200ms`; at once by a key, and in a tool used all day |
+| A basket's total that swaps in one frame when a stepper or a plan is tapped or clicked | Its changed digits roll in `200ms`; at once by a key, in a tool used all day, and when the next press comes before the roll ends |
 | An intro or preloader holding the content back | Show the content at once |
 | Back, the progress or the pinned button sliding away with a flow's step | They stay still; the step's content slides |
 | A phone screen or step that takes no tap until it has arrived, as in a view transition | Two layers moved with `transform`, the leaving one `inert`, and live again at once when Back turns it round |

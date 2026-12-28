@@ -3,7 +3,7 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.11.0"
+  version: "0.12.0"
 ---
 
 # Ultrapaint
@@ -400,7 +400,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - An icon earns its place where it speeds recognition: not on headings, eyebrows, names, plain
   links to the same site or every bullet; all or none in one menu; at most one in a page header's buttons; no
   folder before every item of a tree.
-- An icon-only button has the system's tooltip, never `title`, and an accessible name. A brand mark
+- An icon-only button has the system's tooltip, never `title` or CSS alone (Escape closes it, the pointer
+  can cross to it), and an accessible name. A brand mark
   keeps its official form; the product's own, at the head of its chrome, is identity and stays,
   whatever else names it.
 - More: `references/iconography.md`, when you choose a set or draw icons for a public page.
@@ -575,7 +576,8 @@ says what the content already shows is noise: remove it, rather than shrinking o
   page's reveal and `height` for an accordion; width and position do not, and colours fade.
   Durations: hover a fade of `150ms` at most, the mark of the current tab or segment a slide of
   `200ms` by `transform`, a total or price changed by a tap or a click (a quantity, a plan, an
-  extra) a roll of its changed digits in `200ms` (by a key, or in a tool used all day, at once), menus
+  extra) a roll of its changed digits in `200ms` (at once by a key, in a tool used all day, or when the
+  next press comes before it ends), menus
   `150–250ms`, dialogs and sheets `200–300ms` (a full-height sheet or a panel across the page
   `300–400ms`), a public page's colour hover `150–200ms`. Nothing the user does many times a minute moves.
 - A phone app's change of screen is drawn, in `500ms`, by `transform`, taking taps as it arrives: deeper

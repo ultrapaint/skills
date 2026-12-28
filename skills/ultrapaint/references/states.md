@@ -42,6 +42,10 @@ worded as under the field; focus moves to it. One error on a short form is the f
   a request can't get through. It says which it is ("You're offline", "We can't reach the server")
   and only what the product does: "What you write is kept and is sent when you're back" where it is.
 
+An address that finds nothing (a record that is gone, a mistyped id, a section that isn't there) opens
+a page that says so and why it may be ("We can't find order 4471. It may have been deleted."), with
+the way to its list. Never the home, the list or the first record as if nothing had happened.
+
 ## Lists know their range
 
 A list drawn at the count its sample happened to have looks finished and is not. Before drawing a
@@ -66,7 +70,7 @@ pick it by the place and by where the whole list lives:
 | A dashboard widget or a popover | A fixed height, the top three to five, and a link at its foot to the list's own page |
 | Inline items: tags, people, legend entries | The first few, then a "+5" chip that opens the rest |
 | A choice list in a form | The likeliest few, then "Show all 15 plans" expanding in place |
-| The screen's own list or table | Its count in the title; pages ("Page 1 of 14", Previous and Next) or a "Load more" only once it passes a page; search and filters once it passes a screenful |
+| The screen's own list or table | Its count in the title; pages ("Page 1 of 14", Previous and Next) or a "Load more" only once it passes a page; search and filters once it passes a screenful; a count that says it is a part ("6 of 214") has the way to the rest beside it, on a phone too, and a search doesn't replace it |
 | A day in a calendar | The first two or three, then "3 more" |
 
 The whole list goes where it already lives: its own page, or a tab of the record, with search when
@@ -104,6 +108,7 @@ undo stays until it is dismissed.
 | An error that blocks the whole screen for one section | The error in its section, the rest usable |
 | An error told by its red alone | The small error icon first in its message and in the summary |
 | An error still there after the value is right, or gone at the first key while it is wrong | Checked again as the value changes, once it has been shown |
+| A wrong address that opens the home or the list without a word | A page that says what can't be found, with the way to its list |
 | "Couldn't save" that fades after a few seconds | It stays until it is saved, retried or closed |
 | A disabled control with no reason | Say why, or enable it and say what is missing |
 | A toast for a change visible where it was made | The change in place, no toast |
