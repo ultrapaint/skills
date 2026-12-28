@@ -62,6 +62,10 @@ Open with it, before the first element: `references/components.md`, `references/
 - People take avatars, records their logo or type icon; no other icons in cells.
 - The row ends in its main action in view (a "View" link) or a kebab opening an icon-and-label
   menu; edit and delete live in that menu.
+- A file on its way up or down shows it in its row, or in one small panel for several: a bar, how much
+  has gone ("1.8 of 4 GB") and, past a minute, about how long is left. It never appears finished at once.
+- A table whose rows hold controls (a checkbox, a menu) has a link before it, shown on focus, that goes
+  past it: "Skip the table".
 - Height by the character's density: single-line rows `32–40px` in a technical tool, more in a
   warmer one; a row with a two-line identity runs up to about `72px`. Text `14px`.
 - Hover and selection fill the whole row; a hairline or a guide stops at the fill.
@@ -74,13 +78,16 @@ Open with it, before the first element: `references/components.md`, `references/
 - Escape or one "Clear" ends the selection.
 - Select all takes the rows on screen and says so ("50 on this page selected"), with a link to take
   every match ("Select all 1,284"). A bulk action names its count before it runs; a change of filter
-  clears the selection; a bulk action that fails on some says which.
+  clears the selection, and running an action does not: the rows still in the list stay ticked for the
+  next one; a bulk action that fails on some says which.
 
 ## Pagination and the edge
 
 - Enough varied rows to read as data. The edge only once the table can pass a page: it pages, loads
   more, or offers "Show 12 more"; a table that stays short has none (`references/states.md`, "Lists
   know their range").
+- Whatever says it shows a part ("9 of 1,904", "latest 2 of 112") has the way to the rest beside it: in
+  a group, a side list and under every filter too.
 - Pages: "Page 1 of 10" with Previous and Next; numbered pages with an ellipsis for long sets; a
   rows-per-page select only where people change it.
 
@@ -98,9 +105,13 @@ Open with it, before the first element: `references/components.md`, `references/
 | A grey frame around an inset white table | One edge: the surface or the table's border |
 | Icons in the header row | Labels only, a sort chevron where it sorts |
 | An icon in the Filters button | The word, and its value when set |
+| "9 of 1,904" at the foot of a list that just stops | "Show 50 more", pages, or the link to all of them |
 | "Showing page 1 of 10" beside the numbered pages, "4 rows" over four rows no search or filter has cut | Remove it |
 | Every cell in one muted size and weight | The identity in the label style, values foreground |
 | A green badge on every healthy row | Muted text; badges on the exceptions |
+| The ticks gone after a bulk change | The rows stay ticked for the next action |
 | Every name in the column underlined at rest | Its weight; the underline on hover and focus |
+| A file that is there, or a "Downloading" that fades, the moment it is asked for | A bar and how much has gone, until it is done |
+| Fifty Tab stops between the toolbar and what follows the table | "Skip the table", shown on focus |
 | Two-line rows in a dense technical table | One line, `32–40px` |
 | Five saved views or more squeezed into segments, or tabs that scroll on a phone | Underlined tabs; a select on a phone |

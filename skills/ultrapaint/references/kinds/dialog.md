@@ -103,7 +103,8 @@ Contents: The frame; Header; Body; Footer; Confirmation; Share and invite; Sheet
 
 - The drop area is a dashed or muted surface with one action ("Choose file") and what it takes
   ("PDF or PNG, up to 10 MB"). Each file then becomes a row: its type's icon (a picture's
-  thumbnail), its name, which opens it, its size and a remove action.
+  thumbnail), its name, which opens it, its size and a remove action. While it uploads, its row shows
+  a bar and how much has gone up.
 
 ## Check
 

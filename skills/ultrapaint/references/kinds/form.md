@@ -52,6 +52,8 @@ opens from.
 - The options cover every true answer: "None of these" or "Not sure yet" where a person may honestly
   say so, and "Other" with its own field where the list can't be complete (a reason, a kind of
   work). A single choice that is optional can be taken back.
+- Where one form asks the same of two people or two places, every label says whose: "Tenant's phone"
+  and "Landlord's phone", "Billing postcode". The section's title doesn't say it for them.
 - A field's width follows its expected length. Fields that share a row size by what they hold:
   town, region and postcode wide, narrow, narrow; expiry and CVC side by side.
 - No helper text by default. It carries only a rule the user cannot guess before typing (a
@@ -282,6 +284,7 @@ or the product's pattern for its forms names one, and the default holds where ne
 | A sample value or `___-___` inside an empty field | The field blank; the grouping appears as it is typed, an example in the hint only where the format can't be guessed |
 | An asterisk on every field of an all-required form, or "Required" beside each label | No mark; "(optional)" on the optional ones |
 | A half-filled form empty again after a look at another screen | What was typed kept until Cancel or the save, or a question before leaving |
+| Two fields called "Phone" or "Name" in one form | Whose it is, in each label |
 | A phone or postcode field forcing one shape | A plain field taking any format, tidied after |
 | Code cells that take one digit each and refuse a paste | One input drawn as cells, a paste filling them all |
 | A form in a side panel spaced like a whole page | Controls at the compact height, fields `8px` apart, padding `12–16px` |
