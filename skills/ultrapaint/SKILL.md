@@ -3,7 +3,7 @@ name: ultrapaint
 description: "Interface design rules. Use to design, build, restyle or review a UI: a screen, page or component; to write its words; or to make its design system: create it, or extract it from code or pictures."
 license: MIT
 metadata:
-  version: "0.10.0"
+  version: "0.11.0"
 ---
 
 # Ultrapaint
@@ -104,7 +104,8 @@ says what each is called there.
 | A dashboard, figures, charts | `references/kinds/dashboard.md` |
 | Sign-in, sign-up, onboarding, a contact form, any long form in an app | `references/kinds/form.md` |
 | A sidebar, a header, a phone's bottom bar, a command palette, a menu, a calendar or date picker | `references/kinds/navigation.md` |
-| A toast, a notification panel, an AI chat, a file manager | `references/kinds/feedback.md` |
+| An assistant: an AI chat, an agent that acts for someone | `references/kinds/assistant.md` |
+| A toast, a notification panel, a file manager | `references/kinds/feedback.md` |
 | A product's landing page: hero, features, pricing, FAQ, testimonials, footer | `references/pages/landing.md` |
 | A shop, a restaurant, a hotel | `references/pages/shop.md` |
 | A portfolio, a studio, an agency | `references/pages/portfolio.md` |
@@ -573,9 +574,10 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Each motion has a purpose. Only transform and opacity move, plus a clip-path for a public
   page's reveal and `height` for an accordion; width and position do not, and colours fade.
   Durations: hover a fade of `150ms` at most, the mark of the current tab or segment a slide of
-  `200ms` by `transform`, menus `150–250ms`, dialogs and sheets
-  `200–300ms` (a full-height sheet or a panel across the page `300–400ms`), a public page's colour hover `150–200ms`. Nothing the user does many times a minute
-  moves.
+  `200ms` by `transform`, a total or price changed by the person's own press (a quantity, a plan, an
+  extra) a roll of its changed digits in `200ms`, menus `150–250ms`, dialogs and sheets `200–300ms`
+  (a full-height sheet or a panel across the page `300–400ms`), a public page's colour hover
+  `150–200ms`. Nothing the user does many times a minute moves.
 - A phone app's change of screen is drawn, in `500ms`, by `transform`, taking taps as it arrives: deeper
   is pushed from the right and Back reverses it, a task apart rises and drops, tabs switch still. A flow's
   next step slides its content alone, in `350ms`: Back, progress and the pinned button stay still

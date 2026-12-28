@@ -1,7 +1,6 @@
-# Toasts, notifications, chat and files
+# Toasts, notifications and files
 
-The anatomy of a toast, a notification panel, an activity feed, an AI chat panel and a file
-manager.
+The anatomy of a toast, a notification panel, an activity feed and a file manager.
 
 Open with it, before the first element: `references/states.md`, `references/iconography.md`,
 `references/motion.md`.
@@ -39,18 +38,6 @@ Open with it, before the first element: `references/states.md`, `references/icon
 - Events in time are a timeline: small dots on one vertical line, each event's sentence beside
   its dot, the time muted; not rows split by dividers.
 
-## AI chat panel
-
-- The two speakers differ by fill and offset, never by hue: one side bare or bordered on the
-  panel's surface, the other on a muted fill and set in from its side.
-- A message's actions (copy, retry) are a small row of icon buttons, each with its tooltip: in
-  view under the latest answer, raised on hover or focus under the earlier ones.
-- The composer is a bordered box: the field, then a strip under it with the model or mode select
-  at the left (its text and a chevron), attach and send at the right. An attached file shows above
-  the field before it is sent: its icon or thumbnail, its name, which opens it, and a remove action.
-- When the assistant asks before acting, two buttons of equal width (Cancel, then the action
-  named) or two text buttons, inside its message.
-
 ## File manager
 
 - Quick-create cards across the top (new document, upload, folder): an icon tile at the top
@@ -70,4 +57,3 @@ Open with it, before the first element: `references/states.md`, `references/icon
 | Toast actions as filled buttons at the right | Text actions under the text, Dismiss first |
 | Unread rows in a tinted fill | A dot at the row's end |
 | Attachments or buttons aligned under the avatar | Indented to the text column |
-| Chat speakers in two hues, or the user's messages in the accent | Fill and offset, neutral |

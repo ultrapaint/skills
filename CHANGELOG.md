@@ -4,6 +4,17 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.11.0
+
+An assistant answers first, and says why it suggests what it suggests.
+
+- **Assistants.** An AI chat or an agent has a page of its own, `references/kinds/assistant.md`: a labelled
+  way in, the answer in the first sentence, a button for whatever the person can answer or ask next, and
+  a view that starts at the top of a new answer. Several options come as low rows, each with why it fits.
+  The chat panel's anatomy moved there from `references/kinds/feedback.md`.
+- **Costs.** In a shop, delivery and every fee stand by the price and in the basket, before checkout.
+- **Totals.** A total or a price the person changes with a press rolls its changed digits.
+
 ## v0.10.0
 
 Controls are large enough to touch wherever they are, and a set of segments keeps its shape.
