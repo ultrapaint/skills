@@ -29,9 +29,10 @@ gets depends on how often the user sets it off:
 | A small state under the pointer (a hover, a list row), or a chip that stands apart | A colour or opacity change, or none |
 | Many times a minute: typing, a shortcut, the command menu, a selection moved with the keys | None |
 
-Keyboard input shows its result on the next frame, a keyboard-moved selection included. The
-content shows without waiting: no intro holds it back and no preloader runs unless a 3D scene must
-load. Smooth-scroll libraries and scroll-linked motion only when the brief asks for them.
+Keyboard input shows its result on the next frame, a keyboard-moved selection and a total changed by
+a key included. The content shows without waiting: no intro holds it back and no preloader runs unless
+a 3D scene must load. Smooth-scroll libraries and scroll-linked motion only when the brief asks for
+them.
 
 Each motion names its purpose: feedback, origin (where it came from or went), state, continuity
 (content that would otherwise jump), explanation (onboarding and marketing only) or delight (a moment
@@ -116,7 +117,7 @@ icon or a label. Nothing flashes more than three times a second.
 | `width`, `height`, `top` or `left` animated | `transform`; `height` only for an accordion |
 | A phone app's screens swapping with no motion, or all with the same one | Deeper pushes and Back reverses it; a task apart rises and drops; tabs stay still |
 | A segmented control's chip that vanishes here and appears there | One mark that slides |
-| A total that swaps in one frame when a stepper or a plan is pressed | Its changed digits roll in `200ms` |
+| A basket's total that swaps in one frame when a stepper or a plan is tapped or clicked | Its changed digits roll in `200ms`; at once by a key, and in a tool used all day |
 | An intro or preloader holding the content back | Show the content at once |
 | Back, the progress or the pinned button sliding away with a flow's step | They stay still; the step's content slides |
 | A phone screen or step that takes no tap until it has arrived, as in a view transition | Two layers moved with `transform`, the leaving one `inert`, and live again at once when Back turns it round |

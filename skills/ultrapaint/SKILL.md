@@ -574,10 +574,10 @@ says what the content already shows is noise: remove it, rather than shrinking o
 - Each motion has a purpose. Only transform and opacity move, plus a clip-path for a public
   page's reveal and `height` for an accordion; width and position do not, and colours fade.
   Durations: hover a fade of `150ms` at most, the mark of the current tab or segment a slide of
-  `200ms` by `transform`, a total or price changed by the person's own press (a quantity, a plan, an
-  extra) a roll of its changed digits in `200ms`, menus `150–250ms`, dialogs and sheets `200–300ms`
-  (a full-height sheet or a panel across the page `300–400ms`), a public page's colour hover
-  `150–200ms`. Nothing the user does many times a minute moves.
+  `200ms` by `transform`, a total or price changed by a tap or a click (a quantity, a plan, an
+  extra) a roll of its changed digits in `200ms` (by a key, or in a tool used all day, at once), menus
+  `150–250ms`, dialogs and sheets `200–300ms` (a full-height sheet or a panel across the page
+  `300–400ms`), a public page's colour hover `150–200ms`. Nothing the user does many times a minute moves.
 - A phone app's change of screen is drawn, in `500ms`, by `transform`, taking taps as it arrives: deeper
   is pushed from the right and Back reverses it, a task apart rises and drops, tabs switch still. A flow's
   next step slides its content alone, in `350ms`: Back, progress and the pinned button stay still
