@@ -51,7 +51,7 @@ Open with it, before the first element: `references/color.md`, `references/typog
   missed) or has its table beside it; hover only adds, and on the focused chart the arrow keys show the same. A target is a line, and the bars short of it
   differ from those past it. Every mark that differs (hatching, a dashed line, a tick) is named on
   the chart, or in a legend where it cannot be, and a period not yet over is labelled as partial.
-- The tooltip is dark or the overlay surface, rounded, rows of label and value, the value in
+- The tooltip closes on Escape. It is dark or the overlay surface, rounded, rows of label and value, the value in
   the foreground.
 
 ## Check
