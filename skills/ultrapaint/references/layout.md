@@ -78,6 +78,11 @@ with `transform`, the leaving one `inert`, and Back tapped halfway turns them ro
 from where they are: the one that returns takes taps again at once, the other becomes `inert`. A view transition takes no tap until it ends. A Back the browser has drawn itself
 (the edge swipe: `popstate` with `hasUAVisualTransition`) changes the screen at once.
 
+In an app, every screen, a list or a setup's step, scrolls in a box of its own, the window's height
+(`100dvh`), and the page itself never scrolls, though the browser's bars then stay at full size.
+Back finds the screen where it was left, and the edge swipe shows it under the finger; a page that
+had scrolled shows black there.
+
 ## A public page's structure
 
 A new section is a band of a new surface or a shared `1px` rule; the colour change or the rule
@@ -101,6 +106,7 @@ after, and an image that bleeds keeps bleeding to the screen's edge.
 | A column, its sort or a fact gone at a narrow width, found nowhere else | In the item it opens, the list's menu or the sheet |
 | An element written twice, one for the phone and one for wide screens | One element; hide or move it by breakpoint |
 | The wide layout given up while it still fits | Change it where it starts to crowd |
+| A phone app whose page itself scrolls: the swipe back uncovers a black screen | Every screen scrolls in its own box, the page never |
 | A primary action pinned to the bottom of a resizable pane | In the flow, or in fixed chrome |
 | A full-width phone button touching the screen's edges | The page margins and its radius |
 | Sections divided by a heading in a box | A band of a new surface, or a hairline rule |
