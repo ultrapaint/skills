@@ -4,6 +4,14 @@ Each release raises the middle number (0.4.0, 0.5.0…); a fix to a release alre
 last (0.4.1). A release that renames or drops something an agent or a tool relies on (a
 capability the skill names, a file's path) lists it under **Breaking**.
 
+## v0.12.1
+
+A swipe back on a phone shows the screen it goes back to.
+
+- **Phone apps.** Every screen scrolls in a box of its own and the page never does, in a list and in a
+  setup's steps. On an iPhone, a swipe back over a page that had scrolled showed an empty screen under
+  the finger. The browser's bars stay at full size while a screen scrolls.
+
 ## v0.12.0
 
 A wrong address says so, a table keeps its selection, and a file on its way shows how far it is.
